@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-16T15:50:08Z -> 2026-11-16T18:50:08Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-16 / 2026-11-16 / 2026-11-28 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 12.4, IQR [11.9, 12.9] (v1, 2026-11-16) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -82,3 +82,7 @@ I start from the recent-Thursday level of about 12.7. I take off about 0.2 for l
 **Date**: 2026-11-16
 **Forecast**: Median 12.4 rating pts, IQR [11.9, 12.9]
 **Thesis**: On television.com.ar's program-average basis the show has run flat at 11.4–13.4 since mid-October, with the last three Thursdays at 12.5, 13.1 and 12.6. I shade the median slightly below that for late-November softening. The forecast is most sensitive to whether the Nov 19 numbers show a real downward drift.
+
+## Resolution — 2026-11-29
+
+Resolved **11.8** (synced from the Metaculus API). The bot's forecast was 12.4 [11.9, 12.9]. Official spot peer score: +3.87.

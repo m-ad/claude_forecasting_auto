@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-18T12:34:49Z -> 2026-11-18T15:34:49Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-18 / 2026-11-18 / 2026-11-28 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 8.08, IQR [7.88, 8.27] (v1, 2026-11-18) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -68,3 +68,7 @@ Reference class: the gauge's daily-maximum residual (observed max minus predicte
 **Date**: 2026-11-18
 **Forecast**: Median 8.08 ft, IQR [7.88 ft, 8.27 ft]
 **Thesis**: The Nov 26 09:15 PST predicted high is 6.84 ft MLLW. Since early October the gauge has run +1.0–1.6 ft above prediction at the high tides (about +1.25 ft on Nov 15–18) because of the El Niño Kelvin wave, and nobody reports it fading. A persistence forecast therefore gives ~8.1 ft. The main sensitivity is whether the residual holds near +1.2 ft or eases or swells over the next 8 days.
+
+## Resolution — 2026-11-29
+
+Resolved **7.868** (synced from the Metaculus API). The bot's forecast was 8.08 [7.88, 8.27]. Official spot peer score: +4.25.
