@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-18T11:19:14Z -> 2026-11-18T14:19:14Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-18 / 2026-11-18 / 2026-11-28 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 2.19, IQR [1.85, 2.64] (v1, 2026-11-18) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -93,3 +93,7 @@ The answer is the number of 2026/27 west-group names (Austen, Boelo, Chloe, Dano
 **Date**: 2026-11-18
 **Forecast**: Median 2.19 storms, IQR [1.85, 2.64] storms (P(2) 72%, P(3) 22%, P(≥4) 6%)
 **Thesis**: In about 30% of seasons since 2015 the west group named a storm between 18 and 28 Nov. This year the 17 Nov low went unnamed and the rest of this week settles, which leaves about 22–28 Nov, a period the Met Office expects to be unsettled. The count stays at 2 unless a deep Atlantic low turns up in the last week of November.
+
+## Resolution — 2026-11-29
+
+Resolved **2.0** (synced from the Metaculus API). The bot's forecast was 2.19 [1.85, 2.64]. Official spot peer score: +11.24.
