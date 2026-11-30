@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch ochaopt.org/publications/situation-reports (listing)", "by": "main", "status": "done", "finding": "Reports dated 29 Oct (pub 31 Oct), 5 Nov, 8 Nov (rains special), 13 Nov, 18 Nov (pub 20 Nov), 26 Nov; roughly weekly"},
+  {"category": "resolution_source", "query": "WebFetch humanitarian-situation-report-26-november-2026", "by": "main", "status": "done", "finding": "692 suspected cases 1 Oct-23 Nov (476 viral, 216 bacterial); Oct 380, 1-23 Nov 312 (13.6/day)"},
+  {"category": "resolution_source", "query": "WebFetch humanitarian-situation-report-18-november-2026", "by": "main", "status": "done", "finding": "No meningitis mention at all: not every report carries the figure"},
+  {"category": "resolution_source", "query": "OCHA Gaza humanitarian situation report meningitis suspected cases November 2026", "by": "main", "status": "done", "finding": "13 Nov report: weeks 40-44 (27 Sep-31 Oct) 294 probable viral + 119 bacterial = 413; different period basis"},
+  {"category": "resolution_source", "query": "reliefweb OCHA oPt humanitarian situation report November 2026 Gaza meningitis", "by": "main", "status": "done", "finding": "Confirms 29 Oct qualitative mention, 13 Nov numbers; nothing newer than 26 Nov"},
+  {"category": "schedule", "query": "ochaopt \"humanitarian situation report\" December 2026", "by": "main", "status": "done", "finding": "No December 2026 report yet indexed; weekly cadence implies ~3 Dec and ~10 Dec reports"},
+  {"category": "news", "query": "Gaza meningitis cases WHO latest", "by": "main", "status": "done", "finding": "Nothing newer than mid-Nov 2026; mostly 2025 items"},
+  {"category": "news", "query": "Gaza meningitis outbreak December 2026", "by": "main", "status": "done", "finding": "nothing relevant after 26 Nov"},
+  {"category": "news", "query": "غزة التهاب السحايا حالات وزارة الصحة نوفمبر", "by": "main", "status": "done", "finding": "Only 2025 MoH figures; nothing new"},
+  {"category": "news", "query": "Gaza meningitis Ministry of Health epidemic alert Ghneim cases November", "by": "main", "status": "done", "finding": "Latin Times: early-Nov floods worsened outbreak; 9 child deaths in 2026 per Al-Aqsa hospital"},
+  {"category": "news", "query": "UN Geneva press briefing 24 November 2026 meningitis Gaza 533 cases", "by": "main", "status": "done", "finding": "Not indexed; relies on question background (533 since mid-Oct, WHO 24 Nov)"},
+  {"category": "markets", "query": "Polymarket OR Manifold Gaza meningitis", "by": "main", "status": "done", "finding": "No market found"},
+  {"category": "base_rate", "query": "WHO occupied Palestinian territory meningitis EWARS 692 cases", "by": "main", "status": "done", "finding": "WHO sitrep 65 (2025): 1143 suspected since May 2025; Jul-Aug 2026 baseline far lower"},
+  {"category": "base_rate", "query": "viral meningitis outbreak duration enterovirus epidemic curve weeks peak decline", "by": "main", "status": "done", "finding": "Enterovirus outbreaks typically last 1-6 months; Gaza at week ~8 of surge, so rate unlikely to collapse in 2 weeks"},
+  {"category": "other", "query": "Gaza enterovirus meningitis infants weekly cases trend WHO Peeperkorn", "by": "main", "status": "done", "finding": "No weekly series found; only 2025 items"},
+  {"category": "disconfirmation", "query": "Gaza meningitis cases declining OR slowing late November 2026", "by": "main", "status": "done", "finding": "No evidence of slowing; WHO 13 Nov expects winter to worsen disease", "tests": "assumption that accrual stays ~13/day (no sharp slowdown) and that the next report(s) carry a since-1-Oct figure"},
+  {"category": "disconfirmation", "query": "Gaza meningitis cases surge rain floods late November 2026 hospitals children", "by": "main", "status": "done", "finding": "No late-Nov quantification of acceleration either", "tests": "assumption of no acceleration well above 14/day"}
+],
+ "adjustments": [
+  {"event": "18 Nov OCHA report omitted meningitis entirely", "date": "2026-11-20", "effect": "25% mass at the stale 692 value (no newer report with the figure)", "sources": [3]},
+  {"event": "November accrual 13.6/day vs October 12.3/day (no slowdown)", "date": "2026-11-26", "effect": "median centred on ~13/day extrapolation", "sources": [2]}
+]}
