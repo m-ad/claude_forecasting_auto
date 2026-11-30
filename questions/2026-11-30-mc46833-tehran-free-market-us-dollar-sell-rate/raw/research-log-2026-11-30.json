@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch alanchand.com/en/currencies-price/archive/usd", "by": "main", "status": "done", "finding": "One price/day; 29 Nov 3,034,000; 28 Nov 2,999,000; 31 Oct 2,716,000; header Today 2,985,000 (30 Nov)"},
+  {"category": "resolution_source", "query": "Iran rial dollar Alanchand Bonbast late November 2026 record 300,000 toman", "by": "main", "status": "done", "finding": "Nothing dated late Nov; Sep records 2.2M (2 Sep), 2.5M (29 Sep)"},
+  {"category": "news", "query": "Iran rial dollar record November 2026", "by": "main", "status": "done", "finding": "Latest news record 29 Sep >2.5M; no Nov coverage"},
+  {"category": "news", "query": "Central Bank of Iran intervention dollar rial", "by": "main", "status": "done", "finding": "Oct 2026 CBI offered up to $2bn cash dollars near 2.7M; interventions historically temporary"},
+  {"category": "news", "query": "Iran US war ceasefire talks December 2026", "by": "main", "status": "done", "finding": "Nothing after July; ceasefire attempts broke down"},
+  {"category": "markets", "query": "Polymarket Iran rial", "by": "main", "status": "done", "finding": "Bonbast-based monthly series; no live Dec price"},
+  {"category": "markets", "query": "Polymarket USD Iranian rials end of December 2026 bonbast", "by": "main", "status": "done", "finding": "Dec-31 market: 3.0-3.5M bracket led 28% as of 29 Sep (stale), $54K vol"},
+  {"category": "base_rate", "query": "Iran rial dollar 3 million rials", "by": "main", "status": "done", "finding": "2.355M on 9 Sep; 1.45M 5 Jan -> trajectory ~+8%/month"},
+  {"category": "base_rate", "query": "Iran rial October 2026 dollar 2.7 million", "by": "main", "status": "done", "finding": "2.0M late Aug, 2.355M 9 Sep; ~2.69M in Oct (ToI)"},
+  {"category": "disconfirmation", "query": "Iran rial strengthens dollar falls Tehran market", "by": "main", "status": "done", "finding": "No reports of meaningful rial rallies in 2026; archive shows early-Nov dip -3.7% after CBI offer", "tests": "drift-up assumption: median above today's ~2,990,000 because of the accelerating trend"},
+  {"category": "disconfirmation", "query": "Iran currency dealers crackdown arrests November 2026", "by": "main", "status": "done", "finding": "No Nov 2026 crackdown found; precedents 2018/2025", "tests": "drift-up assumption: a crackdown could reverse the spike"},
+  {"category": "news", "query": "قیمت دلار امروز آزاد ۳۰۰ هزار تومان", "by": "main", "status": "done", "finding": "TGJU 2,679,000 on 23 Mehr 1405 (~15 Oct); nothing for today"},
+  {"category": "news", "query": "Bessent Weimar Iran rial", "by": "main", "status": "done", "finding": "Bessent: blockade restricts FX; no Weimar item found"},
+  {"category": "news", "query": "Iran exchange houses sanctions Treasury November 24 2026", "by": "main", "status": "done", "finding": "Operation Economic Outcast 15 Oct; Nov 24 action not surfaced"},
+  {"category": "news", "query": "Iran inflation October 2026 Statistical Center 88.7", "by": "main", "status": "done", "finding": "88.7% y/y October (NCRI citing SCI)"},
+  {"category": "news", "query": "Iran war news November 29 2026", "by": "main", "status": "done", "finding": "Rubio: Iran demands unacceptable; indirect talks continue (undated CBS)"},
+  {"category": "consensus", "query": "Iran rial outlook December 2026 analysts forecast", "by": "main", "status": "done", "finding": "Analysts expect continued weakness; interventions temporary"},
+  {"category": "news", "query": "Iran blockade oil exports November 2026", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Upward-skewed recent 10-day moves (+11.8% 19-29 Nov, +14% Sep) amid war/blockade", "date": "2026-11-29", "effect": "p90 3.27M->3.33M, p95 3.36M->3.44M", "sources": [1, 3]}
+ ]}
