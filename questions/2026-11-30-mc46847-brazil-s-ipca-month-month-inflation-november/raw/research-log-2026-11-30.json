@@ -1,0 +1,13 @@
+{"searches": [
+  {"category": "resolution_source", "query": "IPCA-15 novembro 2026 0,22% IBGE", "by": "main", "status": "done", "finding": "Search returned only Nov-2025 IPCA-15 (0.20%); Nov-2026 IPCA-15 0.22% taken from question text (released 2026-11-26)"},
+  {"category": "consensus", "query": "projeção IPCA novembro 2026", "by": "main", "status": "done", "finding": "Focus (data-base 13 Nov 2026): Nov IPCA median 0.35%, Dec 0.61%; 2026 IPCA 5.11%. Pre-IPCA-15."},
+  {"category": "markets", "query": "Kalshi OR Polymarket Brazil inflation November 2026", "by": "main", "status": "done", "finding": "Kalshi/Public list a Brazil Nov inflation market resolving 11 Dec; no usable price found"},
+  {"category": "news", "query": "inflação novembro 2026 Black Friday preços alimentos gasolina", "by": "main", "status": "done", "finding": "Times Brasil 12 Nov 2026: tariffs and weather could pressure Nov/Dec; Nov 2025 IPCA 0.18% softened by Black Friday discounts on food and goods"},
+  {"category": "base_rate", "query": "IPCA-15 versus IPCA diferença novembro histórico", "by": "main", "status": "done", "finding": "Nov IPCA-15: 2025 0.20, 2024 0.62, 2023 0.33, 2022 0.53, 2021 1.17, 2020 0.81, 2019 0.14; full-month IPCA mostly lower (2025 0.18 confirmed)"},
+  {"category": "base_rate", "query": "IPCA novembro 2024 0,39% IPCA novembro 2023 0,28% IBGE", "by": "main", "status": "done", "finding": "IBGE: Nov 2024 IPCA 0.39% (IPCA-15 0.62%), Nov 2023 IPCA 0.28% (IPCA-15 0.33%), Nov 2025 IPCA 0.18% (IPCA-15 0.20%)"},
+  {"category": "consensus", "query": "IPCA-15 novembro 0,22% alimentos tomate projeção IPCA novembro XP", "by": "main", "status": "done", "finding": "nothing for 2026; XP 0.31% post-preview only from question text"},
+  {"category": "disconfirmation", "query": "IPCA novembro 2026 alta energia bandeira gasolina pressão", "by": "main", "status": "done", "finding": "Green flag kept for November; Oct IPCA 0.14 with energy -1.92%, gasoline -0.56%; no evidence of a fuel spike in Nov", "tests": "that November IPCA lands near the 0.22% IPCA-15 rather than the ~0.35% pre-preview consensus"}
+],
+ "adjustments": [
+  {"event": "November IPCA-15 printed 0.22%, below every market forecast (median 0.36-0.37%)", "date": "2026-11-26", "effect": "median from 0.35% (Focus) to ~0.27%", "sources": [1, 2]}
+ ]}
