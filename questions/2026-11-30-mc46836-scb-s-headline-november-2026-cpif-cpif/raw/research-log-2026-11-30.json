@@ -1,0 +1,129 @@
+{
+ "searches": [
+  {
+   "category": "base_rate",
+   "query": "SCB KPIF reviderad snabbestimat skiljer sig från KPI-snabbestimat",
+   "by": "main",
+   "status": "done",
+   "finding": "hurbra.se: Oct 2026 CPIF-XE m/m revised from -0.2 (flash) to -0.1 (final); annual rates confirmed"
+  },
+  {
+   "category": "base_rate",
+   "query": "Sweden CPIF final figure revised from flash estimate",
+   "by": "main",
+   "status": "done",
+   "finding": "Jul 2026 CPIF 0.75->0.73 (no printed change); Nov 2025 CPIF revised 0.1pp; a 1.9->1.8 CPIF rounding revision; June revision 0.1pp"
+  },
+  {
+   "category": "base_rate",
+   "query": "\"flash\" CPIF-XE revised Sweden final CPI 2025 m/m revised",
+   "by": "main",
+   "status": "done",
+   "finding": "Jul 2025 CPIF-XE y/y flash 3.1 vs final 3.2; Nov 2025 CPIF-XE -0.6 m/m and 2.4 y/y unrevised"
+  },
+  {
+   "category": "news",
+   "query": "Snabb-KPI november 2026 KPIF prognos",
+   "by": "main",
+   "status": "done",
+   "finding": "Nordea (30 Nov) expects CPIF +0.7% m/m in Nov, energy ~1pp contribution; flash 4 Dec, final 11 Dec"
+  },
+  {
+   "category": "base_rate",
+   "query": "SCB \"snabbestimatet\" KPIF-XE månadsförändring reviderades",
+   "by": "main",
+   "status": "done",
+   "finding": "only Oct 2026 CPIF-XE m/m revision documented"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "Sweden final CPI confirms flash estimate CPIF unrevised 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "Sep 2026 and Jul 2026: printed annuals confirmed, revisions only in 2nd decimal (CPIF-XE 0.53->0.54; CPIF 0.75->0.73)",
+   "tests": "assumption that at least one of four one-decimal figures changes in roughly 40% of months (vs SCB's 0.01pp MAE implying near-always confirmation)"
+  },
+  {
+   "category": "base_rate",
+   "query": "Sweden CPIF revised up from flash 0.1 percentage point final release",
+   "by": "main",
+   "status": "done",
+   "finding": "Nov 2025 final CPIF 2.3% y/y, -0.2 m/m, 0.1pp above flash (Danske via FXStreet)"
+  },
+  {
+   "category": "markets",
+   "query": "Kalshi OR Polymarket Sweden CPIF November 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "no market found; FXStreet preview expects CPIF 2.1% y/y, core 0.6%"
+  },
+  {
+   "category": "consensus",
+   "query": "Sweden inflation November 2026 preview CPIF Danske Handelsbanken SEB",
+   "by": "main",
+   "status": "done",
+   "finding": "FXStreet 27 Nov preview: CPIF 2.1, CPIF-XE 0.6; electricity support does not affect CPI"
+  },
+  {
+   "category": "base_rate",
+   "query": "SCB KPI september 2026 slutlig snabbestimat avvek KPIF",
+   "by": "main",
+   "status": "done",
+   "finding": "Sep 2026 CPIF 1.5 and CPIF-XE 0.5 confirmed in final"
+  },
+  {
+   "category": "resolution_source",
+   "query": "\"Snabb-KPI\" träffsäkerhet utvärdering avvikelse ordinarie KPI SCB",
+   "by": "main",
+   "status": "done",
+   "finding": "SCB: MAE 0.01pp in test calculations; individual months can deviate more; microdata errors corrected before final"
+  },
+  {
+   "category": "base_rate",
+   "query": "Sweden final CPI June 2025 CPIF revised flash 2.8",
+   "by": "main",
+   "status": "done",
+   "finding": "June 2025: CPIF flash 2.9 -> final 2.8; CPI 0.8 -> 0.7; CPIF-XE 3.3 unchanged"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "Sweden final inflation \"in line with the flash\" CPIF CPIF-XE unchanged final figures",
+   "by": "main",
+   "status": "done",
+   "finding": "July 2026 confirmed with second-decimal revisions only",
+   "tests": "same assumption: revisions frequent enough to move a printed figure"
+  },
+  {
+   "category": "schedule",
+   "query": "SCB flash estimate November 2026 publication 4 December KPI",
+   "by": "main",
+   "status": "done",
+   "finding": "five-working-day rule consistent with 4 Dec flash / 11 Dec final; not directly confirmed"
+  },
+  {
+   "category": "resolution_source",
+   "query": "Sweden CPI final January 2026 flash revision CPIF-XE monthly",
+   "by": "main",
+   "status": "done",
+   "finding": "Oct 2026 final table: CPIF-XE 122.96, -0.1 m/m, 0.1 y/y; no Jan comparison found"
+  }
+ ],
+ "adjustments": [
+  {
+   "event": "Oct 2026 CPIF-XE monthly change revised -0.2 -> -0.1 (most recent month was a YES)",
+   "date": "2026-11-12",
+   "effect": "+2 pp",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "event": "Large energy swings in Nov 2026 (Nordea: energy ~+1pp of CPIF m/m) raise microdata-review exposure slightly",
+   "date": "2026-11-30",
+   "effect": "+1 pp",
+   "sources": [
+    6
+   ]
+  }
+ ]
+}
