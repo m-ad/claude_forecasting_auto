@@ -1,0 +1,30 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch tesoro.es resultado-ultimas-subastas obligaciones-del-estado", "by": "main", "status": "done", "finding": "19/11/2026 O 3.20%: 3,061.44 req / 1,666.29 alloc (1.84); 05/11 O 3.50%: 2,855.81/1,569.78 (1.82)"},
+  {"category": "resolution_source", "query": "WebFetch tesoro.es resultado-ultimas-subastas bonos-del-estado", "by": "main", "status": "done", "finding": "19/11/2026 B 2.60%: 3,739.11/1,444.03 (2.59); new 7y O 3.75%: 5,193.52/2,322.47 (2.24); aggregate 11,994.07/5,432.79 = 2.21"},
+  {"category": "resolution_source", "query": "Tesoro subasta bonos obligaciones 19 noviembre 2026 resultado solicitado adjudicado", "by": "main", "status": "done", "finding": "19 Nov target 4.5-5.5bn, 5y, new 7y, 8y11m lines (Democrata)"},
+  {"category": "news", "query": "Spain bond auction November 2026 demand", "by": "main", "status": "done", "finding": "Newsquawk 19 Nov preview: 10y ~3.94%, snap election 29 Nov flagged as risk"},
+  {"category": "news", "query": "Spain election November 29 2026 result bonds spread", "by": "main", "status": "done", "finding": "only undated GlobalCapital headlines (sell-off after inconclusive election), cannot confirm they refer to 2026"},
+  {"category": "news", "query": "Spain election result 29 November 2026 hung parliament Spanish bond yields Monday", "by": "main", "status": "done", "finding": "nothing for 2026 indexed; only 2015/2016/2019/2023 analogues"},
+  {"category": "base_rate", "query": "Spain bonos obligaciones auction bid-to-cover December 2025", "by": "main", "status": "done", "finding": "4 Dec 2025 auction 3,359m placed incl 480m linker; 11 Dec 2025 auction cancelled"},
+  {"category": "base_rate", "query": "Tesoro subasta bonos obligaciones 4 diciembre 2025 demanda solicitado millones", "by": "main", "status": "done", "finding": "4 Dec 2025 nominal lines: 5y 2,909.4/1,479.3, 11y8m 2,505.8/1,400.8 -> nominal aggregate 1.88"},
+  {"category": "schedule", "query": "Tesoro subasta 10 diciembre 2026 bonos obligaciones", "by": "main", "status": "done", "finding": "no 10 Dec lines announced yet; announcement expected ~4 Dec"},
+  {"category": "markets", "query": "Polymarket Kalshi Spain bond auction (covered by scout-1 prima de riesgo search and main news searches)", "by": "main", "status": "done", "finding": "no prediction market on Spanish auction coverage found"},
+  {"category": "schedule", "query": "subasta Tesoro diciembre 2026", "by": "scout-1", "status": "done", "finding": "no Dec bond auction notice yet; Letras 1 and 9 Dec"},
+  {"category": "schedule", "query": "Tesoro calendario subastas 2026 diciembre", "by": "scout-1", "status": "done", "finding": "BOE-A-2026-929 calendar lists December dates incl 10 Dec; PDF unreadable"},
+  {"category": "markets", "query": "prima de riesgo España bono 10 años noviembre 2026", "by": "scout-1", "status": "done", "finding": "10y ~4.1% late Sep 2026; 2026 avg spread 46bp; no Nov figure"},
+  {"category": "schedule", "query": "Tesoro subasta bonos obligaciones 10 diciembre objetivo emisión referencias", "by": "scout-1", "status": "done", "finding": "Dec 2025 target 2.75-4.25bn; Dec 2024 auction cancelled"},
+  {"category": "news", "query": "Tesoro subasta bonos obligaciones 19 noviembre 2026 resultado demanda bid-to-cover", "by": "scout-1", "status": "done", "finding": "no results found by scout; main got them from tesoro.es"},
+  {"category": "disconfirmation", "query": "subasta Tesoro diciembre demanda débil fin de año cobertura baja bonos obligaciones", "by": "scout-3", "status": "done", "finding": "no recent December auction below 1.7; Dec 2025 ~1.9", "tests": "that December coverage stays near the recent ~2.0-2.2 aggregate rather than dropping toward 1.6-1.8 (year-end, post-election uncertainty)"},
+  {"category": "disconfirmation", "query": "Spain December bond auction weak demand year-end bid-to-cover", "by": "scout-3", "status": "done", "finding": "only 2011-13 crisis-era sub-1.7 ratios", "tests": "that December coverage stays near the recent ~2.0-2.2 aggregate"},
+  {"category": "base_rate", "query": "Tesoro adjudica bonos y obligaciones diciembre 2025 ratio de cobertura", "by": "scout-3", "status": "done", "finding": "Dec 2025 ratio 1.9 (Raisin)"},
+  {"category": "schedule", "query": "calendario subastas Tesoro 2026 diciembre bonos y obligaciones 3 diciembre 10 diciembre", "by": "scout-3", "status": "done", "finding": "first/third Thursday rule with exceptions; 10 Dec unconfirmed"},
+  {"category": "base_rate", "query": "subasta bonos obligaciones diciembre 2025 ratio cobertura", "by": "scout-2", "status": "done", "finding": "Dec 2025 1.9x incl linker"},
+  {"category": "base_rate", "query": "subasta bonos obligaciones diciembre 2024 solicitado adjudicado", "by": "scout-2", "status": "done", "finding": "5 Dec 2024 amounts not found; later Dec 2024 auction cancelled"},
+  {"category": "base_rate", "query": "Tesoro subasta bonos obligaciones 2026 demanda millones adjudicado", "by": "scout-2", "status": "done", "finding": "2026 aggregates: 19 Feb ~2.3, 19 Mar ~2.2, 6 Aug 2.30 ex-linker"},
+  {"category": "base_rate", "query": "Tesoro subasta bonos obligaciones 7 diciembre 2023 demanda millones adjudica", "by": "scout-2", "status": "done", "finding": "7 Dec 2023 3,430m allotted; no demand figure"},
+  {"category": "consensus", "query": "Tesoro objetivo emisión diciembre 2026 bonos", "by": "main", "status": "skipped", "finding": "covered by scout-1"},
+  {"category": "other", "query": "subasta bonos obligaciones 5 noviembre 2026 resultado", "by": "main", "status": "skipped", "finding": "tesoro.es page gave 5 Nov obligación line"}
+],
+ "adjustments": [
+  {"event": "December auctions are small and the Dec 2025 nominal aggregate was 1.88; Nov 2026 inconclusive-election uncertainty (unverified)", "date": "2025-12-04", "effect": "-0.10 on median vs last value 2.21 (to ~2.05 with smaller pull from 15 Oct 2.09 and early-autumn obligación lines ~1.7-1.8)", "sources": [1, 2, 4]}
+ ]}
