@@ -1,0 +1,31 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch riksdagen.se/sv/ledamoter-och-partier/partierna/centerpartiet", "by": "main", "status": "done", "finding": "Antal ledamöter 25 on 2026-11-30"},
+  {"category": "resolution_source", "query": "WebFetch riksdagen Centerpartiet page (scout)", "by": "scout-2", "status": "done", "finding": "25 C MPs on 2026-11-30; 25 C yes for Thand Ringqvist 3 Nov"},
+  {"category": "news", "query": "Centerpartiet riksdagsledamöter röstade nej Kristersson lämnar partiet", "by": "main", "status": "done", "finding": "7 no votes, Nordin & Lundgren abstained; only local politicians (Sundbyberg) left"},
+  {"category": "news", "query": "Birgitta Ohlsson Centerpartiet lämnar", "by": "main", "status": "done", "finding": "Kvartal 30 Nov: Ohlsson will think over future over Christmas, no decision 'i affekt'"},
+  {"category": "news", "query": "Demirok Ådahl politisk vilde", "by": "main", "status": "done", "finding": "Demirok: 'all views have a place in C'; Ådahl holds line vs SD"},
+  {"category": "news", "query": "Anna Lasses Emmy Ahlstedt stannar i Centerpartiet", "by": "main", "status": "done", "finding": "SR 30 Nov: Ahlstedt will not leave C; Lasses expects group to work together"},
+  {"category": "schedule", "query": "riksdagen anmälan ändrad partibeteckning december 2026", "by": "main", "status": "done", "finding": "no Dec 2026 notice; procedure: chamber announcement after MP notifies"},
+  {"category": "markets", "query": "Polymarket Kalshi Manifold Centerpartiet riksdagsledamot lämnar", "by": "main", "status": "done", "finding": "no market on C MPs leaving; only PM markets"},
+  {"category": "news", "query": "Thand Ringqvist fler avhopp riksdagsgruppen väntas", "by": "main", "status": "done", "finding": "only general pre-vote warnings of avhopp"},
+  {"category": "news", "query": "Caroline Schmidt Birte Sandberg Centerpartiet nej Kristersson", "by": "main", "status": "done", "finding": "no statements from Schmidt/Sandberg on leaving"},
+  {"category": "base_rate", "query": "Liberalerna riksdagsledamot lämnade partiet efter Tidöavtalet 2022 politisk vilde", "by": "main", "status": "done", "finding": "no L MP left over Tidö 2022"},
+  {"category": "news", "query": "Ådahl \"finns frågor man måste offra allt för\"", "by": "main", "status": "done", "finding": "Ådahl urged anti-SD members to stay in the party"},
+  {"category": "base_rate", "query": "Centerpartiet riksdagsledamot lämnade partiet januariavtalet 2019 vilde", "by": "main", "status": "done", "finding": "Helena Lindahl voted against January agreement, stayed in C"},
+  {"category": "disconfirmation", "query": "C-ledamot hoppar av lämnar riksdagsgruppen blir vilde Centerpartiet regering", "by": "main", "status": "done", "finding": "TV4 (29 Nov): C leadership expects several departures from Riksdag group / MPs giving up seats; Ohlsson & Demirok said they could leave", "tests": "assumption that the dissenting MPs stay in the party through 11 Dec (P(0) ~0.6)"},
+  {"category": "disconfirmation", "query": "Birgitta Ohlsson Aftonbladet politiska framtid affekt", "by": "main", "status": "done", "finding": "Ohlsson decision deferred to Christmas", "tests": "assumption that Ohlsson does not leave before 11 Dec"},
+  {"category": "news", "query": "Birte Sandberg Centerpartiet riksdagen", "by": "main", "status": "done", "finding": "C member since 1985, no exit signal"},
+  {"category": "news", "query": "Caroline Schmidt C riksdagsledamot röstade nej kommentar", "by": "main", "status": "done", "finding": "no quote from Schmidt"},
+  {"category": "base_rate", "query": "Centerpartiet riksdagsledamöter röstade mot partilinjen lämnar partiet politisk vilde", "by": "scout-2", "status": "done", "finding": "Ternström (C) left after nuclear vote June 2026; Lindahl stayed"},
+  {"category": "base_rate", "query": "Ternström lämnar Centerpartiet kärnkraft röstade nej sju centerpartister", "by": "scout-2", "status": "done", "finding": "1 of 2 nuclear rebels left"},
+  {"category": "news", "query": "Centerpartiet ledamöter röstade mot statsminister Kristersson november 2026 avhopp", "by": "scout-2", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "Centerpartiet riksdagsledamot lämnar partiet efter fyrpartiregering Kristersson Ohlsson Demirok Ådahl", "by": "scout-2", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "Centerpartiet sju riksdagsledamöter röstade nej Kristersson statsminister lämnar partiet", "by": "scout-1", "status": "done", "finding": "nothing dated 29-30 Nov found"},
+  {"category": "news", "query": "Ohlsson Demirok Ådahl politisk vilde Centerpartiet", "by": "scout-1", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "C-ledamöter röstade nej Kristersson regering Centerpartiet Thand Ringqvist konsekvenser Ohlsson Lasses", "by": "scout-1", "status": "done", "finding": "TV4: C split, anger"},
+  {"category": "news", "query": "Birgitta Ohlsson röstade nej Kristersson statsminister Centerpartiet sju ledamöter", "by": "scout-1", "status": "done", "finding": "Ohlsson ex-Liberal, joined C March 2026"}
+],
+ "adjustments": [
+  {"event": "Post-vote statements: Ahlstedt stays, Demirok/Lasses de-escalate, Ohlsson defers decision to Christmas", "date": "2026-11-30", "effect": "P(0) from ~0.50 to ~0.62", "sources": [3, 4, 5, 6]},
+  {"event": "TV4: C leadership expects several departures / MPs giving up seats", "date": "2026-11-29", "effect": "fatter right tail: P(>=2) ~0.16", "sources": [7]}
+]}
