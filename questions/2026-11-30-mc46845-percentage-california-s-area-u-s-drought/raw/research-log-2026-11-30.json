@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch droughtmonitor.unl.edu StateDroughtMonitor.aspx?CA", "by": "main", "status": "done", "finding": "page loaded map valid 2026-11-24 but table rows not rendered to fetcher"},
+  {"category": "resolution_source", "query": "WebFetch drought.gov/states/california", "by": "main", "status": "done", "finding": "Data valid 11/24/26: D0 28.8%, D1 3.7%, D2-D4 0 -> D0-D4 32.5%, matches question text"},
+  {"category": "resolution_source", "query": "WebFetch usdmdataservices API CA statistics Sep-Nov 2026", "by": "main", "status": "done", "finding": "empty response (fetch failed)"},
+  {"category": "resolution_source", "query": "WebFetch USDM national summary 2026-11-24", "by": "main", "status": "done", "finding": "CA improvements; SWE 350% of median; QPF Nov24-Dec1 2-5+ in NorCal, 1-3 in Sierra; 6-10 day wet centred on CA"},
+  {"category": "resolution_source", "query": "WebFetch USDM national summary 2026-11-17", "by": "main", "status": "done", "finding": "widespread improvements SE California; heavy precip NW CA; Sierra 50-100 in snow forecast"},
+  {"category": "news", "query": "California storm forecast December 2026 rain", "by": "main", "status": "done", "finding": "only 2025 results"},
+  {"category": "news", "query": "California atmospheric river early December 2026 Sierra snow", "by": "main", "status": "done", "finding": "only older years"},
+  {"category": "news", "query": "WebFetch weatherwest.com", "by": "main", "status": "done", "finding": "Nov 28 2026 post: high-impact SoCal storm Tuesday (Dec 1), 2-5+ in locally; NorCal rain from Sunday, Sierra snow later in week; active pattern through mid-Dec"},
+  {"category": "news", "query": "WebFetch weatherwest.com/archives", "by": "main", "status": "done", "finding": "Nov 28 and Nov 11 2026 post titles confirm active statewide pattern"},
+  {"category": "news", "query": "California storm Tuesday December 1 2026 Southern California flash flood", "by": "main", "status": "done", "finding": "no 2026 coverage indexed"},
+  {"category": "upcoming_events", "query": "WebFetch CPC 6-10/8-14 day prognostic discussion", "by": "main", "status": "done", "finding": "issued 2026-11-30: Dec 6-10 above-normal precip all CA; Dec 8-14 NorCal above, SoCal near-normal"},
+  {"category": "markets", "query": "Kalshi drought monitor California market", "by": "main", "status": "done", "finding": "none found; only Manifold long-dated drought markets"},
+  {"category": "base_rate", "query": "\"drought monitor\" California November 2026 abnormally dry", "by": "main", "status": "done", "finding": "Aug 2026: 7% D1-D2 + 58% D0; interior SoCal dryness since spring; N Nevada drought worsened WY2026"},
+  {"category": "base_rate", "query": "drought monitor California abnormally dry removed December 2022 January 2023 percent week", "by": "main", "status": "done", "finding": "2023 ARs: USDM removed categories over several weeks, roughly 1 category per week; lag behind precipitation"},
+  {"category": "base_rate", "query": "WebFetch yahoo 'one corner of California remains abnormally dry'", "by": "main", "status": "done", "finding": "Feb 2026: D0 lingered in Del Norte despite wet weather - D0 persistence"},
+  {"category": "base_rate", "query": "WebFetch drought.gov SoCal drought early warning outlook 2026-11-05", "by": "main", "status": "done", "finding": "D0/drought developed in interior SoCal since spring; Oct rain removed some"},
+  {"category": "disconfirmation", "query": "California dry weather ridge first week December 2026", "by": "main", "status": "done", "finding": "no 2026 dry-ridge forecast found; CPC and Weather West both show wet Dec 1-10", "tests": "assumption that the wet pattern continues Dec 2-8 and D0 keeps shrinking from 32.5% (median ~17%)"},
+  {"category": "disconfirmation", "query": "drought monitor northeastern California Modoc Lassen abnormally dry November 2026", "by": "main", "status": "done", "finding": "Modoc driest Jan-Jun on record, Lassen D1 in June; N Nevada D3-D4: remaining D0/D1 likely in NE CA/Great Basin with long-term deficits that USDM removes slowly", "tests": "assumption that the remaining D0 is short-term and removable by more storms"}
+],
+ "adjustments": [
+  {"event": "Wet pattern forecast through Dec 8 (Tuesday Dec 1 SoCal storm, NorCal rain, Sierra snow; CPC Dec 6-10 above normal)", "date": "2026-11-30", "effect": "median from 32.5 (persistence) to ~17", "sources": [3, 4, 5]},
+  {"event": "Remaining D0/D1 likely in NE California/Great Basin with long-term deficits (slow USDM removal)", "date": "2026-11-30", "effect": "keeps p75-p95 near 24-33, floor near D1 3.7", "sources": [6, 7]}
+ ]}
