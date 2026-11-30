@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "SPCX SpaceX stock price November 30 2026", "by": "main", "status": "done", "finding": "Intraday Nov 30 ~$135.7-136.2 (Google Finance, Fool, CoinGecko); prior close $133.59 (Nov 27)"},
+  {"category": "resolution_source", "query": "SpaceX stock closed Monday November 30 2026 SPCX close", "by": "main", "status": "done", "finding": "Nov 30 close $137.92 (+3.24%), confirmed by Yahoo history fetch and JournalArta; question text's $135.77 was intraday"},
+  {"category": "news", "query": "SpaceX stock lockup expiration December 8 shares", "by": "main", "status": "done", "finding": "Up to 797.6M shares (~5.9% of outstanding) sellable from Dec 8 (after close); float to ~40%"},
+  {"category": "news", "query": "SpaceX Tesla merger report banks all-stock", "by": "main", "status": "done", "finding": "WSJ Nov 29: all-stock SpaceX-Tesla merger talks, possible agreement by year-end; some hoped by Tesla annual meeting Dec 3"},
+  {"category": "news", "query": "SpaceX shares rise Monday merger talks Tesla November 30", "by": "main", "status": "done", "finding": "Conflicting: SPCX slipped premarket, closed up ~3%; Tesla +3-4%"},
+  {"category": "markets", "query": "SPCX implied volatility options SpaceX", "by": "main", "status": "done", "finding": "Short-dated ATM IV ~70% (MarketChameleon), 30d IV ~58-75%; 7-day expected move +/-9.7%"},
+  {"category": "markets", "query": "Polymarket Kalshi SpaceX stock price December", "by": "main", "status": "done", "finding": "No liquid SPCX price market; Polymarket ~50% Tesla-SpaceX merger announced by Dec 31; Kalshi 12c signed agreement before December"},
+  {"category": "base_rate", "query": "IPO lockup expiration abnormal return study stock price decline", "by": "main", "status": "done", "finding": "Field & Hanka: -0.74% day, -1.61% 5-day CAR; Brav & Gompers ~-2% permanent"},
+  {"category": "base_rate", "query": "SpaceX stock October 22 lockup drop shares fall", "by": "main", "status": "done", "finding": "Oct 22 unlock: -5.4% to -9% amid tech selloff; of six earlier unlocks 2 fell ~4%, 2 flat, 2 rose"},
+  {"category": "base_rate", "query": "SpaceX SPCX historical volatility daily moves since IPO", "by": "main", "status": "done", "finding": "Realised annualised vol ~80% Jun 12-Nov 27 (blog, unverified); beta 2.56"},
+  {"category": "consensus", "query": "SpaceX stock analysts upgrade buy rating price target December", "by": "main", "status": "done", "finding": "Consensus target ~$255 (41 analysts); Deutsche Buy $250 Nov 30; Jefferies Buy $210 Nov 23; MS $300"},
+  {"category": "news", "query": "SpaceX stock SPCX news this week", "by": "scout-1", "status": "done", "finding": "No items dated Nov 16-30 found"},
+  {"category": "consensus", "query": "SpaceX analyst price target SPCX consensus", "by": "scout-1", "status": "done", "finding": "Avg targets $226-257 across trackers (stale dates)"},
+  {"category": "news", "query": "SpaceX shares November 2026 Starship Starlink stock falls OR rises", "by": "scout-1", "status": "done", "finding": "Nothing recent; Starship news historically moved stock <1-3%"},
+  {"category": "news", "query": "SpaceX shares Musk donation pledge November 27", "by": "scout-1", "status": "done", "finding": "Oct 19 pledge of one share per US child; no Nov 27 detail found"},
+  {"category": "disconfirmation", "query": "SpaceX SPCX stock lock-up expiration December shares", "by": "scout-2", "status": "done", "finding": "Prior unlock reactions mixed; some say float reaches ~58%; no evidence lockup already fully priced", "tests": "median ~1.5% below last close because of the Dec 8 lock-up overhang"},
+  {"category": "disconfirmation", "query": "SpaceX SPCX Nasdaq-100 inclusion S&P 500 fast entry index", "by": "scout-2", "status": "done", "finding": "Already in Nasdaq-100 (Jul 7); S&P 500 not before mid-2027 - no index catalyst either way", "tests": "median ~1.5% below last close because of the Dec 8 lock-up overhang"},
+  {"category": "upcoming_events", "query": "SpaceX stock first day close Starship launch December analyst", "by": "scout-2", "status": "done", "finding": "No scheduled Starship launch Dec 1-11 found"},
+  {"category": "markets", "query": "SPCX shares options implied volatility short interest SpaceX", "by": "scout-2", "status": "done", "finding": "IV range 50-163% since listing; short interest estimates 5-7% of float (S3) vs 63% on loan (Ortex, Aug)"}
+],
+ "adjustments": [
+  {"event": "Final 180-day lock-up release of up to 797.6M shares on Dec 8", "date": "2026-12-08", "effect": "-1.5% on the median", "sources": [3, 5]},
+  {"event": "WSJ report of SpaceX-Tesla all-stock merger talks, possible deal by Dec 3 or year-end", "date": "2026-11-29", "effect": "fat tails (Student-t df=4) instead of normal; no median shift", "sources": [6, 7]}
+]}
