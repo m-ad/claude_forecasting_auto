@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "fetch https://eprint.iacr.org/days/7", "by": "main", "status": "done", "finding": "Highest 2026 report 2026/3090, updated 2026-11-29; 3081-3089 dated 2026-11-27 (fetched 2026-11-30)"},
+  {"category": "resolution_source", "query": "fetch https://eprint.iacr.org/2026/2766 and /2026/2900", "by": "main", "status": "done", "finding": "2026/2766 received 2026-11-04 approved 11-05; 2026/2900 received 2026-11-15"},
+  {"category": "resolution_source", "query": "Cryptology ePrint Archive 2026 papers count", "by": "main", "status": "done", "finding": "byyear page: 2026 3012 papers (snapshot), 2025 2337, 2024 2100, 2023 1971"},
+  {"category": "resolution_source", "query": "eprint.iacr.org 2026/3100", "by": "main", "status": "done", "finding": "nothing indexed for 2026/3100 yet"},
+  {"category": "resolution_source", "query": "\"2026/3095\" eprint", "by": "main", "status": "done", "finding": "nothing relevant (unrelated identifiers)"},
+  {"category": "news", "query": "IACR ePrint archive December 2026", "by": "main", "status": "done", "finding": "nothing on volume; 2026/3020 received 11-24"},
+  {"category": "news", "query": "IACR news ePrint report November 29 2026", "by": "main", "status": "done", "finding": "IACR news feed still posting ePrint items on 29 Nov; normal operation"},
+  {"category": "news", "query": "IACR ePrint submissions surge 2026 LLM generated papers moderation", "by": "main", "status": "done", "finding": "no ePrint-specific policy; arXiv rate-limited AI submissions Oct 2026 (context for 2026 growth)"},
+  {"category": "news", "query": "IACR ePrint editors approval delay new policy 2026", "by": "main", "status": "done", "finding": "no new approval-delay policy found"},
+  {"category": "markets", "query": "IACR ePrint report number prediction market Manifold", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "markets", "query": "Polymarket Kalshi cryptography paper preprint count", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "base_rate", "query": "IACR ePrint 2025 total number of papers", "by": "main", "status": "done", "finding": "2025: 2337 papers; 2026 already >3000"},
+  {"category": "base_rate", "query": "fetch eprint 2025/2050, 2025/2150, 2025/2200, 2025/2250", "by": "main", "status": "done", "finding": "2025: 2050 rcvd 11-06, 2150 rcvd 11-25, 2200 rcvd 12-05, 2250 rcvd 12-15 -> ~5/day Nov and early Dec, no early-Dec slowdown"},
+  {"category": "base_rate", "query": "fetch eprint 2024/1900, 2024/1950, 2024/2000", "by": "main", "status": "done", "finding": "2024: 1900 rcvd 11-22, 1950 rcvd 12-02, 2000 rcvd 12-11 -> 5.0-5.6/day; no early-Dec slowdown"},
+  {"category": "base_rate", "query": "eprint.iacr.org 2024 papers per year growth statistics", "by": "main", "status": "done", "finding": "growth 6.5% (2024), 11% (2025), ~40%+ (2026)"},
+  {"category": "upcoming_events", "query": "Eurocrypt 2027 submission deadline", "by": "main", "status": "done", "finding": "deadline 2026-09-17; early rejections 2026-11-30; rebuttal to 12-05"},
+  {"category": "upcoming_events", "query": "Eurocrypt 2027 early rejection notification ePrint", "by": "main", "status": "done", "finding": "early rejects notified 2026-11-30, free to resubmit elsewhere -> possible small posting bump"},
+  {"category": "upcoming_events", "query": "PKC 2027 submission deadline", "by": "main", "status": "done", "finding": "PKC 2027 notification 2026-11-26 -> accepted papers posted, may explain late-Nov spike"},
+  {"category": "upcoming_events", "query": "Crypto 2027 submission deadline February", "by": "main", "status": "done", "finding": "nothing relevant for IACR Crypto 2027; CiC deadline 2027-02-02"},
+  {"category": "disconfirmation", "query": "IACR ePrint December slowdown submissions holidays", "by": "main", "status": "done", "finding": "no data on slowdown; ToSC deadline 2026-12-01; 2024/2025 data show no slowdown before mid-Dec", "tests": "that the late-November pace of ~14-18/day persists through Dec 10 (no early-December slowdown) rather than reverting to ~12/day"}
+],
+ "adjustments": [
+  {"event": "Late-Nov 2026 pace acceleration to ~18/day (Nov 23-28), partly around PKC 2027 notification", "date": "2026-11-28", "effect": "+10 on the median vs the 24-day average pace (13.5/day)", "sources": [1, 2]}
+]}
