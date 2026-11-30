@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "30-year Treasury yield November 30 2026", "by": "main", "status": "done", "finding": "FRED DGS30 5.43% on 2026-11-12; no Nov 30 print in snippets"},
+  {"category": "resolution_source", "query": "30-year bond auction November 12 2026 high yield", "by": "main", "status": "done", "finding": "Nov 12 2026: $25bn at 5.441%, WI 5.437%, tail 0.4bp, BTC 2.36"},
+  {"category": "resolution_source", "query": "WebFetch home.treasury.gov daily par yield curve Nov 2026", "by": "main", "status": "done", "finding": "30y par: 11/12 5.43, 11/13 5.47, 11/20 5.31, 11/25 5.24, 11/27 5.33"},
+  {"category": "news", "query": "Treasury yields today long bond November 30", "by": "main", "status": "done", "finding": "nothing dated Nov 30; question text says 5.30-5.31% on Nov 30"},
+  {"category": "news", "query": "Fed December 2026 rate hike expectations", "by": "main", "status": "done", "finding": "Citi expects Dec hike; futures ~94% (mid-Oct); question says ~96%"},
+  {"category": "markets", "query": "Kalshi 30-year Treasury yield December 2026", "by": "main", "status": "done", "finding": "no Kalshi market on Dec 10 level found; only dated hourly contracts"},
+  {"category": "markets", "query": "Polymarket Fed December 2026 decision", "by": "main", "status": "done", "finding": "Polymarket (CryptoSlate sync Nov 16): 25bp hike 87.5%, 50+bp 9.3%, hold 3.4%"},
+  {"category": "base_rate", "query": "30-year Treasury yield daily volatility 2026", "by": "main", "status": "done", "finding": "V-Lab GARCH ~11.8% annualised (Jun 2026); Nov 2026 realised ~5bp/day from Treasury par data"},
+  {"category": "base_rate", "query": "30-year bond auction tail when-issued 2026", "by": "main", "status": "done", "finding": "2026 tails: Apr +0.5, May +0.5, Sep -2.7 (stop-through), Oct +0.1, Nov +0.4 bp"},
+  {"category": "disconfirmation", "query": "bond selloff long end term premium December 2026", "by": "main", "status": "done", "finding": "Sept 2026 global rout drivers (Iran war inflation, supply) persist; nothing December-specific", "tests": "median near current 5.31% secondary yield (random walk + ~1bp tail); tests whether a hawkish FOMC/CPI drift makes upside skew more likely"},
+  {"category": "upcoming_events", "query": "November 2026 CPI forecast consensus", "by": "main", "status": "done", "finding": "Nov CPI due Dec 10 08:30 ET, no consensus yet; Oct CPI +0.4% m/m, core 0.0"},
+  {"category": "upcoming_events", "query": "November 2026 jobs report expectations payrolls", "by": "main", "status": "done", "finding": "no Nov 2026 consensus found; Oct consensus was 65k"},
+  {"category": "consensus", "query": "Treasury yield outlook December 2026 strategists", "by": "main", "status": "done", "finding": "Reuters poll: 10y ~5% in 3 months, risks tilted higher (28 of 30)"},
+  {"category": "news", "query": "10-year Treasury yield November 27 2026", "by": "main", "status": "done", "finding": "10y 5.16% Nov 13 (high), back to 4.94% Nov 27"},
+  {"category": "schedule", "query": "Treasury 30-year reopening December 10 2026 auction size", "by": "main", "status": "done", "finding": "Nov refunding kept coupon sizes; Dec cuts to bills only; reopening likely $22bn"},
+  {"category": "other", "query": "long bond demand foreign buyers Treasury buyback 2026", "by": "main", "status": "done", "finding": "Long-end buybacks doubled from Sep 2026; foreign private demand down; mixed"}
+],
+ "adjustments": [
+  {"event": "Heavy event risk before/at auction (FOMC Dec 9 with SEP, CPI Dec 10 morning, NFP Dec 4)", "date": "2026-12-10", "effect": "widen sd from ~14bp to ~16bp; slight upside skew", "sources": [3, 4, 6]},
+  {"event": "typical 30y auction tail vs WI in 2026 (+0.1 to +0.5bp, soft Nov demand)", "date": "2026-11-12", "effect": "+1bp on the median", "sources": [2, 5]}
+]}
