@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch investing.com oracle-corporation-cds-5-year-usd-historical-data", "by": "main", "status": "done", "finding": "Latest Price 364.250 (Nov 26 2026); 367.5 Nov 25; 362.5 Nov 24; 329.0 Nov 23; 296.0 Nov 13; 293.0 Oct 30; 52w range 78.589-372.5"},
+  {"category": "resolution_source", "query": "Oracle Corporation CDS 5 Year USD ORCL5YUSAX", "by": "main", "status": "done", "finding": "no live quote beyond investing page; older reports 106bp Nov 2025, 139bp Dec 2025, 203bp Jul 2026"},
+  {"category": "news", "query": "Oracle credit default swap spread November 2026", "by": "main", "status": "done", "finding": "reports of 295-315bp (CNBC) early Nov 2026; no late-Nov article found"},
+  {"category": "news", "query": "Oracle CDS record high this week", "by": "main", "status": "done", "finding": "nothing dated week of Nov 30 2026"},
+  {"category": "news", "query": "Oracle bonds credit spreads AI debt selloff", "by": "main", "status": "done", "finding": "IFR Nov 2026: hyperscaler CDS imply downgrades; post-midterm selloff"},
+  {"category": "news", "query": "Oracle stock news November 27 2026", "by": "main", "status": "done", "finding": "nothing dated Nov 27; $10bn notes + stock offering 4 Nov; earnings date conflicting Dec 9/10/14"},
+  {"category": "markets", "query": "Polymarket Kalshi Oracle CDS spread market", "by": "main", "status": "done", "finding": "no prediction market found"},
+  {"category": "base_rate", "query": "Oracle CDS December 2025 peak then fell", "by": "main", "status": "done", "finding": "Dec 2025 earnings pushed CDS to then-record ~139bp; continued rising into 2026"},
+  {"category": "disconfirmation", "query": "Oracle default swaps tighten rally late November 2026", "by": "main", "status": "done", "finding": "no evidence of a tightening or of a further leg wider after Nov 26", "tests": "the spread stays roughly flat/mean-reverts below 400 absent an Oracle catalyst before Dec 10"},
+  {"category": "disconfirmation", "query": "Oracle CDS 400 basis points", "by": "main", "status": "done", "finding": "no report of 400bp; outlier 1,000bp claims unreliable", "tests": "the spread stays roughly flat/mean-reverts below 400 absent an Oracle catalyst before Dec 10"},
+  {"category": "upcoming_events", "query": "Oracle fiscal second quarter 2027 results date announced", "by": "main", "status": "done", "finding": "not officially announced in results; calendars say Dec 9/10 or Dec 14; question says IR lists Dec 14"},
+  {"category": "news", "query": "hyperscaler CDS widening AI credit November 2026 CoreWeave SoftBank", "by": "main", "status": "done", "finding": "CoreWeave ~1,155bp Nov 6; Oracle ~305bp early Nov (IFR)"},
+  {"category": "resolution_source", "query": "Oracle S&P Global Market Intelligence CDS 356 record", "by": "main", "status": "done", "finding": "no direct confirm of 356; IFR ~305bp early Nov"},
+  {"category": "news", "query": "Oracle OpenAI news November 28 2026", "by": "main", "status": "done", "finding": "nothing late-Nov; Oct 27 AI World partnership"},
+  {"category": "consensus", "query": "Oracle downgrade junk Moody's S&P review November 2026", "by": "main", "status": "done", "finding": "S&P BBB- since Jul 9 2026; Moody's Baa2 neg; no junk action found"},
+  {"category": "news", "query": "stock market November 30 2026 tech AI stocks", "by": "main", "status": "done", "finding": "no Nov 30 coverage; mid-Nov AI rebound"}
+],
+ "adjustments": [
+  {"event": "Steep momentum: Investing series +23% from 296 (Nov 13) to 364 (Nov 26)", "date": "2026-11-26", "effect": "+5 pp over driftless lognormal", "sources": [1]},
+  {"event": "Possible Q2 FY27 earnings on Dec 9/10 per third-party calendars (IR says Dec 14)", "date": "2026-11-30", "effect": "+3 pp", "sources": [5]}
+]}
