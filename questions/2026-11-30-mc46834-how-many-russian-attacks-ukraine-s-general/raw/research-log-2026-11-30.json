@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "ukrinform war update Kostiantynivka sector Russian attacks November 2026", "by": "main", "status": "done", "finding": "Nov 3 2026: 24 assaults on Kostiantynivka axis (Kyiv Post); Ukrinform UA headlines 116/130 clashes, Kostiantynivka hottest"},
+  {"category": "resolution_source", "query": "\"Kostiantynivka sector\" Russian attacks recorded war update clashes November 2026", "by": "main", "status": "done", "finding": "same set; nothing new after Nov 4"},
+  {"category": "resolution_source", "query": "ukrinform war update clashes front line past day Kostiantynivka sector Russian attacks recorded", "by": "main", "status": "done", "finding": "Morning counts: Nov 23 18, Nov 24 16, Nov 25 7, Nov 29 15 (Ukrinform)"},
+  {"category": "resolution_source", "query": "Костянтинівському напрямку атак Генштаб листопад 2026", "by": "main", "status": "done", "finding": "Evening (22:00) counts Nov 10: 14, Nov 15: 18 - partial-day, not resolution figures"},
+  {"category": "news", "query": "Kostiantynivka ceasefire humanitarian mission December 2026", "by": "main", "status": "done", "finding": "Only the Nov 12 Putin proposal; Ukraine rejects; no mission planned (Lubinets Nov 13)"},
+  {"category": "news", "query": "ISW Kostiantynivka assessment November 2026", "by": "main", "status": "done", "finding": "Russia in NW Kostiantynivka by Nov 4; city still contested"},
+  {"category": "news", "query": "Lavrov Kostiantynivka humanitarian initiative 30 November", "by": "main", "status": "done", "finding": "nothing new beyond the question text"},
+  {"category": "news", "query": "Kostiantynivka Russian assault intensify late November 2026 Druzhkivka", "by": "main", "status": "done", "finding": "nothing dated late Nov 2026"},
+  {"category": "news", "query": "DeepState Kostiantynivka situation end of November 2026", "by": "main", "status": "done", "finding": "nothing dated late Nov 2026"},
+  {"category": "markets", "query": "Polymarket Russia Ukraine ceasefire December 2026", "by": "main", "status": "done", "finding": "Polymarket ceasefire by Dec 31 2026 ~9.5% (Nov 5 report); no market on the attack count"},
+  {"category": "markets", "query": "Polymarket Russia capture Kostiantynivka by", "by": "main", "status": "done", "finding": "Polymarket capture-by markets exist; prices undated/inconsistent"},
+  {"category": "base_rate", "query": "ukrinform Kostiantynivka sector Russian attacks October 2026", "by": "main", "status": "done", "finding": "undated older daily counts 10-21"},
+  {"category": "base_rate", "query": "armyinform Костянтинівському напрямку Генштаб ЗСУ 2026 атак за добу", "by": "main", "status": "done", "finding": "Jul 10 33, Jul 31 45, Aug 16 28, Sep 15 29: higher intensity in summer/autumn than Nov"},
+  {"category": "disconfirmation", "query": "Kostiantynivka local ceasefire agreed Ukraine Russia", "by": "main", "status": "done", "finding": "No local ceasefire ever agreed (July 2026 proposal rejected too)", "tests": "that daily counts stay in the recent 7-18 range (no local ceasefire, no surge back to summer 25-45/day levels)"},
+  {"category": "schedule", "query": "General Staff Kostiantynivka axis merged Kramatorsk sector reporting", "by": "main", "status": "done", "finding": "No merger; Kostiantynivka still a separate grouping as of Nov 30 update"},
+  {"category": "upcoming_events", "query": "Witkoff Kushner peace talks December 2026 Ukraine", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Downtrend in Kostiantynivka daily counts from summer (28-45) to late November (7-18)", "date": "2026-11-29", "effect": "median at ~26 (recent-pair sums 21-27) rather than the Nov-wide mean pair ~31", "sources": [1, 2, 3, 4]}
+ ]}
