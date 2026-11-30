@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "news", "query": "November 2026 federal deficit Treasury", "by": "main", "status": "done", "finding": "No Nov 2026 figure yet; Oct 2026 MTS $404bn, Treasury calendar-adjusted $285bn (+49% / +$94bn YoY) (247wallst 2026-11-13)"},
+  {"category": "markets", "query": "Kalshi federal budget deficit November 2026", "by": "main", "status": "done", "finding": "No monthly-deficit market found; only annual deficit/GDP markets"},
+  {"category": "resolution_source", "query": "Monthly Treasury Statement October 2026 deficit $404 billion", "by": "main", "status": "done", "finding": "Oct 2026 $404.06bn, receipts $368.9bn (-9%), outlays $773bn (+12%); CBO advance $409bn"},
+  {"category": "base_rate", "query": "CBO monthly budget review November 2025 deficit adjusted timing shifts back pay shutdown", "by": "main", "status": "done", "finding": "CBO est Nov 2025 $155bn (final MTS $173.3bn); without timing shifts $261bn; $24bn below Nov 2024 on adjusted basis"},
+  {"category": "news", "query": "tariff refunds Treasury November 2026 customs receipts", "by": "main", "status": "done", "finding": "Refunds $134bn May-Sep 2026 vs $119bn gross; Aug-Sep net positive; gross ~$22-25bn/month"},
+  {"category": "disconfirmation", "query": "November 2025 federal outlays shutdown back pay SNAP benefits deficit CBO", "by": "main", "status": "done", "finding": "Nov 2025 USDA outlays -$11bn (-23%) due to lapse -> Nov 2025 base depressed; no back-pay figure found", "tests": "that November 2025's $173bn is a clean comparable base so Nov 2026 = 173 + ~$60bn underlying YoY deterioration (vs October's +$94-100bn adjusted)"},
+  {"category": "consensus", "query": "CRFB 12-month rolling deficit October 2026 November", "by": "main", "status": "done", "finding": "CRFB: rolling 12m $2.1tn through Oct 2026; CBO says adjusted October deficit up >$100bn YoY"},
+  {"category": "resolution_source", "query": "\"Daily Treasury Statement\" November 2026 withheld taxes deposits", "by": "main", "status": "done", "finding": "No Nov 2026 DTS tally found; TBAC Nov 2026 notes withheld +5%, non-withheld +9% FY2026"},
+  {"category": "resolution_source", "query": "Treasury monthly budget review October 2026 deficit CBO", "by": "scout-1", "status": "done", "finding": "CBO Oct 2026 $409bn: outlays +$89bn, revenue -$36bn YoY; customs $19.2bn vs $31.35bn"},
+  {"category": "consensus", "query": "Bipartisan Policy Center deficit tracker fiscal 2027 November 2026", "by": "scout-1", "status": "done", "finding": "No BPC November preview found"},
+  {"category": "news", "query": "tariff refunds Supreme Court customs receipts Treasury deficit November 2026", "by": "scout-1", "status": "done", "finding": "Refunds reportedly slowing since summer (unverified snippet)"},
+  {"category": "resolution_source", "query": "Daily Treasury Statement November 2026 deficit month to date customs refunds", "by": "scout-1", "status": "done", "finding": "Nothing relevant"},
+  {"category": "base_rate", "query": "CBO Monthly Budget Review November 2025 deficit $173 billion", "by": "scout-2", "status": "done", "finding": "Nov 2025: outlays $491bn/revenue $336bn per CBO; shift ~ $106bn"},
+  {"category": "news", "query": "CBO Monthly Budget Review October 2026", "by": "scout-2", "status": "done", "finding": "CRFB: Oct 2026 $409bn, 12m deficit 6.5% GDP"},
+  {"category": "disconfirmation", "query": "tariff refunds IEEPA Treasury November 2026 customs duties deficit", "by": "scout-2", "status": "done", "finding": "No Nov 2026 refund data; ~$122bn sent for disbursement by Sep 11, total owed est. $166bn -> some residual refund risk", "tests": "Nov 2026 deficit above Nov 2025 and not distorted by tariff refunds"},
+  {"category": "base_rate", "query": "November 2025 Monthly Treasury Statement deficit 173 billion", "by": "main", "status": "done", "finding": "JEC: Nov 2025 receipts $336.0bn, outlays $509.3bn, deficit $173.277bn (fetched)"}
+],
+ "adjustments": [
+  {"event": "Underlying FY2027 spending growth (Medicare, Social Security, defense, net interest) seen in October 2026 MTS", "date": "2026-11-12", "effect": "+$45bn on the median vs Nov 2025 base", "sources": [1, 2, 3]},
+  {"event": "Customs receipts down ~$12bn/month after IEEPA tariff ruling and refunds", "date": "2026-02-20", "effect": "+$12bn on the median", "sources": [3, 6]},
+  {"event": "November 2025 base depressed by shutdown lapse (USDA outlays -$11bn)", "date": "2025-12-08", "effect": "+$8bn on the median", "sources": [4, 5]},
+  {"event": "Receipts ex-customs growth (withheld/payroll) partly offsets", "date": "2026-11-12", "effect": "-$5bn on the median", "sources": [3]}
+]}
