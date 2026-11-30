@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Houthi Saree Jeddah port attack", "by": "main", "status": "done", "finding": "No 2026 Jeddah port item indexed; July 2026 claims on Aramco Jizan and Yanbu sites; late-Nov claims only in question text"},
+  {"category": "resolution_source", "query": "Houthis Jazan port strike November 2026", "by": "main", "status": "done", "finding": "13-14 Nov 2026 claims of missiles at Saudi forces in Jazan province; Jazan refinery repeatedly claimed Jul-Aug 2026"},
+  {"category": "resolution_source", "query": "Houthi attack Yanbu Saudi November 2026", "by": "main", "status": "done", "finding": "11-13 Nov 2026 claims on Yanbu pumping stations / oil facility (Al Jazeera 12 Nov, LWJ)"},
+  {"category": "resolution_source", "query": "Saree statement Saudi gas plants Shadqam Uthmaniyah", "by": "main", "status": "done", "finding": "29 Nov statement not indexed; nothing relevant"},
+  {"category": "news", "query": "Houthis Saudi Arabia news November 29 2026", "by": "main", "status": "done", "finding": "Index only to late Oct: Houthi missiles toward Mecca/Medina, Saudi ground offensive on west coast"},
+  {"category": "news", "query": "Houthis Saudi Red Sea ports target Jeddah warning shipping companies", "by": "main", "status": "done", "finding": "20 Jul 2026 HOCC email banning loading at any Saudi port; >70% Saudi crude via Yanbu"},
+  {"category": "news", "query": "Hodeidah coalition strike evacuation Houthis retaliate Jeddah", "by": "main", "status": "done", "finding": "Jul 2026 tit-for-tat pattern: coalition hits Hodeidah, Houthis fire at Jizan within hours"},
+  {"category": "news", "query": "Houthi claim Jazan refinery October 2026", "by": "main", "status": "done", "finding": "Jazan refinery claims 9 Aug and 13 Aug (two in five days); third in two weeks per oilprice"},
+  {"category": "markets", "query": "Polymarket Houthi Saudi Arabia", "by": "main", "status": "done", "finding": "Only expired July/Sept markets; no market on Dec 10-11 port attacks"},
+  {"category": "markets", "query": "Kalshi Houthi Saudi ceasefire market", "by": "main", "status": "done", "finding": "Polymarket 'effective ceasefire begins' leading outcome 11% (19 Oct); unattributed ~20% deal by 1 Jan 2027; no Kalshi market"},
+  {"category": "base_rate", "query": "Houthi Saudi frequency of attacks per day Red Sea ports September 2026", "by": "main", "status": "done", "finding": "No daily count; episodic waves Jul 25, Aug 9-13, Sep 8-25, Oct 5-25, Nov 11-14, Nov 25-29"},
+  {"category": "base_rate", "query": "Houthis halt attacks Saudi Arabia pause", "by": "main", "status": "done", "finding": "Precedents: Nov 2018, Sep 2019 (Mashat), Mar 2022 unilateral halts announced by Houthis"},
+  {"category": "disconfirmation", "query": "Houthi ceasefire proposal Saudi Oman Mashat", "by": "main", "status": "done", "tests": "that the late-Nov port-strike campaign continues through 10-11 Dec rather than pausing for the Mashat ceasefire offer", "finding": "Sep 2026 Saudi two-week truce proposal via Oman, Mashat 'escalation for escalation'; no late-Nov acceptance found"},
+  {"category": "disconfirmation", "query": "Saudi Houthi talks de-escalation truce December", "by": "main", "status": "done", "tests": "that the campaign continues", "finding": "Nothing for Dec 2026; Apr 2026 UN MCC talks in Amman"},
+  {"category": "disconfirmation", "query": "Saudi response Houthi ceasefire offer Sanaa airport reopen", "by": "main", "status": "done", "tests": "that Riyadh does not accept the offer before 10 Dec", "finding": "Only 2021 coverage; no late-2026 Saudi response found"}
+],
+ "adjustments": [
+  {"event": "Houthi declaration (after 25 Nov Hodeidah strike) that Jeddah and all Saudi Red Sea ports are targets, followed by port-qualifying claims on 25, 28 and 29 Nov", "date": "2026-11-29", "effect": "+20 pp vs a generic 2-day window", "sources": [1]},
+  {"event": "Mashat ceasefire offer via Oman (29-30 Nov) offering to halt port strikes", "date": "2026-11-30", "effect": "-10 pp", "sources": [1, 6]}
+ ]}
