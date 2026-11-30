@@ -1,0 +1,29 @@
+{"searches": [
+  {"category": "resolution_source", "query": "South Korea November 2026 exports MOTIE", "by": "main", "status": "done", "finding": "Full-Nov 2026 MOTIE release not yet out (due Dec 1 KST); Nov 1-10 $33.5bn, cumulative $963.6bn"},
+  {"category": "resolution_source", "query": "Korea Times Nov 1-20 2026 exports (WebFetch)", "by": "main", "status": "done", "finding": "Nov 1-20 2026: $77.4bn vs $38.4bn (+101.5%), daily $4.84bn, chips $38.5bn (49.7%)"},
+  {"category": "resolution_source", "query": "Korea exports November 1-20 2026 semiconductors customs", "by": "scout-1", "status": "done", "finding": "not indexed for scout; main fetched it"},
+  {"category": "news", "query": "Korea exports November 2026 record chips MOTIE", "by": "scout-1", "status": "done", "finding": "$1trn passed Nov 19 2026; Nov 1-10 +111.9%, chips +331.2%"},
+  {"category": "news", "query": "Korea October 2026 exports year-on-year semiconductors record", "by": "scout-1", "status": "done", "finding": "Oct 2026 $115.28bn +93.7%, chips $56.44bn +259.4%, daily avg $5.24bn +76%"},
+  {"category": "news", "query": "Korea exports first 20 days of November 2026 Korea Customs Service", "by": "scout-1", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "Korea exports Nov. 1-20 chips yoy '1st 20 days of November' Yonhap 2026", "by": "scout-1", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "Korea exports October 1-10 2026 year on year customs", "by": "main", "status": "done", "finding": "Oct 1-10 2026 $26.1bn ~+102%, 5.5 vs 3.5 working days, daily $4.75bn"},
+  {"category": "markets", "query": "Polymarket Kalshi South Korea exports", "by": "main", "status": "done", "finding": "Kalshi monthly KXSKEXPYOY markets exist; Nov 'Above 70%' ~98% (cached); no Dec 1-10 market"},
+  {"category": "consensus", "query": "Reuters poll South Korea November 2026 exports forecast", "by": "main", "status": "done", "finding": "Oct poll median +93.2% vs actual +93.7%; no Nov poll figure found"},
+  {"category": "consensus", "query": "수출 12월 전망 2026 반도체 증가율", "by": "main", "status": "done", "finding": "no Dec 2026 outlook; Dec 2025 full month $69.6bn +13.4%"},
+  {"category": "base_rate", "query": "Korea exports December 1-10 2025 17.3% semiconductors", "by": "scout-3", "status": "done", "finding": "Dec 1-10 2025 +17.3% ~$20.6bn; Dec 1-20 2025 +6.8%; Dec 2025 +13.4%"},
+  {"category": "base_rate", "query": "Korea exports first 10 days October 2026 semiconductors", "by": "scout-3", "status": "done", "finding": "Oct 1-10 'double'"},
+  {"category": "base_rate", "query": "Korea exports September 1-10 2026 year on year", "by": "scout-3", "status": "done", "finding": "Sep 1-10 ~+83%, Sep 1-20 ~+78%"},
+  {"category": "base_rate", "query": "Korea exports first 10 days of August 2026 on-year; first 10 days of July 2026", "by": "scout-3", "status": "done", "finding": "Aug 1-10 +45.3% (full Aug +68.7%); Jul 1-10 +53.9%"},
+  {"category": "base_rate", "query": "Korea exports first 10 days of June 2026 May 2026 April 2026 year on year customs", "by": "scout-3", "status": "done", "finding": "Jun 1-10 +85.9% (full Jun +70.9%); Apr 1-10 +36.7%"},
+  {"category": "base_rate", "query": "Korea exports first 10 days of March 2026 February 2026 January 2026 customs", "by": "scout-3", "status": "done", "finding": "Mar 1-10 +55.6%, Mar 1-20 +50.4%"},
+  {"category": "base_rate", "query": "Korea exports first 20 days of November 2026 on-year", "by": "scout-3", "status": "done", "finding": "not found by scout"},
+  {"category": "disconfirmation", "query": "Korea exports slowdown chip price correction risk 2027", "by": "scout-2", "status": "done", "finding": "BoK downside scenario only (10% chip price fall cuts 2027 chip exports $50-100bn); TrendForce: DRAM gains shrinking, NAND spot -20%; Dec 2025 base daily ~$2.42bn same as Nov 2025 base, so no base-effect cliff", "tests": "the assumption that the Nov 1-20 daily run-rate (~$4.8bn/day, ~+95-100% yoy) carries into Dec 1-10 without a sharp drop"},
+  {"category": "news", "query": "DRAM contract price December 2026 TrendForce", "by": "scout-2", "status": "done", "finding": "DRAM 4Q26 contract +10-15% QoQ, gains moderating; mobile talks stalled (Nov 18)"},
+  {"category": "news", "query": "memory chip price outlook Q1 2027 TrendForce DRAM NAND", "by": "scout-2", "status": "done", "finding": "NAND contract 0-5% down 1Q27; DRAM supply gap persists into 2027"},
+  {"category": "news", "query": "Korea exports November 2026 semiconductors surge December 1-10", "by": "scout-2", "status": "done", "finding": "Nov 1-10 +111.9%, chips +331%"},
+  {"category": "schedule", "query": "Korea Customs Service December 1-10 exports release date", "by": "main", "status": "skipped", "finding": "question text gives Dec 11 2026"}
+],
+ "adjustments": [
+  {"event": "Nov 11-20 2026 daily exports $5.17bn vs Nov 1-10 $4.46bn (late-November acceleration)", "date": "2026-11-23", "effect": "+5 pp on median vs early-month-only run-rate", "sources": [1, 2]},
+  {"event": "Memory price momentum fading (TrendForce DRAM/NAND bulletins)", "date": "2026-11-18", "effect": "lower tail widened, p5 to +60%", "sources": [6]}
+ ]}
