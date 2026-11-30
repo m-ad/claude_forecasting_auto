@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "INSP SitRep MVE-BDBV 28/11/2026 cas confirmés", "by": "main", "status": "done", "finding": "No Nov 28+ bulletin found; surfaced INRB-UMIE GitHub sitrep archive (latest sitrep there N°191, build 29 Nov)"},
+  {"category": "resolution_source", "query": "WebFetch ebola-tracker.org/en/reports", "by": "main", "status": "done", "finding": "Latest listed N°197 (27 Nov) 12,254; N°196 12,176; N°195 12,089; N°194 12,021"},
+  {"category": "resolution_source", "query": "WebFetch ebola-tracker.org database CSV tail (national rows 2-25 Nov)", "by": "main", "status": "done", "finding": "2 Nov 10,606; 9 Nov 11,042; 11 Nov 11,197; 16 Nov 11,504; 20 Nov 11,762; 25 Nov 12,089 -> 12-day increments 760-830"},
+  {"category": "news", "query": "Ebola Bundibugyo DRC news late November 2026", "by": "main", "status": "done", "finding": "Latest news mid-Nov: Africa CDC 15 Nov 'not under control'; ECDC 11,504 as of 17 Nov"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Ebola DRC cases 2026", "by": "main", "status": "done", "finding": "Only a Manifold DRC confirmed-cases-by-31-Dec market (no price retrieved); no real-money market on this count"},
+  {"category": "markets", "query": "Manifold confirmed Ebola Bundibugyo cases DRC by 31 December 2026", "by": "main", "status": "done", "finding": "Market page not surfaced; nothing usable"},
+  {"category": "base_rate", "query": "ECDC Ebola multi-country outbreak 2026 DRC weekly update", "by": "main", "status": "done", "finding": "ECDC 19 Nov: 11,504 confirmed as of 17 Nov; updated Thursdays"},
+  {"category": "news", "query": "Ebola RDC Ituri Nord-Kivu 29 novembre 2026", "by": "main", "status": "done", "finding": "Nothing dated 29 Nov; 9 Nov bulletin 11,042; Nord-Kivu 232 cases in prior week; ADF violence"},
+  {"category": "base_rate", "query": "WHO Disease Outbreak News DON630 Bundibugyo weekly confirmed cases trend", "by": "main", "status": "done", "finding": "DON630 not surfaced; earlier peak week 567 (epi wk 30); pace ~65-70/day since Sept"},
+  {"category": "resolution_source", "query": "INSP RDC Ebola bulletin 29 novembre 2026 cas confirmés", "by": "scout-1", "status": "done", "finding": "Nothing for 28-30 Nov"},
+  {"category": "resolution_source", "query": "ebola-tracker.org reports SitRep 198 Ebola DRC", "by": "scout-1", "status": "done", "finding": "Not published/indexed yet; latest N°197"},
+  {"category": "other", "query": "WHO Ebola Bundibugyo situation report epi week 47", "by": "scout-2", "status": "done", "finding": "No weekly counts for wks 46-48 beyond DON titles"},
+  {"category": "news", "query": "Ebola RDC nouveaux cas confirmés novembre 2026", "by": "scout-2", "status": "done", "finding": "9 Nov 11,042 / 52 new that day; ECDC 12-25 Nov ~60-65/day"},
+  {"category": "base_rate", "query": "2018-2020 Kivu Ebola outbreak weekly confirmed cases trajectory variability", "by": "scout-2", "status": "done", "finding": "Kivu mid-2019 weekly 68-91 for weeks; occasional 127->73 swings (~40%); slow decay"},
+  {"category": "disconfirmation", "query": "Ebola DRC cases declining slowdown late November 2026", "by": "scout-3", "status": "done", "finding": "No slowdown evidence; WHO AFRO: 21-day count to 7 Nov up 6% vs prior; Ituri declining, Nord-Kivu +31%", "tests": "daily increment stays ~65-80/day through 9 Dec (no sharp slowdown, no backlog surge)"},
+  {"category": "disconfirmation", "query": "Ebola DRC surge record daily cases backlog testing November 2026", "by": "scout-3", "status": "done", "finding": "No backlog dump or lab outage found; labs >24; reporting constrained by insecurity/unpaid wages", "tests": "daily increment stays ~65-80/day through 9 Dec (no acceleration or backlog dump)"},
+  {"category": "disconfirmation", "query": "INSP Ebola bulletin correction reclassification confirmed cases Bundibugyo", "by": "scout-3", "status": "done", "finding": "Reclassification only concerns suspected cases/deaths, not confirmed", "tests": "no downward revision of the cumulative confirmed total"}
+],
+ "adjustments": [
+  {"event": "Slight upward drift in daily increments (7-day avg 20-27 Nov ~70/day vs ~64/day early Nov; Nord-Kivu rising)", "date": "2026-11-27", "effect": "+~30 on the median vs flat 67/day extrapolation", "sources": [1, 2, 4]}
+ ]
+}
