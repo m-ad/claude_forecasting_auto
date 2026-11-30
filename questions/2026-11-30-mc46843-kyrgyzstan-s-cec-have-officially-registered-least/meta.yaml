@@ -1,0 +1,47 @@
+slug: 2026-11-30-mc46843-kyrgyzstan-s-cec-have-officially-registered-least
+title: Will Kyrgyzstan's CEC have officially registered at least one presidential candidate before 11
+  December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46843/
+post_id: 46843
+question_id: 47101
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-11-30'
+  opened: '2026-11-30'
+  closes: '2026-11-30'
+  resolves: '2026-12-10'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-11-30'
+  opened: '2026-11-30T19:34:10Z'
+  closes: '2026-11-30T22:34:10Z'
+  submitted: '2026-11-30T20:15:11+00:00'
+  submitted_forecast:
+    probability_yes: 0.55
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-11-30'
+  median: 0.55
+  iqr:
+  - 0.42
+  - 0.67
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-11-30'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
