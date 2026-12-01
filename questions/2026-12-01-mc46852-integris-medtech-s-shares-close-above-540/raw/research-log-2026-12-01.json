@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Integris Medtech IPO GMP today", "by": "main", "status": "done", "finding": "aggregators stale (DRHP-era); ipoguru page fetched: GMP Rs45 (9.51%) at 1 Dec 2026 05:24 IST"},
+  {"category": "news", "query": "Integris Medtech IPO price band 450-473 anchor", "by": "main", "status": "done", "finding": "Chittorgarh: band 450-473, 4-8 Dec, listing 11 Dec BSE+NSE, Rs1,112.6 cr, mcap Rs5,724 cr, P/E 17.6 pre / 32.6 post"},
+  {"category": "markets", "query": "Integris Medtech IPO grey market premium kostak subject to sauda", "by": "main", "status": "done", "finding": "no kostak/sauda data; no prediction market"},
+  {"category": "base_rate", "query": "IPO listing day close vs GMP accuracy India 2026 study", "by": "main", "status": "done", "finding": "109 mainboard IPOs to 28 Oct 2026: avg miss 7.0pp, 80% within 10pp; 104-IPO sample: median listed 3.2pp below GMP"},
+  {"category": "disconfirmation", "query": "Integris Medtech IPO valuation expensive avoid review", "by": "main", "status": "done", "finding": "no analyst calls yet; valuation cut from Rs11-13k cr (2025 talk) to ~Rs5.7k cr; weak Q1 FY27 RoNW 1.08%", "tests": "that GMP-implied ~+10-14% listing gain is a fair central estimate (i.e. no valuation-driven fade or pop)"},
+  {"category": "news", "query": "Integris Medtech IPO review subscribe", "by": "main", "status": "done", "finding": "no broker recommendations yet (Chittorgarh 0/0/0/0)"},
+  {"category": "base_rate", "query": "mainboard IPO listing gains November 2026 India", "by": "main", "status": "done", "finding": "30 days to 9 Nov 2026: 12/13 mainboard listed above issue, median gain 7.61% at open; YTD median 6.67%"},
+  {"category": "markets", "query": "Integris Medtech GMP investorgain ipowatch", "by": "main", "status": "done", "finding": "nothing newer than question text"},
+  {"category": "upcoming_events", "query": "Encube Ethicals IPO GMP December 2026", "by": "main", "status": "done", "finding": "no GMP yet; Rs3,000 cr all-OFS, competing for money same week"},
+  {"category": "base_rate", "query": "medical device IPO India listing day performance 2025 2026", "by": "main", "status": "done", "finding": "Sahajanand Medical (stent peer) Oct 2026 listed +7.9% at open, 10x subscribed; Molbio +21%"},
+  {"category": "news", "query": "Nifty 50 November 30 2026 close rally", "by": "main", "status": "done", "finding": "Nifty 9-month high mid-Nov 2026 (25,387 on 17 Nov); question text says ~26,150 on 30 Nov"},
+  {"category": "base_rate", "query": "IPO GMP vs listing day close December 2026 mainboard", "by": "main", "status": "done", "finding": "mainboard GMP direction ~88% right; magnitude loose; close can diverge from open"},
+  {"category": "news", "query": "Integris Medtech stent maker IPO news December 2026", "by": "main", "status": "done", "finding": "nothing new; second-largest stent maker, Everstone-backed"},
+  {"category": "disconfirmation", "query": "IPO listing below GMP weak debut November 2026 India", "by": "main", "status": "done", "finding": "Vishal Nirmiti Oct 2026 listed below GMP and issue; several 2025 large IPOs listed under GMP", "tests": "that GMP will hold through subscription to listing"},
+  {"category": "markets", "query": "Integris Medtech IPO GMP Rs90 listing estimate", "by": "main", "status": "done", "finding": "could not verify Rs90 GMP; only ipoguru Rs45 confirmed"},
+  {"category": "consensus", "query": "Integris Medtech peer valuation Meril SMT Healthium P/E", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Latest fetched GMP Rs45 (9.5%) on 1 Dec, below the 11-19% range in the question text", "date": "2026-12-01", "effect": "-5 pp", "sources": [2]},
+  {"event": "Stent peer Sahajanand Medical listed only ~+8% in Oct 2026", "date": "2026-10-23", "effect": "-3 pp", "sources": [5]}
+ ]}

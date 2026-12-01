@@ -211,3 +211,4 @@ _Regenerated 2026-12-01 by `scripts/status.py --index`._
 | [What will SpaceX's (SPCX) closing price be on December 11, 2026?](questions/2026-11-30-mc46849-spacex-s-spcx-closing-price-december-11/forecast.md) | numeric | 136 [127.5, 145] | 1 | — | 2026-12-11 | — | open |
 | [Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?](questions/2026-12-01-mc46850-10-year-treasury-par-yield-above-5/forecast.md) | binary | 39.0% [33.0%, 45.0%] | 1 | — | 2026-12-11 | — | open |
 | [How many combat clashes will Ukraine's General Staff report for 10 December 2026?](questions/2026-12-01-mc46851-how-many-combat-clashes-ukraine-s-general/forecast.md) | discrete | 146 [124, 175] | 1 | — | 2026-12-11 | — | open |
+| [Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?](questions/2026-12-01-mc46852-integris-medtech-s-shares-close-above-540/forecast.md) | binary | 32.0% [25.0%, 40.0%] | 1 | — | 2026-12-11 | — | open |

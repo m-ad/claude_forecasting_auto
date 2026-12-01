@@ -1,0 +1,46 @@
+slug: 2026-12-01-mc46852-integris-medtech-s-shares-close-above-540
+title: Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?
+source: metaculus
+url: https://www.metaculus.com/questions/46852/
+post_id: 46852
+question_id: 47110
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T00:07:43Z'
+  closes: '2026-12-01T03:07:43Z'
+  submitted: '2026-12-01T00:12:01+00:00'
+  submitted_forecast:
+    probability_yes: 0.32
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.32
+  iqr:
+  - 0.25
+  - 0.4
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
