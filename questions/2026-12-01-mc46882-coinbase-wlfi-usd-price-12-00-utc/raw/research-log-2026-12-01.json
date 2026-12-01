@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch api.exchange.coinbase.com/products/WLFI-USD/candles?granularity=3600", "by": "main", "status": "done", "finding": "Coinbase 1h candles: 2026-12-01 10:00 UTC open 0.01323; 09:00 open 0.01344; spike to 0.01561 at 02:00 UTC Dec 1; Nov 30 low 0.01228 (16:00)"},
+  {"category": "resolution_source", "query": "WLFI price today December 1 2026", "by": "main", "status": "done", "finding": "CoinGecko ~$0.0143, Kraken ~$0.013, The Block $0.01313 (snippets, Dec 1)"},
+  {"category": "news", "query": "World Liberty Financial WLFI crash Dolomite", "by": "main", "status": "done", "finding": "Nov 28-30: 50%+ crash, ETH sold to prop loan, liq price lowered to ~$0.0063, Dolomite USD1 pool drained"},
+  {"category": "markets", "query": "Polymarket WLFI price December", "by": "main", "status": "done", "finding": "no live Polymarket/Kalshi WLFI price market found; CoinGlass snapshot $0.01384 Dec 1"},
+  {"category": "disconfirmation", "query": "WLFI rebound relief rally short squeeze", "by": "main", "status": "done", "finding": "OKX commentary: deeply negative funding, squeeze possible; Feb 2026 precedent of double-digit squeeze; most expect bounces to be sold", "tests": "median roughly at the current ~$0.013 (slight negative drift only); tests whether a relief rally is underway"},
+  {"category": "news", "query": "WLFI delisting Justin Sun USD1 exchanges response", "by": "main", "status": "done", "finding": "no exchange has acted on Sun's Nov 28 delisting call as of Dec 1"},
+  {"category": "disconfirmation", "query": "WLFI Bitquery liquidation 0.0085", "by": "main", "status": "done", "finding": "$0.0085 = AI Financial $28M loan liquidation estimate (not executed); World Liberty's own threshold ~$0.0063, later est. ~$0.0030 after repayment", "tests": "that cascade risk below current price is limited to the tails"},
+  {"category": "base_rate", "query": "crypto token 10-day realized volatility after crash altcoin", "by": "main", "status": "done", "finding": "crash-regime altcoin 7d realized vol ~90-110% annualised for majors; WLFI higher; no 10-day study"},
+  {"category": "news", "query": "WLFI news December 1 2026", "by": "main", "status": "done", "finding": "Dec 1: ~$0.0138, wallets selling $8.4M ETH/SOL; TD Cowen expects Democratic scrutiny"},
+  {"category": "news", "query": "WLFI delisting Binance Coinbase Justin Sun", "by": "scout-1", "status": "done", "finding": "only 2025 items; nothing new"},
+  {"category": "news", "query": "USD1 depeg Dolomite withdrawals WLFI crash", "by": "scout-1", "status": "done", "finding": "April 2026 loan background; no late-Nov results"},
+  {"category": "news", "query": "World Liberty Financial buyback WLFI price December 1", "by": "scout-1", "status": "done", "finding": "nothing from Nov 2026"},
+  {"category": "news", "query": "WLFI token crash November 30 2026 World Liberty", "by": "scout-1", "status": "done", "finding": "nothing indexed for window"},
+  {"category": "disconfirmation", "query": "WLFI liquidation level 0.0063 0.0085 Dolomite cascade", "by": "scout-2", "status": "done", "finding": "April: Chaos Labs threshold implied -75%; team pledged to add collateral", "tests": "median at current price; strongest case below $0.0065 or above $0.022"},
+  {"category": "markets", "query": "WLFI price funding rate open interest short squeeze", "by": "scout-2", "status": "done", "finding": "no current funding figure; Feb 2026 negative funding preceded relief rally"},
+  {"category": "resolution_source", "query": "World Liberty Financial WLFI price December 1 2026", "by": "scout-2", "status": "done", "finding": "nothing dated"},
+  {"category": "base_rate", "query": "WLFI all-time low crash November 30 liquidations Bitquery", "by": "scout-2", "status": "done", "finding": "2026 price path: $0.080 Apr, $0.057 Jul, $0.055 Aug -> persistent downtrend"},
+  {"category": "base_rate", "query": "altcoin 10-day return after 65% weekly crash", "by": "scout-2", "status": "skipped", "finding": ""},
+  {"category": "markets", "query": "WLFI funding rate open interest", "by": "scout-3", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Ongoing overhang: treasury/AI Financial loan at ~$0.0085 and wallets selling assets, persistent 2026 downtrend", "date": "2026-12-01", "effect": "median -5% vs last price (0.0132 -> 0.0126)", "sources": [3, 4, 6]}
+ ]}
