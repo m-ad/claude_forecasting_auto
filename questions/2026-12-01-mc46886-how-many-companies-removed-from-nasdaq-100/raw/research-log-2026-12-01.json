@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "news", "query": "Nasdaq-100 December 2026 reconstitution candidates removals CoreWeave Nebius Alnylam", "by": "main", "status": "done", "finding": "CoreWeave likely out, Nebius unsettled; adds Anthropic, GM (2026-12-01 reports)"},
+  {"category": "resolution_source", "query": "Nasdaq-100 annual rebalance 2026 expected additions deletions", "by": "main", "status": "done", "finding": "No official list yet (due 2026-12-11); June 2026 quarterly review swapped 5 for 5 under new methodology"},
+  {"category": "base_rate", "query": "Nasdaq-100 reconstitution history number of deletions each December 2015-2025", "by": "main", "status": "done", "finding": "2023: 6, 2024: 3, 2025: 6; Nasdaq says ~6/yr over decade"},
+  {"category": "news", "query": "Nasdaq 100 rebalance December 2026 Microchip DexCom Old Dominion at risk removal", "by": "main", "status": "done", "finding": "IBD adds list Anthropic, GM, Hilton, Kimberly-Clark; Nebius expected to avoid removal"},
+  {"category": "consensus", "query": "Nasdaq-100 annual reconstitution 2026 analyst estimate deletions Strategy MSTR retained", "by": "main", "status": "done", "finding": "Quarterly reviews since May 2026 methodology; MSTR on track to stay"},
+  {"category": "news", "query": "\"Nasdaq-100\" December 2026 Hilton Kimberly-Clark General Motors join index switch listing", "by": "main", "status": "done", "finding": "Hilton ~$78bn ~60th rank; GM moved to Nasdaq 2026-11-17"},
+  {"category": "base_rate", "query": "Nasdaq-100 quarterly review September 2026 changes removed added", "by": "main", "status": "done", "finding": "June 2026: 5 out/5 in; Kraft Heinz left in September (exchange move)"},
+  {"category": "consensus", "query": "IBD Nasdaq 100 rebalance December 2026 likely additions deletions list", "by": "main", "status": "done", "finding": "IBD: outside-125 NBIS, CRWV, ALNY; outside-100 2nd year ODFL, MCHP, DXCM; ORTEX ODFL 60% deletion, eBay 99% addition"},
+  {"category": "news", "query": "Anthropic fast entry Nasdaq-100 added date", "by": "main", "status": "done", "finding": "Fast-entry test date = Nov 30, so added with the reconstitution effective Dec 21"},
+  {"category": "other", "query": "Kimberly-Clark moves listing to Nasdaq 2026", "by": "main", "status": "done", "finding": "KMB on Nasdaq since May 2025; $67bn after Kenvue deal"},
+  {"category": "markets", "query": "Nasdaq 100 rebalance eBay Medline Natera addition December 2026", "by": "main", "status": "done", "finding": "No prediction market found; ORTEX tracker eBay 99% addition; Medline/eBay/Natera contingent"},
+  {"category": "resolution_source", "query": "CoreWeave Nebius stock November 30 2026 close Nasdaq-100 cutoff", "by": "main", "status": "done", "finding": "Cut line ~$27.5bn; NBIS needed ~5%, CRWV ~11.8%"},
+  {"category": "resolution_source", "query": "Alnylam stock November 2026 market cap Nasdaq-100 removal", "by": "main", "status": "done", "finding": "ALNY $21.78bn at Nov 30 close -> well outside top 125"},
+  {"category": "base_rate", "query": "Old Dominion Microchip DexCom Nasdaq-100 retention buffer December 2025 ranked outside top 100", "by": "main", "status": "done", "finding": "Nothing direct; rule confirmed (101-125 retained only if top 100 at prior December or added since)"},
+  {"category": "disconfirmation", "query": "Nasdaq-100 December 2026 reconstitution fewer changes expected quarterly reviews reduce turnover", "by": "main", "status": "done", "finding": "No evidence of lower December turnover; quarterly reviews only spread timing", "tests": "the assumption that removals reach ~5 (i.e. that MCHP/DXCM/ODFL buffer losses all bite, rather than only 2-3 removals)"},
+  {"category": "disconfirmation", "query": "Nebius CoreWeave Monday close Nasdaq-100 stays removed December 1 2026", "by": "main", "status": "done", "finding": "Intraday Nov 30: NBIS +10.5% (needed 5%), CRWV +10.4% (needed >10%); one report: CRWV out, NBIS narrowly stays", "tests": "CoreWeave removal assumed"}
+],
+ "adjustments": [
+  {"event": "IBD/FactSet Nov 27 ranking: four non-members (Anthropic, Hilton, GM, Kimberly-Clark) in top 75, forcing at least 4 removals", "date": "2026-11-29", "effect": "floor at 4; p10 to ~3.7", "sources": [2, 3, 4]},
+  {"event": "Nov 30 neocloud rally: Nebius likely back inside top 125, CoreWeave borderline-out", "date": "2026-11-30", "effect": "-0.7 on the median vs counting all three outside-125 names", "sources": [5, 6]},
+  {"event": "ODFL/MCHP/DXCM outside top 100 for a second year (ORTEX ODFL 60% deletion)", "date": "2026-11-30", "effect": "median to ~5", "sources": [4, 7]}
+]}

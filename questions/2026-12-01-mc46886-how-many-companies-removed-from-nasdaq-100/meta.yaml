@@ -1,0 +1,60 @@
+slug: 2026-12-01-mc46886-how-many-companies-removed-from-nasdaq-100
+title: How many companies will be removed from the Nasdaq-100 Index in the December 2026 annual reconstitution?
+source: metaculus
+url: https://www.metaculus.com/questions/46886/
+post_id: 46886
+question_id: 47144
+type: discrete
+unit: companies
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-12'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T12:03:38Z'
+  closes: '2026-12-01T15:03:38Z'
+  submitted: '2026-12-01T12:13:05+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.0038423084566702216
+    - 0.007684890289232422
+    - 0.011625518969673579
+    - 0.05073085917386899
+    - 0.32103315214343414
+    - 0.6247967093836889
+    - 0.833799990991346
+    - 0.932350139528772
+    - 0.9741878753449378
+    - 0.9856029810227439
+    - 0.9909546089717475
+    - 0.9950977364722206
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 5.06
+  iqr:
+  - 4.28
+  - 5.95
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
