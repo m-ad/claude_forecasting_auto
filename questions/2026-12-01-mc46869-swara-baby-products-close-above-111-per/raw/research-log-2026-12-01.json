@@ -1,0 +1,31 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Swara Baby Products IPO GMP today", "by": "main", "status": "done", "finding": "GMP ~Rs1-2 on 30 Nov (ipowatch 1.5, ipogmp247 1, ipomarket 2); investorgain Rs2 (1.8%) on 1 Dec 09:02, down from Rs20 intraday 27 Nov"},
+  {"category": "resolution_source", "query": "Swara Baby Products anchor investors raises crore December 1", "by": "main", "status": "done", "finding": "anchor book not yet reported; anchor bidding 1 Dec"},
+  {"category": "news", "query": "Swara Baby Products IPO review subscribe", "by": "main", "status": "skipped", "finding": "covered by scout-1 and consensus query"},
+  {"category": "news", "query": "Swara Baby Products IPO price band 105-111 FirstCry", "by": "main", "status": "skipped", "finding": "terms confirmed via other queries"},
+  {"category": "markets", "query": "Swara Baby Products IPO grey market premium kostak", "by": "main", "status": "skipped", "finding": "GMP covered by first query; no prediction market exists"},
+  {"category": "markets", "query": "Swara Baby Products IPO subscription status day 1", "by": "main", "status": "done", "finding": "issue opens 2 Dec; no subscription data yet; no Polymarket/Kalshi/Manifold market found"},
+  {"category": "base_rate", "query": "IPO low GMP listing performance India 2026 flat listing", "by": "main", "status": "skipped", "finding": "replaced by disconfirmation GMP-accuracy query"},
+  {"category": "base_rate", "query": "mainboard IPOs trading below issue price after listing 2026", "by": "main", "status": "done", "finding": "52/112 FY26 mainboard IPOs below issue price as of Apr-2026 (BS/PRIME); 9/46 large 2026 IPOs below issue (Sep 2026)"},
+  {"category": "news", "query": "Indian primary market IPO sentiment November 2026 listings", "by": "main", "status": "done", "finding": "Nifty +12% in Nov (Bloomberg 27 Nov); SEBI 23 Nov told intermediaries to stop publishing GMP"},
+  {"category": "news", "query": "Nifty smallcap index November 2026", "by": "main", "status": "done", "finding": "Smallcap 100 ~19,690 on 30 Nov, near 52w high 20,188; firm tone"},
+  {"category": "consensus", "query": "Swara Baby Products IPO valuation P/E peers review", "by": "main", "status": "done", "finding": "post-issue P/E 48x (annualised Q1 FY27) or 33.6x on FY26; mcap Rs3,212 cr; no clear listed peers"},
+  {"category": "disconfirmation", "query": "IPO with low GMP listed at premium strong subscription November 2026", "by": "main", "status": "done", "finding": "Foodlink F&B GMP ~Rs1-2.5 on Rs191, lists 3 Dec; no confirmed low-GMP premium listing found", "tests": "near-flat GMP implies roughly coin-flip with slight negative post-listing drift (median shaded below 50%)"},
+  {"category": "base_rate", "query": "Mahanadi Coalfields listing day share price vs issue price", "by": "main", "status": "done", "finding": "1.52x subscribed, listed Rs134 vs Rs136 on 27 Nov, closed 132.50 day 1"},
+  {"category": "base_rate", "query": "Foodlink F&B IPO listing price issue price December 2026", "by": "main", "status": "done", "finding": "not yet listed (3 Dec); GMP ~Rs1-2.5"},
+  {"category": "base_rate", "query": "Crystal Crop Protection IPO listing price close vs issue price November 2026", "by": "main", "status": "done", "finding": "17x subscribed, listed Rs278 vs 272 (+2.2%) on 26 Nov, below GMP estimate 289"},
+  {"category": "base_rate", "query": "Integris Medtech IPO listing day performance", "by": "main", "status": "done", "finding": "not yet listed; nothing relevant"},
+  {"category": "disconfirmation", "query": "IPO GMP near zero listed at discount first week 2026 India shares fell below issue price days after listing", "by": "main", "status": "done", "finding": "zero GMP -> 44% listed below issue; small positive GMP -> 20 of 64 listed below (31%); last GMP direction right 77%", "tests": "that a +1-2% GMP implies listing roughly at par rather than reliably above"},
+  {"category": "base_rate", "query": "Mahanadi Coalfields share price November 30 2026", "by": "main", "status": "done", "finding": "~Rs131.6 on 30 Nov, ~3% below 136 issue: weak-demand issue drifted down post-listing"},
+  {"category": "other", "query": "Swara Baby Products IPO GMP", "by": "scout-1", "status": "done", "finding": "GMP pages blank for scout"},
+  {"category": "news", "query": "Swara Baby Products IPO anchor investors raises crore", "by": "scout-1", "status": "done", "finding": "no anchor report"},
+  {"category": "consensus", "query": "Swara Baby Products IPO review subscribe or avoid P/E brokerage", "by": "scout-1", "status": "done", "finding": "no brokerage reviews; P/E 28.4x pre / 48.3x post; issue cut from Rs1,000 cr DRHP, OFS cut 500->300"},
+  {"category": "base_rate", "query": "IPO listing day shares list at discount issue price GMP November 2026 mainboard", "by": "scout-2", "status": "done", "finding": "2026 YTD (25 Oct): mean listing gain +12.75%, median +2.91%, 59.3% listed above issue"},
+  {"category": "news", "query": "Nifty Smallcap 100 week ahead market outlook IPO listings November 2026", "by": "scout-2", "status": "done", "finding": "nothing recent; Nifty IPO index -2.2% week of 18 Oct"},
+  {"category": "disconfirmation", "query": "Swara baby products IPO GMP price band 111", "by": "scout-2", "status": "done", "finding": "no additional data; Powerica listed -7% after missing GMP", "tests": "strongest case for YES (side near/below 50%)"}
+],
+ "adjustments": [
+  {"event": "GMP collapsed from Rs20 at price-band announcement to Rs1.5-2 (+1-2%) by 30 Nov-1 Dec", "date": "2026-11-30", "effect": "-8 pp from 59% unconditional listed-above base rate", "sources": [1, 2]},
+  {"event": "Recent comparable weak-demand listing (Mahanadi) opened below issue and drifted further down; post-listing drift for low-demand issues", "date": "2026-11-27", "effect": "-7 pp", "sources": [5, 9, 10]},
+  {"event": "Strong November market (Nifty +12%, smallcaps near highs)", "date": "2026-11-27", "effect": "+1 pp", "sources": [7, 13]}
+]}
