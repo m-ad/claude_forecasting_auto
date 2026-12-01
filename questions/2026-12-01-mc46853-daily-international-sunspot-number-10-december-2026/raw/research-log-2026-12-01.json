@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "SILSO EISN estimated international sunspot number daily", "by": "main", "status": "done", "finding": "EISN = simple average of prompt stations; EISN_current.txt fetch returned empty (2026-12-01)"},
+  {"category": "resolution_source", "query": "WebFetch SIDC ursigram 17 Nov 2026 (spaceweatherlive mirror)", "by": "main", "status": "done", "finding": "EISN 16 Nov = 101 (14 stations), flux 123; SESC SSN same day 111 -> EISN ~ SESC SSN"},
+  {"category": "news", "query": "sunspot regions December 2026 solar activity", "by": "main", "status": "done", "finding": "nothing for Dec 2026; 8 Nov SN 72"},
+  {"category": "news", "query": "spaceweatherlive sunspot regions November 30 2026", "by": "main", "status": "done", "finding": "latest indexed 14 Nov: SN 121; AR 4566 decaying"},
+  {"category": "news", "query": "sun news November 30 2026 sunspot region east limb", "by": "main", "status": "done", "finding": "nothing for 30 Nov 2026 indexed"},
+  {"category": "markets", "query": "Kalshi OR Polymarket sunspot number December 2026", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "base_rate", "query": "SILSO monthly mean sunspot number 2026", "by": "main", "status": "done", "finding": "2026 monthly means: Jan 112.6, Feb 78.2, Mar 85.9, Apr 79.3, Jun 94.3, Jul 78.1; Oct 45.7 (question text)"},
+  {"category": "base_rate", "query": "solar cycle 25 declining phase sunspot number November 2026", "by": "main", "status": "done", "finding": "cycle in decline since Oct 2024 peak (Met Office 2026)"},
+  {"category": "base_rate", "query": "daily sunspot number persistence autocorrelation 27-day recurrence forecast", "by": "main", "status": "done", "finding": "27-day periodicity in daily SN persists several rotations (astro-ph/0208436)"},
+  {"category": "consensus", "query": "SIDC weekly bulletin solar activity November 2026", "by": "main", "status": "done", "finding": "mid-Nov M-flares from AR 4566/4576; groups decaying by 17-20 Nov"},
+  {"category": "consensus", "query": "NOAA SWPC 27-day outlook solar flux December 2026", "by": "main", "status": "done", "finding": "NASA smoothed F10.7 Dec 2026 median ~115; SWPC 27-day outlook (scout-1) predicts 110 for 10 Dec"},
+  {"category": "disconfirmation", "query": "large active region farside helioseismic December 2026", "by": "main", "status": "done", "finding": "no reports of large farside region for Dec 2026", "tests": "assumption that 10 Dec median sits ~68, between the late-Nov trough (~50) and mid-Nov 27-day-earlier peak (~110-140), rather than a full recurrence above 100"},
+  {"category": "disconfirmation", "query": "spotless days sunspot number low November 2026", "by": "main", "status": "done", "finding": "no spotless days in Nov 2026 found; lowest late-Nov EISN 26", "tests": "assumption that values below 20 are unlikely (<5%)"},
+  {"category": "other", "query": "EISN estimated sunspot number versus final daily sunspot number bias", "by": "main", "status": "done", "finding": "no quantified bias; EISN is preliminary, fewer stations"},
+  {"category": "resolution_source", "query": "SWPC 27-day outlook + daily-solar-indices (fetches)", "by": "scout-1", "status": "done", "finding": "10 Dec forecast flux 110; flux 87-123 over 15-29 Nov; SESC SSN 148 (18 Nov) -> 22 (26 Nov) -> 52 (29 Nov)"},
+  {"category": "disconfirmation", "query": "sunspot number December 2026 solar activity farside active region", "by": "scout-2", "status": "done", "finding": "no useful results", "tests": "case for >110 via returning mid-Nov regions"},
+  {"category": "news", "query": "SIDC STCE weekly bulletin solar activity sunspot groups late November 2026", "by": "scout-2", "status": "done", "finding": "20 Nov EISN 62, 5 simple groups; 11 Nov 115, 17 Nov 113"},
+  {"category": "upcoming_events", "query": "solar flux forecast December 10 2026 SWPC", "by": "main", "status": "skipped", "finding": "covered by scout-1"}
+],
+ "adjustments": [
+  {"event": "SWPC 27-day outlook predicts 10.7cm flux 110 on 10 Dec (recurrence of mid-Nov active longitudes)", "date": "2026-11-30", "effect": "+10 on the median vs late-Nov persistence (~55 -> ~65)", "sources": [2]},
+  {"event": "Mid-Nov regions (AR 4566, 4572, 4576, 4578) were decaying/simple when they rotated off; declining cycle", "date": "2026-11-20", "effect": "caps recurrence: median held ~68 rather than ~100", "sources": [4, 5]}
+]}
