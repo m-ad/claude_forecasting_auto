@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "news", "query": "Norse Atlantic ASA news", "by": "main", "status": "done", "finding": "stale results; Euronext release list fetched instead: 30 Nov 19:58 CET 'Norse Atlantic ASA: Filing for bankruptcy'"},
+  {"category": "resolution_source", "query": "Norse Atlantic aksje", "by": "main", "status": "done", "finding": "no live quote; Nordnet page blank (pre-open 1 Dec), headline 'Norse Atlantic begjærer seg konkurs'"},
+  {"category": "news", "query": "Norse Atlantic takeover investor financing December 2026", "by": "main", "status": "done", "finding": "nothing new; no takeover reported"},
+  {"category": "news", "query": "Norse Atlantic UK administration", "by": "main", "status": "done", "finding": "nothing relevant (old licensing news)"},
+  {"category": "disconfirmation", "query": "Norse Atlantic rescue deal investor solution", "by": "main", "status": "done", "finding": "no rescue; only 2023-25 funding history", "tests": "assumption that the shares stop trading (suspension) so the fallback 'last close before trading stopped' (NOK 0.0237) applies"},
+  {"category": "news", "query": "Norse Atlantic konkurs Norse Atlantic Airways AS Agder tingrett", "by": "main", "status": "done", "finding": "parent Norse Atlantic ASA filed oppbud at Agder tingrett Mon 30 Nov evening (E24, Finansavisen, BT)"},
+  {"category": "news", "query": "Norse Atlantic shares recovery box November 2026", "by": "main", "status": "done", "finding": "25 Nov -85%, 26 Nov +23% bounce; Recovery Box"},
+  {"category": "schedule", "query": "Norse Atlantic aksjen suspendert handel Oslo Børs konkurs", "by": "main", "status": "done", "finding": "27 Nov only a brief halt (~1 min after open, resumed 09:05); no suspension found yet for parent filing"},
+  {"category": "base_rate", "query": "Oslo Børs suspension of trading after company files for bankruptcy listed shares practice", "by": "main", "status": "done", "finding": "Circa Group 2024 suspended same day as bankruptcy announcement; Flyr 2023 suspended day after; TECO 2030 Dec 2024 suspended on announcement; later delisted with estate consent"},
+  {"category": "base_rate", "query": "Flyr bankruptcy Oslo Børs suspension shares delisting 2023 last trading price", "by": "main", "status": "done", "finding": "Flyr announced bankruptcy 31 Jan 2023 18:58, requested suspension; suspended 1 Feb; delisting started 10 Feb, removed 14 Feb, no resumption"},
+  {"category": "disconfirmation", "query": "\"OSLO BØRS - SUSPENSION\" Norse Atlantic", "by": "main", "status": "done", "finding": "no Norse suspension notice found as of ~07:10 UTC 1 Dec", "tests": "assumption that Oslo Børs suspends NORSE before it trades after the parent filing"},
+  {"category": "other", "query": "\"Norse Atlantic ASA: Filing for bankruptcy\"", "by": "main", "status": "done", "finding": "nothing relevant (Norwegian Air 2020 results)"},
+  {"category": "news", "query": "Norse Atlantic morselskap oppbud aksjonærer handel stanset", "by": "main", "status": "done", "finding": "parent filing Monday evening; trustee to be appointed; no mention of suspension"},
+  {"category": "base_rate", "query": "Oslo Børs suspends trading shares bankruptcy opened listed company suspension konkursåpning aksjen", "by": "main", "status": "done", "finding": "suspensions typically follow company bankruptcy announcements (Flyr, Nortel, TECO 2030)"},
+  {"category": "news", "query": "Norse Atlantic shares bankruptcy parent December 1 2026 trading", "by": "main", "status": "done", "finding": "Reuters/CNBC/Aviation24 confirm parent filing 30 Nov; no 1 Dec trading data"},
+  {"category": "markets", "query": "Norse Atlantic Polymarket OR Kalshi OR Manifold", "by": "main", "status": "done", "finding": "none found in any search results (no market on NORSE price)"},
+  {"category": "news", "query": "Norse Atlantic lessors AerCap aircraft termination", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Norse Atlantic ASA (listed parent) files for bankruptcy, 30 Nov 2026 19:58 CET, after the NOK 0.0237 close", "date": "2026-11-30", "effect": "turns question into 'is trading suspended before the next trade': +~55 pp vs a continued-trading prior of ~10%", "sources": [1, 2, 3]},
+  {"event": "Oslo Børs precedent of suspending on bankruptcy announcements (Flyr 2023, Circa 2024, TECO 2030 2024)", "date": "2023-02-01", "effect": "P(suspension before any 1 Dec trade) ~70%", "sources": [6]}
+]}

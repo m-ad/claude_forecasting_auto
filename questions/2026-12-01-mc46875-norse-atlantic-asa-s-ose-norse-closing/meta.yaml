@@ -1,0 +1,47 @@
+slug: 2026-12-01-mc46875-norse-atlantic-asa-s-ose-norse-closing
+title: 'Will Norse Atlantic ASA''s (OSE: NORSE) closing share price on 11 December 2026 be at or above
+  NOK 0.020?'
+source: metaculus
+url: https://www.metaculus.com/questions/46875/
+post_id: 46875
+question_id: 47133
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-12'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T06:45:43Z'
+  closes: '2026-12-01T09:45:43Z'
+  submitted: '2026-12-01T07:12:45+00:00'
+  submitted_forecast:
+    probability_yes: 0.65
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.65
+  iqr:
+  - 0.5
+  - 0.78
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
