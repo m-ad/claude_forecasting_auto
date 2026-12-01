@@ -1,0 +1,46 @@
+slug: 2026-12-01-mc46893-alberto-n-ez-feij-o-santiago-abascal
+title: Will Alberto Núñez Feijóo and Santiago Abascal meet in person before 12 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46893/
+post_id: 46893
+question_id: 47151
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-12'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T16:05:56Z'
+  closes: '2026-12-01T19:05:56Z'
+  submitted: '2026-12-01T16:14:21+00:00'
+  submitted_forecast:
+    probability_yes: 0.28
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.28
+  iqr:
+  - 0.2
+  - 0.38
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Feijóo Abascal reunión", "by": "main", "status": "done", "finding": "Only past meetings: secret meeting ~27 Jul 2023 (4 days after 23J, leaked 31 Jul), formal Congress meeting 5 Sep 2023, informal Congress meeting Jun 2025; nothing post-29N"},
+  {"category": "news", "query": "PP Vox negociación gobierno diciembre 2026", "by": "main", "status": "done", "finding": "Nothing dated Dec 2026; Oct 2026 Feijóo 'estamos hablando'"},
+  {"category": "markets", "query": "Polymarket Spain next prime minister Feijóo", "by": "main", "status": "done", "finding": "Polymarket/Kalshi Feijóo next PM ~78-87% (pre-election); no market on a leaders' meeting"},
+  {"category": "base_rate", "query": "Feijóo Abascal se reúnen Congreso agosto 2023", "by": "main", "status": "done", "finding": "2023: secret meeting within a week of election, reported 8 days after; first public meeting 44 days after election"},
+  {"category": "news", "query": "Feijóo Abascal encuentro tras 29N", "by": "main", "status": "done", "finding": "30 Nov: first contact (call/messages) confirmed; Abascal wants to start 'pronto'; PP expects government in January"},
+  {"category": "news", "query": "Abascal \"todo está abierto\" Feijóo negociación Vox gobierno", "by": "main", "status": "done", "finding": "2026 regional pacts were reactivated by phone calls (23 Feb 2026), not leader meetings"},
+  {"category": "schedule", "query": "Feijóo ronda contactos líderes partidos tras elecciones generales 2026", "by": "main", "status": "done", "finding": "No post-29N round of contacts announced; 2023 round only came after King's nomination"},
+  {"category": "disconfirmation", "query": "Feijóo Abascal reunión discreta esta semana Génova Bambú negociadores PP Vox", "by": "main", "status": "done", "finding": "Vozpópuli 1 Dec: PP and Vox agree 'secretismo total' but want to close deal fast; ECD Jul 2026: several secret face-to-face meetings in past months (leaked later)", "tests": "the assumption that no leaders' meeting happens/gets reported before the 23 Dec constitutive session and King's consultations"},
+  {"category": "news", "query": "Feijóo Abascal reunión tras elecciones 29 noviembre", "by": "scout-1", "status": "done", "finding": "nothing post-election indexed"},
+  {"category": "news", "query": "Feijóo Abascal reunión investidura PP Vox negociación", "by": "scout-1", "status": "done", "finding": "2023 precedents only"},
+  {"category": "news", "query": "Feijóo Abascal resultados 29-N escrutinio PP 132 Vox 52 mayoría absoluta pacto", "by": "scout-1", "status": "done", "finding": "ESdiario Oct 2026: Abascal confirms discreet contacts with Feijóo"},
+  {"category": "news", "query": "Feijóo llamará a Abascal Vox gobierno 30 de noviembre OR 1 de diciembre 2026", "by": "scout-1", "status": "done", "finding": "nothing relevant"},
+  {"category": "disconfirmation", "query": "Feijóo Abascal reunión tras elecciones generales", "by": "scout-2", "status": "done", "finding": "no planned meeting reported", "tests": "no leaders' meeting before 11 Dec"},
+  {"category": "news", "query": "Feijóo Abascal reunión investidura Vox PP 132 escaños", "by": "scout-2", "status": "done", "finding": "nothing post-election"},
+  {"category": "base_rate", "query": "Feijóo y Abascal se reúnen 2023 agosto Congreso reunión Vox PP", "by": "scout-2", "status": "done", "finding": "first public meeting 5 Sep 2023 (44 days after election)"},
+  {"category": "base_rate", "query": "Feijóo Abascal reunión Extremadura Aragón Castilla y León pacto", "by": "scout-2", "status": "done", "finding": "2026 regional pacts: calls, no confirmed in-person leader meeting"},
+  {"category": "news", "query": "Feijóo Abascal 30 noviembre 2026 resultados elecciones generales Vox llamada reunión", "by": "scout-2", "status": "done", "finding": "nothing post-election"}
+],
+ "adjustments": [
+  {"event": "Both parties signal slow, secretive talks with government expected in January; first contact was by phone", "date": "2026-11-30", "effect": "-5 pp", "sources": [3, 4, 6]},
+  {"event": "Clear PP+Vox majority and stated wish to close the deal fast; precedent of private meetings that leak", "date": "2026-12-01", "effect": "+5 pp", "sources": [1, 6, 7]}
+]}
