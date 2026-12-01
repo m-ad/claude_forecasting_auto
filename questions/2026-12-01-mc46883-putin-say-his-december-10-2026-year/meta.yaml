@@ -1,0 +1,47 @@
+slug: 2026-12-01-mc46883-putin-say-his-december-10-2026-year
+title: Will Putin say at his December 10, 2026 year-end press conference that he will personally attend
+  the G20 summit in Miami?
+source: metaculus
+url: https://www.metaculus.com/questions/46883/
+post_id: 46883
+question_id: 47141
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T10:46:24Z'
+  closes: '2026-12-01T13:46:24Z'
+  submitted: '2026-12-01T11:11:23+00:00'
+  submitted_forecast:
+    probability_yes: 0.06
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.06
+  iqr:
+  - 0.035
+  - 0.1
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
