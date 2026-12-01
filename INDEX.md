@@ -1,6 +1,6 @@
 # Question index
 
-_Regenerated 2026-11-30 by `scripts/status.py --index`._
+_Regenerated 2026-12-01 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
@@ -209,3 +209,4 @@ _Regenerated 2026-11-30 by `scripts/status.py --index`._
 | [What will Brazil's IPCA month-on-month inflation be for November 2026?](questions/2026-11-30-mc46847-brazil-s-ipca-month-month-inflation-november/forecast.md) | discrete | 0.26 [0.18, 0.34] | 1 | — | 2026-12-11 | — | open |
 | [What will South Korea's year-over-year export growth be for December 1–10, 2026, as reported by the Korea Customs Service?](questions/2026-11-30-mc46848-south-korea-s-year-over-year-export/forecast.md) | numeric | 98 [85, 111] | 1 | — | 2026-12-11 | — | open |
 | [What will SpaceX's (SPCX) closing price be on December 11, 2026?](questions/2026-11-30-mc46849-spacex-s-spcx-closing-price-december-11/forecast.md) | numeric | 136 [127.5, 145] | 1 | — | 2026-12-11 | — | open |
+| [How many combat clashes will Ukraine's General Staff report for 10 December 2026?](questions/2026-12-01-mc46851-how-many-combat-clashes-ukraine-s-general/forecast.md) | discrete | 146 [124, 175] | 1 | — | 2026-12-11 | — | open |
