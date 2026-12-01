@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Daily Star politics section fetch (thedailystar.net/news/politics)", "by": "main", "status": "done", "finding": "27 Nov-1 Dec headlines: Shafiqur 'willing to hold talks with PM Tarique' (28 Nov); no meeting held or dated"},
+  {"category": "resolution_source", "query": "Prothom Alo ztsnxr2zcl fetch", "by": "main", "status": "done", "finding": "28 Nov: tentative 27-29 Nov dates, not fixed; govt positive on alliance format; venue dispute"},
+  {"category": "news", "query": "Tarique Rahman 11-party alliance Jamaat meeting date", "by": "main", "status": "done", "finding": "only older Feb 2026 courtesy calls and July allies meeting"},
+  {"category": "news", "query": "প্রধানমন্ত্রী তারেক রহমান জামায়াত ১১ দল সংলাপ", "by": "main", "status": "done", "finding": "Jugantor: PM-Shafiqur one-to-one in Sangsad; no confirmed dialogue date"},
+  {"category": "news", "query": "11-party alliance prime minister dialogue December 2026", "by": "main", "status": "done", "finding": "nothing relevant"},
+  {"category": "news", "query": "Jamaat 11-party alliance talks with prime minister date fixed", "by": "main", "status": "done", "finding": "no fixed date found"},
+  {"category": "markets", "query": "Polymarket Bangladesh Jamaat Tarique Rahman", "by": "main", "status": "done", "finding": "no market on this event; none found"},
+  {"category": "base_rate", "query": "Bangladesh government dialogue opposition talks postponed history Hasina Oikyafront 2018 timeline", "by": "main", "status": "done", "finding": "historic govt-opposition talks often delayed/refused; 2018 Oikyafront talks held within ~1 week of request"},
+  {"category": "news", "query": "Tarique Rahman dialogue Jamaat 11-party alliance meeting", "by": "scout-1", "status": "done", "finding": "18 Nov PM-Shafiqur 15-min tea in Sangsad; no dialogue scheduled (Prothom Alo 19 Nov)"},
+  {"category": "news", "query": "Prime Minister Tarique Rahman dialogue political parties Jamuna Foreign Service Academy", "by": "scout-1", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "PM Tarique dialogue with parties schedule Jamaat 11-party Foreign Service Academy December", "by": "scout-1", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "প্রধানমন্ত্রী তারেক রহমান রাজনৈতিক দলের সঙ্গে সংলাপ ১১ দলীয় জোট জামায়াত", "by": "scout-1", "status": "done", "finding": "11-party long march 21 Nov postponed; Jamaat agreed with PM's five demands (snippet)"},
+  {"category": "news", "query": "Tarique Rahman Jamaat dialogue prime minister meeting 11-party alliance", "by": "scout-2", "status": "done", "finding": "nothing after 28 Nov"},
+  {"category": "upcoming_events", "query": "Prime Minister Tarique Rahman visit abroad December 2026", "by": "scout-2", "status": "done", "finding": "no December foreign trip reported"},
+  {"category": "disconfirmation", "query": "Jamaat BNP government tension boycott talks December", "by": "scout-2", "status": "done", "finding": "past Jamaat boycotts (2025 consensus commission); PM took 5 months to meet own allies", "tests": "that the meeting is 'a matter of when, not whether' and will be held within ~10 days"},
+  {"category": "disconfirmation", "query": "Tarique Rahman dialogue Jamaat opposition invite talks national dialogue this week", "by": "scout-2", "status": "done", "finding": "no invitation/date reported", "tests": "that the meeting is 'a matter of when, not whether' and will be held within ~10 days"}
+],
+ "adjustments": [
+  {"event": "Both govt and alliance say meeting is 'when, not whether'; govt positive on alliance format (late Nov)", "date": "2026-11-28", "effect": "+25 pp", "sources": [1, 2]},
+  {"event": "Tentative 27-29 Nov dates slipped, venue dispute unresolved, no date reported by 1 Dec; crowded Victory Month calendar", "date": "2026-11-30", "effect": "-13 pp", "sources": [2, 3]}
+]}
