@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "IEA oil market report November 2026 Russia crude production", "by": "main", "status": "done", "finding": "Nov-2026 OMR (13 Nov): Russia crude +210 kb/d to 8.73 mb/d in October; IEA page 403 on fetch"},
+  {"category": "resolution_source", "query": "IEA OMR Russia crude output October 8.73 mb/d", "by": "main", "status": "skipped", "finding": "covered by first query"},
+  {"category": "news", "query": "Russia oil production November 2026", "by": "main", "status": "done", "finding": "Reuters 19 Nov 2026: output risks fresh decline; refinery processing down 45% since late Oct; EA crude+condensate 9.2 mb/d Oct"},
+  {"category": "news", "query": "Russia crude output November drone attacks wells shut in production cut", "by": "main", "status": "done", "finding": "no confirmed November shut-in report; traders warn of inventory build and possible cuts"},
+  {"category": "markets", "query": "Polymarket Kalshi Russia oil production", "by": "main", "status": "done", "finding": "no market on Russian production; Kalshi has IEA Russia exports series only"},
+  {"category": "markets", "query": "Kalshi Russia crude exports November 2026 IEA", "by": "main", "status": "done", "finding": "no November 2026 contract or price found"},
+  {"category": "base_rate", "query": "IEA Russia crude production monthly 2026 August September July mb/d", "by": "main", "status": "done", "finding": "IEA: Apr ~8.8, May ~8.7, Jun 8.86, Jul ~8.56?, Aug ~8.36? (secondary), Sep 8.52, Oct 8.73; monthly moves 0.1-0.4 mb/d"},
+  {"category": "consensus", "query": "Russian oil output nudges up OPEC data October 2026", "by": "main", "status": "done", "finding": "OPEC secondary sources Oct 2026 Russia 8.668 mb/d (+41 kb/d); Trump lifted sanctions, 'energy ceasefire' mid-Oct"},
+  {"category": "news", "query": "Rystad Russian refinery runs lowest in decades November 2026 crude production", "by": "main", "status": "done", "finding": "only summer data: runs ~3.6-4.0 mb/d Jul; Rystad 2026 crude 8.95 avg; question text cites Rystad 2.6-2.7 mb/d late Nov"},
+  {"category": "news", "query": "Russia seaborne crude exports four weeks Bloomberg late November 2026", "by": "main", "status": "done", "finding": "search returned older years; fetched unn.ua: 4-wk avg 3.92 mb/d to 22 Nov, week 3.74 mb/d; YTD 3.65"},
+  {"category": "news", "query": "Novak Russia oil production November 2026 decline refineries attacks", "by": "main", "status": "done", "finding": "15-17 refineries hit since early Nov (>3.6 mb/d design capacity); no Nov official output statement"},
+  {"category": "disconfirmation", "query": "Russia crude oil storage full shut-in wells Transneft November 2026", "by": "main", "status": "done", "finding": "storage limited (Transneft ~100 mb, ~11 days); earlier 2026 episodes forced cuts up to 400 kb/d (April); nothing Nov-specific", "tests": "assumption that lost refinery offtake (~1 mb/d) forces a production cut of 0.1-0.3 mb/d rather than being absorbed by exports/storage"},
+  {"category": "news", "query": "Russia crude oil production November 2026", "by": "scout-1", "status": "done", "finding": "no Nov estimate yet; confirms Oct 8.73 IEA"},
+  {"category": "news", "query": "Russia seaborne crude exports Bloomberg tanker tracking four-week average November 2026", "by": "scout-1", "status": "done", "finding": "nothing new; CREA Oct export volumes +6% m/m"},
+  {"category": "resolution_source", "query": "IEA Oil Market Report November 2026 Russia crude output million barrels per day", "by": "scout-1", "status": "done", "finding": "IEA page 403; Oct 8.73 via secondary"},
+  {"category": "resolution_source", "query": "IEA Oil Market Report November 2026 Russia crude production", "by": "scout-2", "status": "done", "finding": "Oct 8.73; product exports +260 kb/d to 1.49 mb/d"},
+  {"category": "disconfirmation", "query": "Russia oil output November 2026 drone attacks ports Primorsk Novorossiysk exports", "by": "scout-2", "status": "done", "finding": "Ust-Luga hit in Nov; March-May 2026 analogues: output fell up to 400 kb/d in April but exports rebounded", "tests": "persistence near 8.73 vs fall back to ~8.5"},
+  {"category": "consensus", "query": "Russia crude production November 2026 OPEC+ quota Reuters survey", "by": "scout-2", "status": "done", "finding": "Nov quota 9.949 mb/d; output well below quota; no survey figure"},
+  {"category": "schedule", "query": "IEA oil market report December 2026 release date", "by": "main", "status": "skipped", "finding": "question states 11 Dec 2026"}
+],
+ "adjustments": [
+  {"event": "Ukrainian drone campaign cuts Russian refinery runs ~45% from late October (to 2.6-2.7 mb/d), partially offset by higher seaborne exports (4-wk 3.92 mb/d)", "date": "2026-11-19", "effect": "-0.20 mb/d on the median vs October's 8.73", "sources": [2, 3, 4]}
+ ]}
