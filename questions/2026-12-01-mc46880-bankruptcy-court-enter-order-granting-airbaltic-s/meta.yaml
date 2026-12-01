@@ -1,0 +1,47 @@
+slug: 2026-12-01-mc46880-bankruptcy-court-enter-order-granting-airbaltic-s
+title: Will the bankruptcy court enter an order granting airBaltic's priming motion before December 11,
+  2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46880/
+post_id: 46880
+question_id: 47138
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T09:03:03Z'
+  closes: '2026-12-01T12:03:03Z'
+  submitted: '2026-12-01T09:12:12+00:00'
+  submitted_forecast:
+    probability_yes: 0.45
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.45
+  iqr:
+  - 0.35
+  - 0.55
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
