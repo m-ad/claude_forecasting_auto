@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "news", "query": "bitcoin ETF flows this week IBIT redemptions", "by": "main", "status": "done", "finding": "Jul 2026: eighth straight negative week, IBIT 11-day redemption run; no late-Nov 2026 weekly"},
+  {"category": "news", "query": "bitcoin price today December 1 2026", "by": "main", "status": "done", "finding": "latest dated: Fortune 17 Nov 2026 BTC $65,017; no Dec 1 quote"},
+  {"category": "base_rate", "query": "largest daily bitcoin ETF outflows history list", "by": "main", "status": "done", "finding": "days beyond -$500M historically rare: record ~-$1.01B (Feb 2025), -$903M (Nov 2025), ~-$700M (Jan 2026)"},
+  {"category": "upcoming_events", "query": "FOMC December 2026 rate cut expectations CME FedWatch", "by": "main", "status": "done", "finding": "only 2025 results; no Dec 2026 FedWatch pricing found"},
+  {"category": "disconfirmation", "query": "bitcoin ETF inflows return after outflow streak rebound", "by": "main", "status": "done", "finding": "Jul 2026: 8-week outflow streak snapped by a cooler CPI and 3-day inflow run; supports mean reversion", "tests": "assumption that the November outflow regime fades by 10 Dec"},
+  {"category": "markets", "query": "Kalshi bitcoin ETF flows market", "by": "main", "status": "done", "finding": "no Kalshi ETF-flow contract found"},
+  {"category": "base_rate", "query": "bitcoin ETF flows on CPI release day", "by": "main", "status": "done", "finding": "CPI days amplify direction; a cool print brought inflows (Jul 2026), a hot print brings outflows"},
+  {"category": "news", "query": "bitcoin bear market November 2026 $55,500 low ETF", "by": "main", "status": "done", "finding": "Cointelegraph 18 Nov 2026: ~$240M outflow 17 Nov (matches question data); BTC ~$62-64k mid-Nov"},
+  {"category": "resolution_source", "query": "WebFetch farside.co.uk/btc/ daily Total column Nov 2026", "by": "main", "status": "done", "finding": "HTTP 403 — fetch failed; rely on figures in question description (Nov 17-27 2026 dailies)"},
+  {"category": "resolution_source", "query": "WebFetch sosovalue.com us-btc-spot Daily Total Net Inflow", "by": "main", "status": "done", "finding": "HTTP 403 — fetch failed"},
+  {"category": "news", "query": "bitcoin ETF flows November 30 2026", "by": "main", "status": "done", "finding": "only Nov 2025 coverage ($3.48B Nov 2025 outflow, late-month $70M inflow reversal)"},
+  {"category": "news", "query": "spot bitcoin ETF outflows December 2026", "by": "main", "status": "done", "finding": "no Dec 2026 coverage; Dec 2025 after record Nov 2025 was only -$1.09B for the month"},
+  {"category": "markets", "query": "Polymarket bitcoin price December 2026", "by": "main", "status": "done", "finding": "no ETF-flow market; BTC price ladder markets stale (June 2026 snapshot)"},
+  {"category": "base_rate", "query": "IBIT outflows bitcoin $59,000 late November 2026", "by": "main", "status": "done", "finding": "results are 2025 analogues: Nov 2025 heavy outflows followed by much smaller Dec 2025 outflows"},
+  {"category": "disconfirmation", "query": "bitcoin ETF net outflow \"November 28\" OR \"December 1\" 2026 Farside", "by": "main", "status": "done", "finding": "no 2026 data found; Dec 2025 analog shows outflow regimes fade after record months", "tests": "assumption that the November 2026 outflow regime (avg -$304M/day, ~1/3 of days beyond -$400M) partly mean-reverts by 10 Dec"}
+ ],
+ "adjustments": [
+  {"event": "November 2026 record outflow regime with 8 straight outflow sessions, 4 of last 8 beyond -$400M", "date": "2026-11-27", "effect": "+8 pp vs calm-regime base rate", "sources": [1]},
+  {"event": "10 Dec session is CPI day following FOMC decision (higher flow variance)", "date": "2026-12-10", "effect": "+2 pp", "sources": [1]}
+ ]}
