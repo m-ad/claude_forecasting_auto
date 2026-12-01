@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "airBaltic chapter 11 docket priming order 26-12188", "by": "main", "status": "skipped", "finding": "covered by scout-1 docket fetches"},
+  {"category": "news", "query": "airBaltic priming bondholders consent December 2026", "by": "main", "status": "done", "finding": "Octus 2026-11-11: votes due Dec 3, meeting Dec 4, 0.85% consent fee; Milbank confident of non-consensual priming; Evdokimov group urges rejection"},
+  {"category": "news", "query": "airBaltic chapter 11 bondholders objection priming hearing", "by": "main", "status": "done", "finding": "no outcome; objections from 2029 holders; no ruling reported"},
+  {"category": "resolution_source", "query": "WebFetch elevenflo case page", "by": "main", "status": "done", "finding": "latest Dkt 325 on 2026-11-30; no priming order, no adjournment or stipulation"},
+  {"category": "news", "query": "airBaltic Beckerman priming order hearing December 9", "by": "main", "status": "done", "finding": "LRT 2026-11-17: hearing moved to Dec 9, possible continuation Dec 10; cash may run out first half of December"},
+  {"category": "news", "query": "airBaltic noteholders reject priming Evdokimov tender offer", "by": "main", "status": "done", "finding": "no report of vote outcome; airBaltic rejected Evdokimov plan (Nov 11)"},
+  {"category": "news", "query": "airBaltic Latvia state guarantee 175 million DIP December cash runs out", "by": "main", "status": "done", "finding": "nothing new on guarantee; background only"},
+  {"category": "base_rate", "query": "bankruptcy court approves non-consensual priming DIP adequate protection airline", "by": "main", "status": "done", "finding": "364(d) requires adequate protection; non-consensual priming is a heavy burden, rarely litigated to a contested grant"},
+  {"category": "news", "query": "airBaltic obligacionari piekrisana DIP decembris tiesa", "by": "main", "status": "done", "finding": "nothing dated December 2026"},
+  {"category": "disconfirmation", "query": "\"Air Baltic\" bankruptcy priming order adjourned OR continued OR \"under advisement\"", "by": "main", "status": "done", "finding": "no report of a second adjournment or of a ruling taken under advisement", "tests": "assumption that the Dec 9-10 hearing goes ahead and a signed order follows by Dec 10"},
+  {"category": "base_rate", "query": "Judge Beckerman bench ruling DIP order entered same day contested", "by": "main", "status": "done", "finding": "examples: SDNY bench ruling Jan 13 2023 -> order Jan 16; Delaware bench ruling May 10 -> order May 20; gaps of days are common"},
+  {"category": "news", "query": "airBaltic Chapter 11 priming motion bondholders consent solicitation", "by": "scout-1", "status": "done", "finding": "Octus terms confirmed; no settlement"},
+  {"category": "news", "query": "airBaltic bondholders priming hearing adjourned December 9 Beckerman", "by": "scout-1", "status": "done", "finding": "Dec 9 10:00 hearing; Dkt 316 remote testimony request (evidentiary)"},
+  {"category": "markets", "query": "airBaltic Polymarket OR Kalshi OR Manifold priming order bankruptcy", "by": "scout-1", "status": "done", "finding": "none on priming; only a Manifold default market"},
+  {"category": "news", "query": "airBaltic chapter 11 DIP financing priming bondholders hearing", "by": "scout-2", "status": "done", "finding": "consent needs 75% of votes cast, 25% quorum; adjournment was to allow the vote"},
+  {"category": "resolution_source", "query": "airBaltic bankruptcy court Beckerman DIP order", "by": "scout-2", "status": "done", "finding": "final DIP order Oct 20 (Dkt 152) conditions Tranches 2/3 on priming order"},
+  {"category": "news", "query": "airBaltic final DIP hearing December bondholders objection priming evidentiary hearing", "by": "scout-2", "status": "done", "finding": "no ruling as of Nov 30"},
+  {"category": "disconfirmation", "query": "bankruptcy judge bench ruling priming lien DIP contested 364(d) order entered days later airline", "by": "scout-2", "status": "done", "finding": "no specific precedent found on lag; contested valuation disputes sometimes taken under advisement", "tests": "assumption that a bench grant on Dec 9-10 is docketed as a signed order by Dec 10"}
+],
+ "adjustments": [
+  {"event": "Debtors' cash runway ends in first half of December and DIP money is available only after entry of the priming order", "date": "2026-11-17", "effect": "+10 pp (pressure for same-day signed order and for a grant)", "sources": [3, 4]},
+  {"event": "Consent solicitation (75% of votes cast) with Dec 4 meeting could make the order consensual but may require an alternative motion", "date": "2026-11-18", "effect": "+5 pp", "sources": [2, 5]},
+  {"event": "Hearing compressed to Dec 9 with only Dec 10 as continuation; order must be docketed by Dec 10 ET; bench rulings often followed by orders days later", "date": "2026-11-25", "effect": "-15 pp", "sources": [1, 6]}
+]}
