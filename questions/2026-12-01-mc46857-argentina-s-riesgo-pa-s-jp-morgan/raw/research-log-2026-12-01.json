@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch rava.com/cotizaciones/historico/riesgo-pais/2026/11/", "by": "main", "status": "done", "finding": "Rava closes: 27/11 960, 30/11 985; full Nov series 805-1094"},
+  {"category": "news", "query": "riesgo país hoy 30 de noviembre 2026 cierre", "by": "main", "status": "done", "finding": "No 30 Nov article; Rava 17/11 854, 4/11 831 confirmed"},
+  {"category": "upcoming_events", "query": "Argentina riesgo país FMI directorio diciembre 2026", "by": "main", "status": "done", "finding": "No IMF board date found; IMF (Kozack) downplayed volatility in Nov"},
+  {"category": "news", "query": "Argentina bonos riesgo país cae rebote noviembre 2026", "by": "main", "status": "done", "finding": "Mid-Nov rebound to 841 then re-widening; bonds -7 to -8.5% YTD; 2027 maturities worry"},
+  {"category": "news", "query": "riesgo país 1 de diciembre 2026", "by": "main", "status": "done", "finding": "nothing for 1 Dec 2026"},
+  {"category": "markets", "query": "Polymarket Argentina riesgo pais OR country risk December 2026", "by": "main", "status": "done", "finding": "No market on the December level; only old Manifold <500bp market"},
+  {"category": "disconfirmation", "query": "riesgo país 30 noviembre 2026 bonos globales Caputo swap China Bonares enero", "by": "main", "status": "done", "finding": "Nothing new confirming a relief rally beyond the question text's 904 intraday on 30 Nov",
+   "tests": "that the spread stays near the 985 close (no strong mean reversion toward ~850 after IMF board approval)"},
+  {"category": "news", "query": "riesgo país 27 noviembre 2026 baja 960 puntos", "by": "main", "status": "done", "finding": "only early/mid-Nov coverage (939 on 6 Nov, 873 on 9 Nov, 841 on 12 Nov)"},
+  {"category": "upcoming_events", "query": "FMI tercera revisión Argentina directorio fecha desembolso 900 millones", "by": "main", "status": "done", "finding": "SLA 27 Oct; board consideration expected early December; no confirmed date; a reserves waiver may be needed"},
+  {"category": "other", "query": "emerging market bonds spreads risk-off late November 2026", "by": "main", "status": "done", "finding": "nothing dated late Nov; Oct EM sovereign spreads widened"},
+  {"category": "news", "query": "Argentina sovereign bonds Globales rally November 30 2026", "by": "main", "status": "done", "finding": "nothing dated 30 Nov 2026"},
+  {"category": "disconfirmation", "query": "riesgo país récord 1100 puntos noviembre 2026 causa", "by": "main", "status": "done", "finding": "analysts split the rise as ~144 bp global and 314 bp idiosyncratic; mostly local drivers, so no fast global relief", "tests": "that the spike partly retraces (median below the last close)"},
+  {"category": "base_rate", "query": "Argentina riesgo país volatilidad histórica dos semanas después de pico", "by": "main", "status": "done", "finding": "no systematic data; volatility rises in electoral periods"},
+  {"category": "consensus", "query": "analistas riesgo país proyección diciembre 2026 Argentina bonos", "by": "main", "status": "done", "finding": "iProfesional 16 Nov: City says the drop is temporary; Gustavo Ber saw ~800 for the rest of 2026 (before the spike)"},
+  {"category": "base_rate", "query": "daily log changes of Rava Nov 2026 series (computed from fetched table)", "by": "main", "status": "done", "finding": "daily sd ~6% in Nov; over 7 sessions ~16% if regime persists"}
+],
+ "adjustments": [
+  {"event": "Expected IMF board approval of third EFF review in early December", "date": "2026-12-01", "effect": "-10 bp on the median vs 985 last close", "sources": [3]}
+ ]}
