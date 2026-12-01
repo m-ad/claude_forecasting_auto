@@ -1,0 +1,47 @@
+slug: 2026-12-01-mc46881-december-11-2026-new-four-way-us
+title: By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks
+  have been publicly given a specific start date on or before December 31, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46881/
+post_id: 46881
+question_id: 47139
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T09:37:14Z'
+  closes: '2026-12-01T12:37:14Z'
+  submitted: '2026-12-01T10:11:36+00:00'
+  submitted_forecast:
+    probability_yes: 0.13
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.13
+  iqr:
+  - 0.08
+  - 0.19
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

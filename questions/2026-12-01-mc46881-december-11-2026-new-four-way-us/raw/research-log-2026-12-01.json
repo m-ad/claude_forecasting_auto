@@ -1,0 +1,29 @@
+{"searches": [
+  {"category": "resolution_source", "query": "four-way talks Ukraine Russia US Europe date December 2026", "by": "main", "status": "done", "finding": "No date announced for any four-way round; Euronews 17 Nov: next phase uncertain, Russia playing down talks with Europe"},
+  {"category": "news", "query": "Peskov trilateral talks next round timing November 30 2026", "by": "main", "status": "done", "finding": "Nothing newer than mid-Nov indexed; history of 'soon' statements without dates (Mar, Sep 2026)"},
+  {"category": "markets", "query": "Polymarket Ukraine Russia peace talks December 2026", "by": "main", "status": "done", "finding": "No market on a four-way round date; talks-by-31-Dec market ~97% early Nov (resolved by Nov round); peace deal by 31 Dec ~7.5%"},
+  {"category": "news", "query": "Witkoff Kushner next round Ukraine talks date Europe quadrilateral", "by": "main", "status": "done", "finding": "TASS 13 Nov: Witkoff gave no specific date for next round; Kushner: preparing agenda, European participation desired"},
+  {"category": "news", "query": "Ukraine peace talks December 1 2026", "by": "main", "status": "done", "finding": "Nothing dated Dec 1; latest is 10-11 Nov Abu Dhabi round"},
+  {"category": "news", "query": "\"quadrilateral\" talks Ukraine Russia US Europe Abu Dhabi December", "by": "main", "status": "done", "finding": "No December quadrilateral meeting reported; Russia earlier insisted trilateral only"},
+  {"category": "disconfirmation", "query": "Kremlin next round talks trilateral without Europe Ushakov", "by": "main", "status": "done", "finding": "Ushakov 16 Nov: next round discussed in trilateral format; expansion not agreed; possibly more than one trilateral round first; date not agreed", "tests": "assumption that Moscow will not agree a specific date for a four-way round with a European seat by Dec 11 (searched for any shift toward four-way)"},
+  {"category": "news", "query": "Zelensky waiting for American side to set date quadrilateral meeting", "by": "main", "status": "done", "finding": "Zelensky repeatedly 'waiting for US to set date'; past dates postponed; no quadrilateral date"},
+  {"category": "disconfirmation", "query": "Ukraine Russia US Europe talks date set December 2026 announced", "by": "main", "status": "done", "finding": "No December 2026 date found; Europe has formed joint team (E5+EU+NATO)", "tests": "assumption that no specific date for a four-way round has been or will soon be announced"},
+  {"category": "news", "query": "Zelensky quadrilateral meeting date next round Ukraine talks", "by": "scout-1", "status": "done", "finding": "No named official gave a specific date 25 Nov-1 Dec"},
+  {"category": "news", "query": "Umerov talks Abu Dhabi December next round Ukraine Russia US", "by": "scout-1", "status": "done", "finding": "Umerov 11 Nov: no dates or venue"},
+  {"category": "schedule", "query": "next round Ukraine peace talks date December 2026 Peskov Witkoff", "by": "scout-1", "status": "done", "finding": "Last date-like statement 23 Oct (Nov round in UAE)"},
+  {"category": "disconfirmation", "query": "Ukraine talks next round four-way OR quadrilateral Europe Zelensky December", "by": "scout-1", "status": "done", "finding": "Nothing found supporting a scheduled four-way round", "tests": "that a four-way format is currently planned with a date"},
+  {"category": "news", "query": "Europe representative Ukraine peace talks four-way US Russia Ukraine Europe", "by": "scout-2", "status": "done", "finding": "13 Nov Costa: UK, FR, DE, IT, PL + EU officials form Europe's delegation; single envoy not agreed"},
+  {"category": "news", "query": "Peskov Europe participation talks next round timing", "by": "scout-2", "status": "done", "finding": "Peskov 13 Nov: talks 'in very near future', no date; Moscow won't set conditions for EU team but wants one voice"},
+  {"category": "news", "query": "Kremlin Ushakov Ryabkov Europe talks Ukraine late November 2026 next round", "by": "scout-2", "status": "done", "finding": "Meduza 16 Nov: Kremlin says next round trilateral without Europe"},
+  {"category": "news", "query": "Ukraine Russia US talks four-way Europe date announced December 2026", "by": "scout-3", "status": "done", "finding": "No four-way date as of mid-Nov; Berlin E-US-UA meeting 19 Nov"},
+  {"category": "base_rate", "query": "Abu Dhabi trilateral talks Ukraine Russia US next round date Zelensky Witkoff", "by": "scout-3", "status": "done", "finding": "Nov round announced 2 Nov for 10 Nov (8 days lead); Feb round date given ~24 Jan for 1 Feb, slipped to 4-5 Feb"},
+  {"category": "markets", "query": "Polymarket Kalshi Russia Ukraine ceasefire December 2026", "by": "scout-3", "status": "done", "finding": "Ceasefire by 31 Dec 2026 13-26% (undated snapshots); no talks-date market"},
+  {"category": "base_rate", "query": "Istanbul talks 2025 date announced lead time", "by": "scout-3", "status": "skipped", "finding": ""},
+  {"category": "markets", "query": "Kalshi Manifold Ukraine ceasefire talks December 2026", "by": "scout-4", "status": "skipped", "finding": "no scout-4 spawned"}
+],
+ "adjustments": [
+  {"event": "Kremlin (Ushakov, 16 Nov) says next round is trilateral, European participation not agreed, more trilateral rounds may come first", "date": "2026-11-16", "effect": "-10 pp", "sources": [4, 5]},
+  {"event": "Peskov/Ryabkov 30 Nov: no agreement on timing of next round", "date": "2026-11-30", "effect": "-5 pp", "sources": [1]},
+  {"event": "US-Ukraine push and Europe's formed delegation (E5+EU) make a quickly announced four-way date possible; 8-day announcement lead times mean a late-Dec round would be dated inside the window", "date": "2026-11-13", "effect": "+3 pp", "sources": [3, 6]}
+ ]
+}
