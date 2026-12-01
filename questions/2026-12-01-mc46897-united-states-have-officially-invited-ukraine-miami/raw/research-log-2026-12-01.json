@@ -1,0 +1,28 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch en.wikipedia.org/wiki/2026_G20_Miami_summit Invited guests", "by": "main", "status": "done", "finding": "14 invited guest leaders (incl. Poland, Armenia, Vietnam); Ukraine not listed (2026-12-01)"},
+  {"category": "news", "query": "Zelensky G20 Miami invitation", "by": "main", "status": "done", "finding": "Zelensky 1 Nov: 'legally we have not received an invitation', signals from negotiators"},
+  {"category": "news", "query": "Trump invite Zelensky G20 Doral December", "by": "main", "status": "done", "finding": "Trump 31 Oct/1 Nov: 'I would... no problem' but 'no announcement today'; Rubio: decision is Trump's, if it brings positive results"},
+  {"category": "news", "query": "Zelensky G20 invitation \"We'll see what happens\" Trump November 29", "by": "main", "status": "done", "finding": "nothing newer than early Nov"},
+  {"category": "news", "query": "Ukraine G20 Miami summit December 1 2026 Zelensky invited", "by": "main", "status": "done", "finding": "no confirmed invitation; Bloomberg: Putin likely to skip"},
+  {"category": "markets", "query": "Polymarket Zelensky attend G20 summit Miami", "by": "main", "status": "done", "finding": "no market on Zelensky G20; Polymarket ~94% no Putin-Zelensky meeting in 2026 (unverified date)"},
+  {"category": "news", "query": "Putin G20 Miami attend decision Kremlin Peskov November 2026", "by": "main", "status": "done", "finding": "Kremlin undecided; Peskov: Putin-Zelensky meeting in Miami 'impossible'"},
+  {"category": "base_rate", "query": "G20 Doral guest list Poland Nawrocki invited Ukraine excluded", "by": "main", "status": "done", "finding": "Trump personally decides small invite-only guest list; Ukraine absent"},
+  {"category": "news", "query": "Zelensky G20 Berlin November \"counting on\" invitation", "by": "main", "status": "done", "finding": "Merz (Nov): if Putin invited, Zelensky must be too; Zelensky 'we count on it'"},
+  {"category": "upcoming_events", "query": "Witkoff Umerov talks December 2026 Miami peace plan", "by": "main", "status": "done", "finding": "only Dec 2025 results; nothing scheduled found for Dec 2026"},
+  {"category": "news", "query": "Зеленський запрошення саміт G20 Маямі грудень", "by": "main", "status": "done", "finding": "Ukrainian press: no official invitation as of Nov"},
+  {"category": "disconfirmation", "query": "Trump Zelensky G20 \"we'll see\" invite Thanksgiving", "by": "main", "status": "done", "finding": "29 Nov: Trump 'We'll see what happens'; RFE/RL sources: no invitation sent; Trump called Kyiv front-line ceasefire offer 'progress'", "tests": "status quo: no invitation announced by Dec 11 despite Trump's 'no problem' remark"},
+  {"category": "base_rate", "query": "Zelensky G20 Johannesburg 2025 invited guest Brazil Rio 2024 G20 Ukraine not invited", "by": "main", "status": "done", "finding": "nothing on G20 guest invitations for Ukraine 2023-25; Indonesia 2022 invited Zelensky (virtual)"},
+  {"category": "disconfirmation", "query": "Zelensky ceasefire front line offer Kremlin response G20 trilateral December", "by": "main", "status": "done", "finding": "only 2025 results; Peskov 30 Nov 2026 (via Euromaidan) hopes trilateral round before year end, no dates", "tests": "peace momentum could trigger invite"},
+  {"category": "news", "query": "Zelensky invited G20 Miami summit Trump", "by": "scout-1", "status": "done", "finding": "no invitation Nov 17-Dec 1 found"},
+  {"category": "markets", "query": "Polymarket Zelensky attend G20 Miami", "by": "scout-1", "status": "done", "finding": "no market found"},
+  {"category": "news", "query": "Zelensky G20 Miami invitation November 2026", "by": "scout-1", "status": "done", "finding": "nothing newer than ~Nov 1"},
+  {"category": "news", "query": "G20 Doral Zelensky invitation Putin attend latest Kremlin Peskov", "by": "scout-1", "status": "done", "finding": "Bloomberg: Putin likely to skip"},
+  {"category": "disconfirmation", "query": "Ukraine invited G20 summit Doral Florida Zelensky", "by": "scout-2", "status": "done", "finding": "no invite; Rubio ties it to positive results", "tests": "status quo: no invitation by Dec 11"},
+  {"category": "disconfirmation", "query": "Trump G20 Doral invitation Zelensky Ukraine December 2026", "by": "scout-2", "status": "done", "finding": "Trump: 'I don't have an announcement on that today'", "tests": "status quo: no invitation by Dec 11"},
+  {"category": "other", "query": "G20 Miami 2026 guest countries invited list Trump", "by": "scout-2", "status": "done", "finding": "small guest list, South Africa excluded"},
+  {"category": "news", "query": "Zelensky G20 invitation latest news Ukraine Miami summit", "by": "scout-2", "status": "done", "finding": "19 Nov Berlin: still no invitation, mixed signals"}
+],
+ "adjustments": [
+  {"event": "Trump says 'We'll see what happens' on inviting Zelensky; no invite sent (RFE/RL)", "date": "2026-11-29", "effect": "-5 pp", "sources": [3]},
+  {"event": "Trump calls Kyiv front-line ceasefire offer 'progress'; Peskov hopes for trilateral round before year end", "date": "2026-11-29", "effect": "+3 pp", "sources": [3]}
+]}
