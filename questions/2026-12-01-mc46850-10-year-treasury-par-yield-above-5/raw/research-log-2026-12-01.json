@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch Treasury TextView daily_treasury_yield_curve month 202611", "by": "main", "status": "done", "finding": "Official 10 Yr par: 11/25 4.85, 11/27 4.94, 11/30 4.93; Nov high 5.15 (11/13)"},
+  {"category": "resolution_source", "query": "10-year Treasury yield November 30 2026", "by": "main", "status": "done", "finding": "Only mid-Nov snippets: 4.982% Nov 10, 5.051% Nov 19 (Dow Jones)"},
+  {"category": "news", "query": "Treasury yields bond market December 1 2026", "by": "main", "status": "done", "finding": "nothing dated Dec 1 2026; Sept-Oct context of 5.2%+ highs"},
+  {"category": "news", "query": "10-year Treasury yield November 30 2026 close", "by": "scout-1", "status": "done", "finding": "Trading Economics: ~4.96% Nov 30 intraday, 4.97 Dec 1 quote; AI-stock rebound, oil, Q3 GDP 4.3%"},
+  {"category": "consensus", "query": "Treasury yields Warsh Fed December hike expectations payrolls CPI", "by": "scout-1", "status": "done", "finding": "Dec 9 25bp hike fully priced; Jan 50bp ~68% priced (TE)"},
+  {"category": "news", "query": "Treasuries yields rise week November 27 2026 bond market", "by": "scout-1", "status": "done", "finding": "Nov 27 rose above 4.90% from 2-month low"},
+  {"category": "markets", "query": "10-year Treasury yield today December 2026", "by": "scout-2", "status": "done", "finding": "no Dec print; Nov 5 4.9%"},
+  {"category": "markets", "query": "Fed December 9 rate hike probability CME FedWatch Kalshi", "by": "scout-2", "status": "done", "finding": "Kalshi snapshots 71-87% hike, undated; question text says ~96% Nov 29"},
+  {"category": "markets", "query": "Polymarket Kalshi 10-year Treasury yield above 5% December", "by": "scout-2", "status": "done", "finding": "Kalshi KXNOTE10Y-26DEC31 '5% or above' 32% (undated, unverified); no Dec 11 market price found"},
+  {"category": "base_rate", "query": "MOVE index bond volatility November 2026", "by": "scout-2", "status": "done", "finding": "MOVE 104.6 Sept 24; no Nov reading. Empirical daily sd of Nov par 10Y changes = 6.2bp (n=18)"},
+  {"category": "disconfirmation", "query": "Treasury yields 10-year 5% selloff strategists December 2026", "by": "scout-3", "status": "done", "finding": "no Nov 20-Dec 1 strategist commentary; 5% repeatedly crossed since Sept 14", "tests": "random-walk assumption: yield ~4.93 with ~6-7bp daily vol, no drift"},
+  {"category": "disconfirmation", "query": "10-year Treasury yield falls rally Fed rate cut bets November 30 2026", "by": "scout-3", "status": "done", "finding": "no rally catalyst found; policy discussion is hikes not cuts", "tests": "random-walk assumption: yield ~4.93 with ~6-7bp daily vol, no drift"},
+  {"category": "schedule", "query": "Treasury 30-year bond auction December 10 2026 refunding supply", "by": "scout-3", "status": "done", "finding": "TBAC table: $22B 30Y reopening in Dec; Nov 12 auction tailed, bid-to-cover 2.36"},
+  {"category": "upcoming_events", "query": "Treasury yields week ahead jobs report Fed December meeting 10-year yield 4.9%", "by": "scout-3", "status": "done", "finding": "only 2024-2025 articles"},
+  {"category": "consensus", "query": "November jobs report December 4 2026 payrolls forecast economists", "by": "main", "status": "done", "finding": "no 2026 consensus found"},
+  {"category": "disconfirmation", "query": "Treasury yields fall rally late November 2026 bond buyers return", "by": "main", "status": "done", "finding": "Nov 19 largest 4-day decline since Oct 27; mid-Nov eased on oil drop; no late-Nov rally driver beyond that", "tests": "random-walk assumption: no drift toward/away from 5% before Dec 11"}
+],
+ "adjustments": [
+  {"event": "Event-heavy window (payrolls Dec 4, FOMC Dec 9, CPI + 30Y reopening Dec 10) fattens tails", "date": "2026-12-04", "effect": "+2 pp (fat-tailed vs normal)", "sources": [1, 3, 4]}
+]}

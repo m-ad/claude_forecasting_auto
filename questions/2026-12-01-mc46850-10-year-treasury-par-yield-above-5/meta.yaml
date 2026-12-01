@@ -1,0 +1,46 @@
+slug: 2026-12-01-mc46850-10-year-treasury-par-yield-above-5
+title: Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46850/
+post_id: 46850
+question_id: 47108
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-11-30'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-11-30T23:34:38Z'
+  closes: '2026-12-01T02:34:38Z'
+  submitted: '2026-12-01T00:11:46+00:00'
+  submitted_forecast:
+    probability_yes: 0.39
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.39
+  iqr:
+  - 0.33
+  - 0.45
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
