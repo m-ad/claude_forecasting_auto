@@ -13,7 +13,7 @@ dates:
   opened: '2026-12-01'
   closes: '2026-12-01'
   resolves: '2026-12-11'
-status: open
+status: closed
 tournament:
   slug: minibench
   mode: one_shot
