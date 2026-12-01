@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch https://ndaa.ai/ FY2027 NDAA status", "by": "main", "status": "done", "finding": "No compromise text as of Nov 25; Dec 1 Punchbowl: Wicker hopes final text done by end of week ('realistic'); leaders weighing packaging NDAA with stopgap; no votes scheduled"},
+  {"category": "news", "query": "NDAA compromise text released December 2026", "by": "main", "status": "done", "finding": "Only FY2026 results: text Dec 7 2025, House Dec 10, Senate Dec 17"},
+  {"category": "news", "query": "Rogers Wicker NDAA fiscal 2027 House vote this week", "by": "main", "status": "done", "finding": "Only July 2026 House passage 216-212; nothing new"},
+  {"category": "news", "query": "defense authorization bill lame duck stopgap December 11 2026", "by": "main", "status": "done", "finding": "CR expires Dec 11; Roll Call/H&K/CSIS: NDAA floor action unlikely before December; topline the hardest issue"},
+  {"category": "markets", "query": "Polymarket Kalshi NDAA 2027 pass", "by": "main", "status": "done", "finding": "Kalshi KXNDAA 'when will FY2027 NDAA become law' exists, no price visible; no Polymarket market found"},
+  {"category": "news", "query": "NDAA deal Armed Services leaders agreement topline right-to-repair November 2026", "by": "main", "status": "done", "finding": "No final deal; Rogers signals right-to-repair cut; Big Four decision pending (Breaking Defense, Nov 2026)"},
+  {"category": "upcoming_events", "query": "\"NDAA\" House floor week of December 7 2026 Rules Committee", "by": "main", "status": "done", "finding": "Nothing for 2026; prior cycles Rules met Dec 7-9"},
+  {"category": "news", "query": "Wicker NDAA final text \"end of the week\" stopgap package Punchbowl", "by": "main", "status": "done", "finding": "Nothing beyond tracker summary"},
+  {"category": "other", "query": "continuing resolution NDAA attached shutdown December 2026 Thune Johnson", "by": "main", "status": "done", "finding": "Nothing confirming NDAA riding on CR"},
+  {"category": "base_rate", "query": "Senate NDAA cloture final passage week after House historical December timeline", "by": "main", "status": "done", "finding": "Senate cloture Mon/Tue then passage 1-2 days later: Dec 15/17 2025, Dec 16/18 2024, Dec 12/13 2023, Dec 15 2022 - Senate typically ~1 week after House"},
+  {"category": "disconfirmation", "query": "NDAA negotiations stall delay January 2027 lame duck", "by": "main", "status": "done", "tests": "assumption that the House can vote by Dec 11 if text lands ~Dec 4-7 (i.e. that the 'House only' outcome deserves ~1/3)", "finding": "No reporting of a breakdown; past stalls (2020-22) still finished in December but often after mid-month"},
+  {"category": "news", "query": "military.com Congress aims pass final NDAA December 2026", "by": "main", "status": "done", "finding": "Only FY2026 timeline (agreement Dec 8, House Dec 10, Senate Dec 17)"},
+  {"category": "news", "query": "Nvidia chip export NDAA GAIN AI Act December 2026", "by": "main", "status": "done", "finding": "2025 precedent: GAIN AI dropped from final text; 2026 Nvidia softening per tracker - one open issue easing"},
+  {"category": "schedule", "query": "House schedule December 2026 Scalise floor stopgap vote NDAA", "by": "main", "status": "done", "finding": "Nothing current; question states House in Dec 8-11 and 14-17"},
+  {"category": "base_rate", "query": "past final NDAA dates from question background", "by": "main", "status": "done", "finding": "House final passage Dec 7 2021, Dec 8 2022, Dec 14 2023, Dec 11 2024, Dec 10 2025; Senate later each year except 2023"}
+],
+ "adjustments": [
+  {"event": "Wicker says final text by end of this week is 'realistic' (Punchbowl, Dec 1)", "date": "2026-12-01", "effect": "+8 pp to House passage by Dec 11", "sources": [1]},
+  {"event": "Stopgap fight dominates Dec 7-11 and no text yet as of Dec 1", "date": "2026-12-01", "effect": "-10 pp to any passage by Dec 11", "sources": [1, 3]},
+  {"event": "Leaders weighing attaching NDAA to the stopgap", "date": "2026-12-01", "effect": "+6 pp to Both", "sources": [1]}
+]}
