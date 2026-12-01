@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "bitcoin price today December 1 2026", "by": "main", "status": "done", "finding": "Fortune 17 Nov 2026: $65,017; no Dec 1 figure. CoinGecko API fetch 2026-12-01 ~18:09 UTC: $60,334, +3.0% 24h. CMC page fetch returned no table."},
+  {"category": "resolution_source", "query": "bitcoin falls OR rises \"December 1\" 2026 crypto", "by": "main", "status": "done", "finding": "Dec 1 quotes $58.0k-61.0k across venues; Decrypt: BTC reclaimed $61K, Glassnode says selling pressure fading; F&G 20"},
+  {"category": "news", "query": "bitcoin price news December 1 2026", "by": "main", "status": "done", "finding": "nothing dated Dec 1 2026; Oct 30 2026 $77,381"},
+  {"category": "news", "query": "bitcoin ETF outflows December 1 2026", "by": "main", "status": "done", "finding": "only 2025 results; nothing relevant for 2026"},
+  {"category": "news", "query": "Binance hack North Korea withdrawals latest December 2026", "by": "main", "status": "done", "finding": "Oct 29 2026 $6.3bn hack, withdrawals reopened Nov 1, $4.72bn net withdrawals; nothing new in Dec"},
+  {"category": "news", "query": "Decrypt bitcoin reclaims $61K near a bottom", "by": "main", "status": "done", "finding": "mixed-date results; liquidation clusters above $61-62k and below $55-56k (Jul 2026)"},
+  {"category": "markets", "query": "Polymarket bitcoin price December 2026", "by": "main", "status": "done", "finding": "no current Polymarket Dec 11 market price found"},
+  {"category": "markets", "query": "Deribit bitcoin implied volatility DVOL December 2026", "by": "main", "status": "done", "finding": "no Dec 2026 DVOL; CoinDesk 30 Nov: IV 53-56% across expiries, put skew ~8 vol pts, max OI Dec 4 $58k put"},
+  {"category": "markets", "query": "Kalshi bitcoin price range December 2026 odds", "by": "main", "status": "done", "finding": "Kalshi year-end: $60-65k band 24% (spot ~$63k at capture); mid-Nov median $65.3k IQR 57.4-72.9k for year-end"},
+  {"category": "base_rate", "query": "bitcoin historical 10-day return volatility distribution fat tails", "by": "main", "status": "done", "finding": "daily BTC returns fat-tailed (kurtosis ~6), converge to Gaussian only over several weeks -> widen tails vs lognormal"},
+  {"category": "base_rate", "query": "Bitcoin December seasonality returns after worst month historical", "by": "main", "status": "done", "finding": "Dec median return -3.2% since 2013; red Nov often followed by red Dec; small sample, no reliable pattern"},
+  {"category": "disconfirmation", "query": "bitcoin relief rally oversold bottom Glassnode December 2026", "by": "main", "status": "done", "finding": "Glassnode frames rallies as mechanical relief in bear market; no Dec 2026 report found; no strong evidence for drift either way", "tests": "median near spot (~random walk); no drift assumed despite 8-week losing streak"},
+  {"category": "disconfirmation", "query": "bitcoin crash below $55,000 forecast December 2026", "by": "main", "status": "done", "finding": "Polymarket earlier 2026 51% hit $55k in 2026; analysts' Q4 targets $54-60k; supports fat left tail, not shift of median", "tests": "median near spot (~random walk); no drift assumed despite 8-week losing streak"},
+  {"category": "upcoming_events", "query": "FOMC December 9 2026 rate hike expectations bitcoin", "by": "main", "status": "done", "finding": "Oct 29 2026: 78% Dec hike priced; question text says ~98% by late Nov; mostly priced"},
+  {"category": "upcoming_events", "query": "US November jobs report December 4 2026 expectations", "by": "main", "status": "done", "finding": "Continuum preview: 'slower but far from weak'; no consensus number found"}
+],
+ "adjustments": [
+  {"event": "Deribit options skew bearish and heavy put OI near $58k (CoinDesk 30 Nov 2026)", "date": "2026-11-30", "effect": "median -0.5% vs spot; fatter left tail (p5 to ~50.8k)", "sources": [2]}
+]}
