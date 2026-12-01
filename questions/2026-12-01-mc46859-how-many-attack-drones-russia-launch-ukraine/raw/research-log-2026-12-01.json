@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Ukraine Air Force drones launched overnight November 30 2026", "by": "main", "status": "done", "finding": "Only 2025 hits; 2026-11-30 UP article fetched directly: 139 drones (109 jet Shahed), 104 downed, night 29-30 Nov 2026"},
+  {"category": "resolution_source", "query": "Russia drone attack Ukraine December 1 2026 Shahed overnight", "by": "main", "status": "done", "finding": "No 1 Dec 2026 report indexed; 29 Oct 2026: 112 drones"},
+  {"category": "news", "query": "ceasefire Russia Ukraine talks December 2026", "by": "main", "status": "done", "finding": "Witkoff-Putin meeting 12 Nov 2026; Putin holds firm; no ceasefire agreed"},
+  {"category": "markets", "query": "Polymarket Russia Ukraine ceasefire 2026", "by": "main", "status": "done", "finding": "Polymarket ceasefire by 31 Dec 2027 ~44% (5 Nov 2026); end-2026 contract low; no nightly-drone market"},
+  {"category": "base_rate", "query": "Russia launched drones Ukraine overnight Air Force November 2026 mass attack", "by": "main", "status": "done", "finding": "Nov 2026 nights: 163 (9-10), 117 (13), 132 (15), 141 (17)"},
+  {"category": "base_rate", "query": "Ukraine Air War Monitor November 2026 drones launched", "by": "main", "status": "done", "finding": "Oct 2026 >4,000 jet drones (UP 2 Nov); Nov 2025: 5,444 drones, 7 nights >400"},
+  {"category": "base_rate", "query": "Owl Insight Russian combined OWA missile attacks November 2026", "by": "main", "status": "done", "finding": "Hudson: >=6,100 Shahed-type in Oct 2026; 9-10 Nov 162 UAVs + Iskander"},
+  {"category": "resolution_source", "query": "Russia drones Ukraine night 1 December 2026 Air Force shot down", "by": "main", "status": "done", "finding": "nothing for 1 Dec 2026 indexed"},
+  {"category": "news", "query": "energy ceasefire moratorium strikes Russia Ukraine November 2026", "by": "main", "status": "done", "finding": "Trump Oct 2026 'energy ceasefire' not honoured; 128 attacks on energy 2-8 Nov 2026"},
+  {"category": "base_rate", "query": "Russia massive combined strike Ukraine November 2026 drones missiles energy", "by": "main", "status": "done", "finding": "3 Nov 289 drones; 4 Nov 310; 8 Nov >450 drones + 45 missiles"},
+  {"category": "consensus", "query": "Russia Shahed production rate 2026 drones per day forecast increase winter", "by": "main", "status": "done", "finding": "HUR/Defense Express: ~455/day production by Dec 2026; launches lag production"},
+  {"category": "markets", "query": "Kalshi OR Polymarket Russia drones Ukraine December 2026", "by": "main", "status": "done", "finding": "none found for nightly counts"},
+  {"category": "base_rate", "query": "December 2025 Russia drones launched Ukraine month total Air Force nightly", "by": "main", "status": "done", "finding": "Dec 2025: 5,131 drones (~165/day), -6% vs Nov 2025"},
+  {"category": "disconfirmation", "query": "Zelensky ceasefire contact line Russia response Kremlin November 30 2026", "by": "main", "status": "done", "finding": "No Kremlin acceptance found; Kremlin consistently rejects freeze/ceasefire offers", "tests": "assumption that no ceasefire/strike pause is in force on 10-11 Dec (which would drive value toward 0)"},
+  {"category": "disconfirmation", "query": "\"drones\" Ukraine Air Force overnight 28 November 2026 OR 27 November 2026 launched", "by": "main", "status": "done", "finding": "No 2026 hits; late-Nov 2026 series only from question text (113-162)", "tests": "assumption that late-Nov ~140/night routine level persists rather than early-Nov 300+ mass-strike regime"}
+],
+ "adjustments": [
+  {"event": "Late-November 2026 run of routine nights (113-162), no mass strike since 19 Nov", "date": "2026-11-29", "effect": "median ~145 rather than monthly mean ~200+", "sources": [1, 2]},
+  {"event": "Early-November 2026 mass combined strikes (289, 310, 450+, 404) and rising production", "date": "2026-11-19", "effect": "fat right tail: p90 to 330, p95 to 430", "sources": [3, 4, 5]}
+]}
