@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch rava.com/cotizaciones/historico/dolar-blue/2026/Q4/", "by": "main", "status": "done", "finding": "Cierre 30/11/2026 = $1.695; 27/11 1.695; 26/11 1.700"},
+  {"category": "resolution_source", "query": "WebFetch rava.com/cotizaciones/historico/dolar-blue/2026/11/", "by": "main", "status": "done", "finding": "Full Nov 2026 daily series: 1.565 (1 Nov) -> 1.555 (10 Nov) -> 1.710 (25 Nov) -> 1.695 (27-30 Nov); daily moves up to +2.1%"},
+  {"category": "news", "query": "dólar blue hoy 1 de diciembre 2026", "by": "main", "status": "done", "finding": "no 2026 quote indexed yet; only 2025 pages (1.445 on 1 Dec 2025)"},
+  {"category": "news", "query": "dólar blue cerró 30 de noviembre 2026", "by": "main", "status": "done", "finding": "nothing for 2026; Rava 2025 page shows 1.435 on 30 Nov 2025"},
+  {"category": "upcoming_events", "query": "FMI directorio Argentina tercera revisión diciembre 2026 dólar", "by": "main", "status": "done", "finding": "Forbes AR 27 Oct 2026: staff-level agreement, Board expected early December, ~US$900m; no date"},
+  {"category": "news", "query": "dólar blue noviembre 2026 suba riesgo país 1100", "by": "main", "status": "done", "finding": "nothing relevant (older years)"},
+  {"category": "markets", "query": "Polymarket Argentina dollar blue peso December 2026", "by": "main", "status": "done", "finding": "no blue market; Polymarket official wholesale end-2026 brackets, thin volume (~$21.5k), snapshots inconsistent"},
+  {"category": "base_rate", "query": "dólar blue diciembre aguinaldo estacionalidad suba histórica", "by": "main", "status": "done", "finding": "Dec 2024 blue +9.8% m/m; Dec 2025 Rava monthly +5.9% (1.430-1.540); seasonal pressure usually second half of month"},
+  {"category": "disconfirmation", "query": "dólar blue baja calma FMI desembolso diciembre 2026 brecha", "by": "main", "status": "done", "finding": "no Dec 2026 news of a fall; Oct 2026 gap ~1% shows blue can sit near official", "tests": "assumption that the blue stays near 1,695 (no mean reversion toward MEP ~1,658 / official 1,625 after the November overshoot)"},
+  {"category": "news", "query": "dólar blue hoy martes 1 diciembre cotización ámbito", "by": "main", "status": "done", "finding": "no 2026 quote; Rava 1 Dec 2025 = 1.445"},
+  {"category": "resolution_source", "query": "dolarhistorico.com cotizacion dolar blue diciembre 2026", "by": "main", "status": "done", "finding": "fallback source not surfaced; Rava Dec 2025 range 1.430-1.540 (+5.9%)"},
+  {"category": "news", "query": "dólar blue racha nueve subas noviembre 2026 1740", "by": "main", "status": "done", "finding": "dolarhoy.com 18 Nov 2026: blue closed 1.605 nominal record; iProUP 19 Nov: 1.640, CCL 1.735.58"},
+  {"category": "consensus", "query": "Caputo bandas cambiarias diciembre 2026 dólar mayorista", "by": "main", "status": "done", "finding": "band ceiling indexed to inflation; govt ratifies scheme; no Dec 2026 figure"},
+  {"category": "base_rate", "query": "dólar blue volatilidad diaria 2026 rango 1390 1710", "by": "main", "status": "done", "finding": "Cronista: blue annualized vol ~18-21%, weekly ~16-20% -> ~1.1-1.3%/day"},
+  {"category": "disconfirmation", "query": "dólar blue cae fuerte diciembre 2026", "by": "main", "status": "done", "finding": "nothing for Dec 2026; Dec 2024 had -30 single-day drops amid seasonal rise", "tests": "assumption that downside is limited to ~-5% over 9 sessions"},
+  {"category": "news", "query": "dólar MEP CCL hoy 30 noviembre 2026 cierre", "by": "main", "status": "done", "finding": "nothing for 2026"},
+  {"category": "news", "query": "riesgo país Argentina hoy diciembre 2026 bonos", "by": "main", "status": "done", "finding": "Cronista (undated): riesgo país above 1,200 after week of outflows; no clear Dec 2026 value"}
+],
+ "adjustments": [
+  {"event": "November run-up stalled 26-30 Nov with blue above MEP (1,695 vs ~1,658)", "date": "2026-11-30", "effect": "median kept at ~last value instead of extrapolating November momentum", "sources": [1, 2]},
+  {"event": "December aguinaldo seasonality plus high country risk / pending IMF board", "date": "2026-12-01", "effect": "+5 ARS on median, right-skewed upper tail (p95 to 1,815)", "sources": [3, 4, 5]}
+]}
