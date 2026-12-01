@@ -1,0 +1,26 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Results of the Year with Vladimir Putin December 10 2026", "by": "main", "status": "done", "finding": "No coverage yet of 2026 edition; 2025 edition ran 4h27m, 77 questions (TASS)."},
+  {"category": "news", "query": "Putin G20 Miami decision Peskov December 2026", "by": "main", "status": "done", "finding": "No final decision reported; Bloomberg (Sep 22) sources: Putin likely to skip G20."},
+  {"category": "markets", "query": "Polymarket Putin attend G20 Miami", "by": "main", "status": "done", "finding": "No Polymarket market on attendance; Manifold 'Will Putin attend G20 in person' resolved NO (likely an earlier-year market); Lines mirror of Polymarket Trump-Putin meet by Dec 31: No ~62-67% (stale)."},
+  {"category": "base_rate", "query": "Putin direct line press conference announced foreign trip attend summit", "by": "scout-3", "status": "done", "finding": "No example found of an unhedged trip announcement at a Direct Line; G20 2022/2023 answers hedged."},
+  {"category": "disconfirmation", "query": "Putin will go to G20 Miami Kremlin confirms trip", "by": "main", "status": "done", "finding": "No Kremlin confirmation found; latest is Peskov Nov 24 'No. A decision hasn't been made yet'.", "tests": "Putin will not give an unhedged commitment at the Dec 10 programme (he hedges or the trip does not happen)"},
+  {"category": "news", "query": "Putin unlikely attend Miami G20 Spectator", "by": "main", "status": "done", "finding": "Spectator (Owen Matthews), Kyiv Post/Bloomberg: attendance 'extremely remote'."},
+  {"category": "news", "query": "Путин G20 Майами решение Песков", "by": "main", "status": "done", "finding": "Russian-language coverage: no decision; Russia will take part 'in any case'."},
+  {"category": "news", "query": "Putin APEC Shenzhen Trump G20 \"think about it\" Miami November 2026", "by": "main", "status": "done", "finding": "Trump-Putin-Xi met in Shenzhen Nov 19; no G20 decision."},
+  {"category": "news", "query": "news: Putin G20 Miami Doral attend Peskov", "by": "scout-1", "status": "done", "finding": "Peskov: may go, may not, or another representative."},
+  {"category": "news", "query": "news: Kremlin G20 summit December 2026 Russia delegation Ushakov Lavrov", "by": "scout-1", "status": "done", "finding": "Lavrov led delegation to G20 FM meeting in Atlanta Oct 30-31."},
+  {"category": "news", "query": "news: Trump invite Putin G20 Doral", "by": "scout-1", "status": "done", "finding": "Trump April: would be helpful but doubts he'll come."},
+  {"category": "news", "query": "Путин саммит G20 Майами Песков участие", "by": "scout-1", "status": "done", "finding": "No decision; delegation 'at a worthy level'."},
+  {"category": "markets", "query": "Putin G20 Miami December 2026 attend Polymarket Kalshi odds", "by": "scout-2", "status": "done", "finding": "No live price found."},
+  {"category": "schedule", "query": "Putin G20 Miami Kremlin Peskov invitation Trump Doral", "by": "scout-2", "status": "done", "finding": "Kremlin: decide, then work details via diplomatic channels."},
+  {"category": "markets", "query": "Putin Trump meeting December 2026 prediction market", "by": "scout-2", "status": "done", "finding": "Lines mirror: Trump-Putin meet before Dec 31 Yes ~44.5% (stale, undated); Kalshi markets exist, no price seen."},
+  {"category": "disconfirmation", "query": "Putin Direct Line announces trip attend summit \"Results of the Year\" Peskov December 10", "by": "scout-2", "status": "done", "finding": "No report of trip preparation; no precedent found.", "tests": "Putin will not give an unhedged commitment at the Dec 10 programme"},
+  {"category": "schedule", "query": "Putin year-end press conference December 2026 Direct Line date", "by": "scout-3", "status": "done", "finding": "Programme planned for December; question says Dec 10 12:00 MSK."},
+  {"category": "base_rate", "query": "Peskov Ushakov announce Putin will attend summit trip decision \"Putin will\" G20 BRICS", "by": "scout-3", "status": "done", "finding": "Trip decisions announced by Ushakov/Peskov; Ushakov Oct 2026: decision depends on trilateral in China."},
+  {"category": "base_rate", "query": "Putin asked whether he will go to summit \"we'll see\" OR \"will think\" press conference", "by": "scout-3", "status": "done", "finding": "Putin Nov 19 Shenzhen: 'I'll think over it. I'll see. We haven't made a decision yet.'"},
+  {"category": "news", "query": "Putin G20 2026 Miami Trump invitation attend Putin says", "by": "scout-3", "status": "done", "finding": "Same Nov 19 hedge; high-level delegation regardless."}
+],
+ "adjustments": [
+  {"event": "Putin's Nov 19 hedge and Peskov's 'no decision' through Nov 24-29, plus Bloomberg sources saying he will likely skip", "date": "2026-11-24", "effect": "keeps P(attend) low, ~12-15%", "sources": [1, 2, 3, 4]},
+  {"event": "Resolution requires an unhedged commitment spoken at the Dec 10 programme; Putin habitually hedges and announcements come via Ushakov/Peskov", "date": "2026-12-01", "effect": "x0.5 on P(attend) -> ~6%", "sources": [5, 6]}
+]}
