@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "LBMA gold price PM 30 November 2026", "by": "main", "status": "done", "finding": "LBMA PM 30 Nov 2026 = 3,653.20; 27 Nov 3,634.50; 25 Nov 3,466.35 (GoldSilver London fix table, fetched 2026-12-01)"},
+  {"category": "resolution_source", "query": "gold price today December 1 2026", "by": "main", "status": "done", "finding": "Spot 1 Dec: 3,602 low in Asia, 3,643 (CNBC 9am ET), ~3,668 at 12:54 GMT"},
+  {"category": "news", "query": "gold news December 1 2026 dollar yields Fed hike", "by": "main", "status": "done", "finding": "Gold -6.4% in Nov (3rd monthly decline); dollar near 20-month high; 25bp Dec hike ~92-99% priced"},
+  {"category": "markets", "query": "Polymarket gold price December 2026", "by": "main", "status": "done", "finding": "Only end-of-December touch markets (GC futures); no 11 Dec point market with usable prices"},
+  {"category": "disconfirmation", "query": "gold rebound December 2026 Fed hike priced in bottom", "by": "main", "status": "done", "finding": "Hike >99% priced; rally rejected at $3,700; hawkish surprise could send gold to $3,426 low; bullish case = ETF inflows, seasonality. No evidence of a predictable drift", "tests": "random-walk centred on current spot (~$3,640) with no drift"},
+  {"category": "upcoming_events", "query": "November 2026 CPI release December 10 expectations", "by": "main", "status": "done", "finding": "CPI 10 Dec 8:30 ET, after FOMC 9 Dec; Cleveland nowcast ~flat m/m, 3.79% y/y; Kalshi median 3.6%"},
+  {"category": "upcoming_events", "query": "gold outlook week ahead jobs report December 4 2026 XAU/USD", "by": "main", "status": "done", "finding": "NFP Fri 4 Dec; spot ~3,640-3,646, resistance 3,703, support 3,598/3,495; short-term bias bearish"},
+  {"category": "news", "query": "gold spot price December 1 2026", "by": "scout-1", "status": "done", "finding": "Trading Economics ~3,600-3,605 mid-session 1 Dec (snapshot)"},
+  {"category": "news", "query": "gold weekly loss November 2026 selloff", "by": "scout-1", "status": "done", "finding": "Spot closed 13 Nov at 3,883; 16 Nov 3,840; ATH 5,589 (28 Jan 2026)"},
+  {"category": "upcoming_events", "query": "FOMC December 2026 rate hike odds CME FedWatch", "by": "scout-1", "status": "done", "finding": "Kalshi ~91% 25bp hike, ~8% >25bp"},
+  {"category": "resolution_source", "query": "gold prices news today LBMA gold price PM", "by": "scout-1", "status": "done", "finding": "LBMA tables behind MyLBMA licence; no current values found"},
+  {"category": "base_rate", "query": "CBOE gold volatility index GVZ December 2026", "by": "scout-2", "status": "done", "finding": "GVZ (FRED) 30.34 on 30 Nov 2026; peaked 35.84 on 25 Nov; 26.4 mid-Nov"},
+  {"category": "markets", "query": "Kalshi Polymarket gold price December 2026 market", "by": "scout-2", "status": "done", "finding": "Kalshi weekly gold series exists (kxgoldw) but page 429; no price retrieved for 11 Dec"},
+  {"category": "consensus", "query": "gold price forecast December 2026 analysts FOMC", "by": "scout-3", "status": "done", "finding": "Reuters poll (28 Oct) 2026 median $4,495 - anchored far above spot; StanChart expects consolidation then recovery"},
+  {"category": "disconfirmation", "query": "gold ETF flows CFTC positioning central bank buying November 2026", "by": "scout-3", "status": "done", "finding": "WGC 16 Nov: options positioning increasingly bearish; EU/Asia ETF selling, US flows positive. Both tails plausible", "tests": "no strong downside/upside drift over 8 trading days"},
+  {"category": "base_rate", "query": "gold implied volatility GVZ November 2026", "by": "scout-2", "status": "skipped", "finding": "merged into GVZ query above"},
+  {"category": "news", "query": "gold dollar yields December 2026", "by": "main", "status": "skipped", "finding": "covered by news query above"}
+],
+ "adjustments": [
+  {"event": "Realised volatility of LBMA PM fixes 17-30 Nov far above GVZ (daily moves up to -4.3%) with NFP, FOMC and CPI inside the horizon", "date": "2026-11-30", "effect": "sigma raised from GVZ-implied ~$195 to ~$225, fatter tails", "sources": [1, 3]}
+ ]
+}
