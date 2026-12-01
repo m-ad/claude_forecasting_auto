@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "한국갤럽 이재명 직무 긍정률 11월 4주", "by": "main", "status": "done", "finding": "2026 Nov 1wk 41% (SBS Biz); 4wk not indexed; question text gives 41% (Nov 24-26)"},
+  {"category": "resolution_source", "query": "Gallup Korea Lee Jae-myung approval rating November 2026", "by": "main", "status": "done", "finding": "Nov 10-12: 39% (Korea Times); Oct 30: 39%; Aug 28: 42% (then record low); Sep low 37%"},
+  {"category": "resolution_source", "query": "한국갤럽 대통령 직무 긍정률 10월 2026 40%", "by": "main", "status": "done", "finding": "Oct 2wk 37, Oct 3wk 39, Oct 4wk 40 (first 40 in 7 weeks)"},
+  {"category": "resolution_source", "query": "한국갤럽 데일리 오피니언 684호 2026년 11월 4주", "by": "main", "status": "done", "finding": "Nov 2wk 39% (Nov 10-12, n=1002); 684 not indexed"},
+  {"category": "resolution_source", "query": "Lee approval rating 41 percent Gallup November 28 2026", "by": "main", "status": "done", "finding": "nothing new; confirms Sep low 37%, Aug 42%"},
+  {"category": "base_rate", "query": "이재명 지지율 42% 회복 갤럽", "by": "main", "status": "done", "finding": "last Gallup reading >=42 was Aug 28 (42%); none since in ~13 weekly reports"},
+  {"category": "base_rate", "query": "한국갤럽 대통령 직무 긍정률 주간 변동 표본오차 3.1", "by": "main", "status": "done", "finding": "n~1000, MOE +/-3.1; weekly moves typically 1-3 pp"},
+  {"category": "news", "query": "이재명 지지율 리얼미터 12월 1주 2026", "by": "main", "status": "done", "finding": "Realmeter Nov ~35-36%, flat box 34-37% for 2 months"},
+  {"category": "news", "query": "조희대 탄핵 여론조사 대통령 지지율 하락", "by": "main", "status": "done", "finding": "Cho impeachment opposed more than supported (Gallup 34/39 Oct; NBS 34/45)"},
+  {"category": "news", "query": "이재명 지지율 반등 상승 요인 11월 말 2026", "by": "main", "status": "done", "finding": "Nov 1wk rebound on APEC diplomacy faded next week; NBS 44% Nov 9-11 down 2"},
+  {"category": "news", "query": "예산안 처리 12월 2일 2026 국회 민주당 국민의힘", "by": "main", "status": "done", "finding": "only 2025 results (budget passed on time 2025); nothing for 2027 budget yet"},
+  {"category": "news", "query": "전국법관대표회의 11월 30일 조희대 탄핵 반대", "by": "main", "status": "done", "finding": "meeting moved up to Nov 30; outcome not indexed; judicial pushback growing"},
+  {"category": "consensus", "query": "이재명 지지율 NBS 11월 4주 2026", "by": "main", "status": "done", "finding": "NBS Nov 2wk 44% approve / 47% disapprove; no later NBS found"},
+  {"category": "consensus", "query": "리얼미터 이재명 국정수행 11월 4주 2026 긍정", "by": "main", "status": "done", "finding": "Realmeter 36.4% (early Nov), 30s box since Aug"},
+  {"category": "markets", "query": "Polymarket Lee Jae-myung approval", "by": "main", "status": "done", "finding": "none found: no approval market"},
+  {"category": "disconfirmation", "query": "이재명 지지율 반등 상승 요인 11월 말 2026", "by": "main", "status": "done", "finding": "only rebound driver was Nov diplomacy (41%), faded to 39 next week; no evidence of a new upward catalyst",
+   "tests": "assumption that approval stays in the 39-41 band and the Cho impeachment drive does not lift it (e.g. martial-law anniversary rallying the base)"}
+],
+ "adjustments": [
+  {"event": "DPK push to impeach Chief Justice Cho, opposed 42-35 in Gallup", "date": "2026-11-20", "effect": "-2 pp", "sources": [1, 4]},
+  {"event": "Recent upward drift 37 -> 41 since early October", "date": "2026-11-27", "effect": "+3 pp", "sources": [1, 2, 3]}
+]}
