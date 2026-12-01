@@ -1,0 +1,28 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch science.nasa.gov/blogs/voyager/ (blog index)", "by": "main", "status": "done", "finding": "Newest post is 18 Nov 2026 'Voyager 1 Engineers Analyze Data Issue'; nothing later (2026-12-01)"},
+  {"category": "resolution_source", "query": "WebFetch jpl.nasa.gov/news", "by": "main", "status": "done", "finding": "Only Voyager items: 10 Nov media invite, 19 Nov one-light-day release; no recovery release"},
+  {"category": "resolution_source", "query": "WebFetch 18 Nov blog post", "by": "main", "status": "done", "finding": "Cause not confirmed; 'diagnosing the cause may take weeks or longer'; no commands planned yet"},
+  {"category": "news", "query": "Voyager 1 data flight data subsystem update", "by": "main", "status": "done", "finding": "Glitchwire: no usable data since 14 Nov; CNN 24 Nov still unresolved"},
+  {"category": "news", "query": "Voyager 1 frame sync restored engineering data", "by": "main", "status": "done", "finding": "Only 2024 results; nothing on 2026 restoration"},
+  {"category": "markets", "query": "Polymarket Manifold Voyager 1 data", "by": "main", "status": "done", "finding": "No 2026 market on this outage; only resolved 2024 Manifold markets"},
+  {"category": "news", "query": "Voyager 1 December 2026", "by": "main", "status": "done", "finding": "mlq.ai: still no science data two weeks after glitch; no restoration reports"},
+  {"category": "news", "query": "Voyager 1 silent carrier signal no data JPL spokesperson", "by": "main", "status": "done", "finding": "Carrier only; no new statements"},
+  {"category": "disconfirmation", "query": "\"Voyager 1\" data resumes OR restored OR \"back online\" November 2026", "by": "main", "status": "done", "finding": "Hits refer to Oct 2026 pause and 2024 events; nothing says Nov-2026 data returned", "tests": "assumption that no recovery has happened since 24 Nov and that the FDS fault needs more than ~4 weeks"},
+  {"category": "news", "query": "Voyager 1 Suzanne Dodd frame sync diagnosis", "by": "main", "status": "done", "finding": "Only 2022/2024 Dodd quotes"},
+  {"category": "news", "query": "Voyager 1 glitch latest news this week", "by": "main", "status": "done", "finding": "Through ~29 Nov carrier only; Dodd 'confident' data flows again; recovery could take several weeks; newsbeep 1 Dec: still no data"},
+  {"category": "news", "query": "Voyager 1 data restored flight data subsystem November 2026", "by": "scout-1", "status": "done", "finding": "No post after 18 Nov; no restoration"},
+  {"category": "news", "query": "Voyager 1 JPL engineers carrier signal no science data update", "by": "scout-1", "status": "done", "finding": "No new NASA statements"},
+  {"category": "news", "query": "Voyager 1 resumes science data December 2026 OR frame sync restored", "by": "scout-1", "status": "done", "finding": "Only 2023-24 results"},
+  {"category": "base_rate", "query": "Voyager 1 flight data subsystem memory problem fixed data returned April 2024 timeline", "by": "scout-2", "status": "done", "finding": "2023 FDS fault: 14 Nov 2023 -> engineering data 20 Apr 2024 (~158 d)"},
+  {"category": "base_rate", "query": "Voyager 1 X-band transmitter off October 2024 S-band restored fault protection", "by": "scout-2", "status": "done", "finding": "Contact ~3 d, full ops 38 d (different failure mode)"},
+  {"category": "base_rate", "query": "Voyager 2 antenna mis-pointed August 2023 contact restored", "by": "scout-2", "status": "done", "finding": "~14 d to restore (pointing, not FDS)"},
+  {"category": "base_rate", "query": "Voyager 2026 NASA JPL spacecraft anomaly communication lost December 2026", "by": "scout-2", "status": "done", "finding": "Oct 2026 48-h silence self-resolved; Nov outage open"},
+  {"category": "disconfirmation", "query": "Voyager 1 lost frame sync November 2026 NASA", "by": "scout-3", "status": "done", "finding": "Nothing after 19 Nov; NASA: weeks or longer", "tests": "assumption that no recovery has happened since 24 Nov and that the FDS fault needs more than ~4 weeks"},
+  {"category": "disconfirmation", "query": "Voyager 1 data returned flight data subsystem fix December 2026", "by": "scout-3", "status": "done", "finding": "No fix reported", "tests": "assumption that no recovery has happened since 24 Nov and that the FDS fault needs more than ~4 weeks"},
+  {"category": "markets", "query": "Voyager 1 Polymarket OR Manifold OR Kalshi transmitting data", "by": "scout-3", "status": "done", "finding": "None found for 2026"},
+  {"category": "news", "query": "Voyager 1 lost contact 'November 14' 2026 Voyager team", "by": "scout-3", "status": "done", "finding": "Diagnosis ongoing; link to Oct pause being checked"},
+  {"category": "schedule", "query": "Voyager 1 DSN commanding schedule December 2026", "by": "main", "status": "skipped", "finding": "DSN pages excluded by fine print; Dodd: commands sent weekly (newsbeep 1 Dec)"}
+],
+ "adjustments": [
+  {"event": "Outage still unresolved 17 days in, with no NASA update since 18-19 Nov and NASA saying diagnosis may take weeks or longer", "date": "2026-12-01", "effect": "-5 pp from ~15% time-left prior", "sources": [1, 4, 5]}
+]}
