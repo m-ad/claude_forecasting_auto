@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "clevelandbrowns.com/team/transactions/2026 (WebFetch)", "by": "main", "status": "done", "finding": "Latest moves 11/28 (activate RB Raheim Sanders, waive RB McLaughlin), 11/27 (Sunahara extension); no Watson IR move and no QB move as of fetch 2026-12-01"},
+  {"category": "news", "query": "Deshaun Watson knee injury MRI torn ACL Browns", "by": "main", "status": "done", "finding": "only older (2023-24) Watson injuries surfaced"},
+  {"category": "news", "query": "Browns place Deshaun Watson injured reserve", "by": "main", "status": "done", "finding": "precedents: 2023 shoulder -> IR same day as announcement; 2024 Achilles -> IR two days later to sign Zappe; no 2026 IR move yet"},
+  {"category": "news", "query": "Browns sign quarterback December 2026", "by": "main", "status": "done", "finding": "nothing for Dec 2026"},
+  {"category": "markets", "query": "Polymarket Kalshi Browns Shedeur Sanders starts Week 14 odds", "by": "main", "status": "done", "finding": "no market on Browns QB count / signing; none found"},
+  {"category": "base_rate", "query": "NFL team delays placing injured starter on injured reserve keeps on 53-man roster weeks", "by": "main", "status": "done", "finding": "rules only (3-game minimum IR, designations); no direct data on delays"},
+  {"category": "disconfirmation", "query": "Browns interest Tua Tagovailoa Garoppolo Rodgers sign veteran quarterback", "by": "main", "status": "done", "finding": "only old Garoppolo/Rodgers links; nothing current", "tests": "that Cleveland places Watson on IR and does not add a fourth QB to the 53"},
+  {"category": "news", "query": "Monken Shedeur Sanders starter Watson update", "by": "main", "status": "done", "finding": "background on 2026 QB battle; Sanders started Week 9"},
+  {"category": "other", "query": "Browns practice squad quarterback 2026", "by": "main", "status": "done", "finding": "no QB on 2026 practice squad found; initial 53 had Watson, Sanders, Green, Gabriel on IR"},
+  {"category": "news", "query": "Browns roster moves Watson December 1", "by": "main", "status": "done", "finding": "nothing dated Dec 1 2026"},
+  {"category": "disconfirmation", "query": "Watson knee Raiders Browns Sunday night injury Sanders", "by": "main", "status": "done", "finding": "Browns announced Nov 30: fractured left tibial plateau + ligament damage, surgery Nov 30, out for season; Sanders QB1", "tests": "that Watson's injury is season-ending and he goes to IR before Dec 11"},
+  {"category": "news", "query": "Shedeur Sanders Bengals start Browns backup quarterback Dillon Gabriel Week 13", "by": "main", "status": "done", "finding": "mostly 2025 results; nothing new"},
+  {"category": "news", "query": "Taylen Green Browns rookie quarterback active roster", "by": "main", "status": "done", "finding": "Green made initial 53 (Aug 30 2026) as QB3"},
+  {"category": "news", "query": "Browns add quarterback after Deshaun Watson season-ending injury Gabriel backup", "by": "main", "status": "done", "finding": "Dec 1 reports: Browns rolling with Sanders, Gabriel (QB2), Green (QB3); no interest in Rodgers/Tua/Jones; B/R argues adding a vet"},
+  {"category": "news", "query": "Daniel Jones signs team after clearing waivers", "by": "main", "status": "done", "finding": "Yahoo live blog: Falcons signed Daniel Jones to practice squad (late Nov 2026); rest 2024"},
+  {"category": "news", "query": "\"Watson\" \"injured reserve\" Browns December 2026 roster move", "by": "main", "status": "done", "finding": "no 2026 IR placement reported yet"}
+],
+ "adjustments": [
+  {"event": "Browns announce Watson tibial plateau fracture, surgery, out for season; team rolling with internal QBs", "date": "2026-11-30", "effect": "sets base at P(Watson to IR by Dec 11) ~88%, P(4th QB added) ~8%", "sources": [2, 3, 4]}
+ ]}
