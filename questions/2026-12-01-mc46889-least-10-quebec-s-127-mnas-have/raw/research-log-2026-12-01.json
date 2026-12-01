@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Cour d'appel serment roi décision Assemblée nationale", "by": "main", "status": "done", "finding": "2026-11-30: Justice Weitzman stayed the Nov 23 Superior Court order; oath to King optional pending merits hearing Jan 11, 2027 (La Presse, Le Devoir, Radio-Canada)"},
+  {"category": "news", "query": "serment au roi députés 1er décembre 2026", "by": "main", "status": "done", "finding": "127 MNAs can sit from Dec 1 without royal oath; La Presse notes a risk it is reinstated"},
+  {"category": "news", "query": "Quebec MNAs oath King Charles court of appeal ruling", "by": "main", "status": "done", "finding": "CBC/Globe/CTV 2026-11-30: stay granted, leave to appeal granted; Liberal and Conservative leaders had said they would not defy the Superior Court"},
+  {"category": "news", "query": "libéraux conservateurs prêter serment au roi volontairement Milliard Duhaime", "by": "main", "status": "done", "finding": "Before the stay Duhaime said he would swear 'holding his nose' if needed to sit; Milliard would not commit; no Conservative swore it in October"},
+  {"category": "other", "query": "Assemblée nationale rentrée 1er décembre serment roi élection président", "by": "main", "status": "done", "finding": "nothing relevant (French Assemblée results)"},
+  {"category": "markets", "query": "Polymarket Manifold Quebec oath King Charles MNAs", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "news", "query": "fetch Radio-Canada 2304126 rentrée bilan", "by": "main", "status": "done", "finding": "no party says it will swear the royal oath after the stay"},
+  {"category": "news", "query": "Milliard serment au roi libéraux Cour d'appel réaction prêteront", "by": "main", "status": "done", "finding": "Liberal MNAs swore only the Quebec oath in Oct 2026 and declined the royal oath; all 127 refused, a first"},
+  {"category": "disconfirmation", "query": "député prête serment au roi Charles III décembre 2026 Québec", "by": "main", "status": "done", "finding": "no report of any MNA swearing the royal oath; expert warns laws passed by unsworn MNAs could be challenged", "tests": "assumption that with the order stayed no caucus of 10+ will swear the royal oath by Dec 11 (e.g. Liberals or Conservatives as legal insurance)"},
+  {"category": "news", "query": "Duhaime serment roi Cour d'appel 30 novembre réaction conservateurs siéger", "by": "main", "status": "done", "finding": "nothing new after the stay"},
+  {"category": "base_rate", "query": "2022 Liberal MNAs swore oath to King Quebec Anglade QS refused backed down", "by": "main", "status": "done", "finding": "2022: QS (11) backed down and swore privately only when barred from sitting; PQ held out; the oath was voluntary once compulsion was lifted"},
+  {"category": "news", "query": "fetch Noovo live Dec 1 sitting", "by": "main", "status": "done", "finding": "09:50 ET Dec 1: PSPP pleased to return without pledging allegiance; no MNA swearing"},
+  {"category": "disconfirmation", "query": "libéraux prêter serment au roi par précaution validité des lois Assemblée nationale 2026", "by": "main", "status": "done", "finding": "nothing found on precautionary swearing", "tests": "Liberals swearing as legal insurance"},
+  {"category": "news", "query": "oath to King Quebec legislature December 1 2026 Liberals Conservatives sit", "by": "main", "status": "done", "finding": "nothing new; 2022 context only"},
+  {"category": "upcoming_events", "query": "Lawrence David Cour suprême serment roi demande suspension décembre", "by": "main", "status": "done", "finding": "no SCC filing or new stay motion found; next hearing Jan 11, 2027"}
+],
+ "adjustments": [
+  {"event": "Court of Appeal stays the Superior Court order requiring the royal oath", "date": "2026-11-30", "effect": "-25 pp (removes the compulsion that was the main YES path)", "sources": [1, 2, 3]}
+]}
