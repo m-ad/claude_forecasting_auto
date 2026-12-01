@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "UKHSA flu vaccine uptake 65 and over week 48 2026", "by": "main", "status": "done", "finding": "nothing for 2026 wk48; older seasons only"},
+  {"category": "resolution_source", "query": "\"surveillance report\" 2026 to 2027 season flu vaccine uptake \"65 years\"", "by": "main", "status": "done", "finding": "wk43 report 44.1% vs 49.3% last season; wk44 53.6% vs 56.9%"},
+  {"category": "resolution_source", "query": "UKHSA national flu COVID-19 surveillance report 3 December 2026", "by": "main", "status": "done", "finding": "3 Dec 2026 report not yet out; latest is 26 Nov (67.6% to wk47, fetched directly)"},
+  {"category": "news", "query": "flu rising early over-65s vaccinated December 2026 England", "by": "main", "status": "done", "finding": "only 2025 results; UKHSA blog 30 Nov 2026 fetched: 'just under 70%' of 65+ vaccinated, admissions +~80% in a week"},
+  {"category": "news", "query": "flu hospital admissions England rise 80% week November 2026", "by": "main", "status": "done", "finding": "wk47 report: admissions 8.98/100k from 5.03; positivity 17.8% from 11.5%"},
+  {"category": "news", "query": "NHS England flu jab over 65s November 2026 uptake lower than last year", "by": "main", "status": "done", "finding": "no Nov 2026 news; historical drops"},
+  {"category": "news", "query": "flu vaccine booking surge pharmacies England late November 2026", "by": "main", "status": "done", "finding": "no 2026 surge reports found; NBS open since 17 Aug 2026"},
+  {"category": "markets", "query": "Polymarket Kalshi Manifold UK flu vaccine uptake 2026", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "markets", "query": "Metaculus OR Manifold England flu vaccine uptake over 65 December 2026 forecast", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "base_rate", "query": "UKHSA surveillance report December 2024 flu vaccine uptake 65 and over week 49", "by": "main", "status": "done", "finding": "found 2024-25 report URLs; fetched: wk47 70.3%, wk49 72.2% (+1.9)"},
+  {"category": "base_rate", "query": "UKHSA flu vaccine uptake 65 week 49 2023 \"in all those aged over 65 years\" December 2023", "by": "main", "status": "done", "finding": "2023-24 wk49 lower than 2022-23; no number in snippet"},
+  {"category": "base_rate", "query": "2022 early flu season England over 65 vaccine uptake December rise weekly report", "by": "main", "status": "done", "finding": "no Dec 2022 number retrieved; 2022 was an early season too"},
+  {"category": "other", "query": "\"just under 70%\" over 65 flu vaccine UKHSA", "by": "main", "status": "done", "finding": "phrase not indexed; 2024 '70% as of 24 Nov'"},
+  {"category": "other", "query": "flu vaccine uptake weekly figures revised ImmForm 65 provisional data revision", "by": "main", "status": "done", "finding": "pharmacy data incompleteness noted early season 2026-27; weekly/monthly agree well"},
+  {"category": "disconfirmation", "query": "flu vaccine demand surge over 65 England after early flu wave uptake jump December", "by": "main", "status": "done", "finding": "no evidence of a re-acceleration in 65+ uptake after early waves; 2025-26 (also early) wk47->49 +2.1", "tests": "the assumption that the two-week gain wk47->wk49 is ~+2 pp like the last two seasons (no re-acceleration from early-epidemic publicity, no catch-up of a lagging season)"}
+],
+ "adjustments": [
+  {"event": "Early, steep 2026-27 flu wave with UKHSA 30 Nov push urging over-65s to vaccinate", "date": "2026-11-30", "effect": "+0.1 pp on the median and wider upper tail", "sources": [3, 2]}
+ ]}
