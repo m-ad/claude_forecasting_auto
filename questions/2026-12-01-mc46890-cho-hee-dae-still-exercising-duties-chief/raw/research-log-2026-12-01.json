@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "조희대 탄핵소추안 본회의 보고", "by": "main", "status": "done", "finding": "no report to plenary found as of search; only earlier drafting history"},
+  {"category": "news", "query": "Cho Hee-dae impeachment motion December 2026", "by": "main", "status": "done", "finding": "English results only up to Oct 2026; nothing on vote"},
+  {"category": "news", "query": "조희대 탄핵 표결 12월 9일", "by": "main", "status": "done", "finding": "nothing relevant (Yoon 2024 results)"},
+  {"category": "news", "query": "민주당 대법원장 탄핵 일정 연기", "by": "main", "status": "done", "finding": "history of DPK caution in 2025-26; no explicit delay article"},
+  {"category": "markets", "query": "Polymarket Cho Hee-dae impeachment", "by": "main", "status": "done", "finding": "none found; only Yoon-era markets"},
+  {"category": "disconfirmation", "query": "조희대 탄핵 신중론 연말 넘겨", "by": "main", "status": "done", "finding": "Yonhap 19 Nov leadership shifted from caution; timing unsettled", "tests": "the DPK will NOT hold an extra plenary to report/vote the motion by Dec 11 (vote slips to the Dec 15+ extraordinary session)"},
+  {"category": "news", "query": "조희대 탄핵안 발의 12월 3일 민주당", "by": "main", "status": "done", "finding": "mostly March 2026 drafting (112 signatures)"},
+  {"category": "news", "query": "조희대 대법원장 탄핵 12월 1일 귀국", "by": "main", "status": "done", "finding": "YTN 19 Nov DPK formalised impeachment; nothing on Dec 1"},
+  {"category": "other", "query": "조희대 사퇴 거취", "by": "main", "status": "done", "finding": "no sign of resignation; Cho silent"},
+  {"category": "schedule", "query": "대법원장 탄핵소추안 정기국회 처리 예산안 민주당 원내대표", "by": "main", "status": "done", "finding": "budget deadline Dec 2 prioritised; impeachment timing tied to budget"},
+  {"category": "news", "query": "chief justice impeachment Democratic Party vote timing budget Korea Herald", "by": "main", "status": "done", "finding": "nothing relevant (US results)"},
+  {"category": "news", "query": "조희대 탄핵소추안 발의 시점 민주당 지도부 11월 30일", "by": "main", "status": "done", "finding": "Dec 1: draft finalised; Kim Min-seok left timing to floor leadership; aim file Dec 3, report+vote next week"},
+  {"category": "news", "query": "전국법관대표회의 탄핵 반대 성명 조희대 민주당 반응", "by": "main", "status": "done", "finding": "judges' opposition; DPK calls it 'shielding'"},
+  {"category": "base_rate", "query": "민주당 탄핵소추안 당론 채택 후 철회 보류 사례 검사 탄핵", "by": "main", "status": "done", "finding": "Shim Woo-jung (Oct 2024) shelved; Han Duck-soo (Dec 2024) reversed within 2 hours; 2023 withdraw/refile"},
+  {"category": "disconfirmation", "query": "조희대 탄핵 표결 임시국회 연기 가능성", "by": "main", "status": "done", "finding": "Dec 1 Newstomato/News1/Kyunghyang: caucus report skipped, slowing down, extraordinary plenaries Dec 15/22/29; pre-Dec 9 'will' but scheduling hard", "tests": "the DPK will hold an extra plenary to vote by Dec 9-11"},
+  {"category": "other", "query": "조희대 탄핵 법사위 회부 속도조절 민주당 원내", "by": "main", "status": "done", "finding": "floor leadership 'stepwise approach'; Judiciary Committee referral floated"},
+  {"category": "base_rate", "query": "유태흥 대법원장 탄핵소추안 1985 부결 / 임성근 판사 탄핵 일정", "by": "main", "status": "done", "finding": "Lim Seong-geun: filed ~1 Feb, carried 4 Feb 2021 (179 votes)"}
+],
+ "adjustments": [
+  {"event": "DPK slows timetable on 1 Dec: timing delegated to floor leadership over budget, caucus report skipped, extraordinary plenaries set for 15/22/29 Dec", "date": "2026-12-01", "effect": "+23 pp on YES (50% -> 73%)", "sources": [3, 4, 5, 8]}
+]}
