@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "markets", "query": "Patriots vs Vikings December 10 2026 odds spread", "by": "main", "status": "done", "finding": "Fox Sports odds page: MIN +5.5, MIN ML +200, NE ML -250, total 42.5 (no-vig NE ~68%)"},
+  {"category": "markets", "query": "Patriots Vikings Thursday Night Football Week 14 2026 line", "by": "main", "status": "done", "finding": "only 2022 results; nothing new"},
+  {"category": "news", "query": "Drake Maye injury update return December 2026", "by": "main", "status": "done", "finding": "no Dec 2026 update on return; nothing relevant beyond question text"},
+  {"category": "news", "query": "Daniel Jones signs team November 2026", "by": "main", "status": "done", "finding": "no report of a Nov 2026 Jones signing found"},
+  {"category": "markets", "query": "Kalshi Polymarket Patriots Vikings odds", "by": "main", "status": "done", "finding": "Kalshi matchup page exists (Dec 10, 8:15 ET); no price in snippet; fetch 429"},
+  {"category": "news", "query": "Vikings injury report Kirk Cousins December 2026", "by": "main", "status": "done", "finding": "Cousins traded for mid-season and starting; Murray back as backup; no Dec injury"},
+  {"category": "base_rate", "query": "NFL 5.5 point home favorite win percentage historical", "by": "main", "status": "done", "finding": "home win rate fell to ~51-53% since 2019; HFA priced ~1.5 pts; TNF home teams 55.3% (2019-24)"},
+  {"category": "news", "query": "Tommy DeVito Patriots Chargers win reaction Vikings next", "by": "main", "status": "done", "finding": "nothing relevant for 2026"},
+  {"category": "consensus", "query": "Vikings vs Patriots Week 14 prediction model even Vikings defense sacks DeVito", "by": "main", "status": "done", "finding": "TeamRankings: NE -4.5, total 43.5; GidStats picks NE"},
+  {"category": "upcoming_events", "query": "Patriots Bills December 6 2026 odds", "by": "main", "status": "done", "finding": "no line found; NE hosts BUF Sunday before short week"},
+  {"category": "disconfirmation", "query": "Patriots QB Daniel Jones visit Patriots Vrabel \"Tommy's our starter\"", "by": "main", "status": "done", "finding": "nothing new; no evidence QB situation changed", "tests": "the market line (NE -5.5) correctly prices a DeVito-led offense after a single good start"},
+  {"category": "news", "query": "Vikings Falcons November 29 2026 recap injuries", "by": "main", "status": "done", "finding": "no 2026 recap found"},
+  {"category": "base_rate", "query": "NFL moneyline -250 implied win probability 5.5 point favorite", "by": "main", "status": "done", "finding": "-250 = 71.4% raw; ESPN FPI gave 5.5-pt favorites 66-71%"},
+  {"category": "disconfirmation", "query": "Thursday night football short week home favorite upset rate", "by": "main", "status": "done", "finding": "TNF home favorites 32-41-1 ATS since 2019 (Action Network); home teams 55.3% SU on TNF", "tests": "home favourite on a short week wins at the usual spread-implied rate"},
+  {"category": "resolution_source", "query": "nfl.com vikings-at-patriots-2026-reg-14 game page", "by": "main", "status": "done", "finding": "nfl.com page not indexed; vikings.com and Fox Sports confirm Thu Dec 10 2026, 8:15 ET, Gillette; game not yet played; Fox odds NE -5.5, total 42.5"}
+],
+ "adjustments": [
+  {"event": "Patriots starting QB is backup Tommy DeVito (one start) and model-vs-market gap noted in question", "date": "2026-11-29", "effect": "-3 pp from no-vig market ~68%", "sources": [1, 2, 4]}
+]}
