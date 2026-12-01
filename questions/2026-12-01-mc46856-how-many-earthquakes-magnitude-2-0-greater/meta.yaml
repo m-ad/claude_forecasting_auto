@@ -1,0 +1,59 @@
+slug: 2026-12-01-mc46856-how-many-earthquakes-magnitude-2-0-greater
+title: How many earthquakes of magnitude 2.0 or greater will the USGS record within 30 km of the 28 November
+  2026 Manhattan Beach epicenter during 10 December 2026 (UTC)?
+source: metaculus
+url: https://www.metaculus.com/questions/46856/
+post_id: 46856
+question_id: 47114
+type: discrete
+unit: quakes
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T02:13:49Z'
+  closes: '2026-12-01T05:13:49Z'
+  submitted: '2026-12-01T03:11:35+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.5944008706309911
+    - 0.8592375953715164
+    - 0.9233867826486881
+    - 0.9557844107640779
+    - 0.9684305236048041
+    - 0.9753297264979486
+    - 0.980556805835693
+    - 0.9852973633364803
+    - 0.989896362220339
+    - 0.9944541731440601
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.24
+  iqr:
+  - -0.13
+  - 0.82
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

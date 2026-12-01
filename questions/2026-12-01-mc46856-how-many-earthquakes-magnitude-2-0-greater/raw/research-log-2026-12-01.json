@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "USGS FDSN query M2+ within 30 km of 33.857,-118.46 since 2026-11-28T17:00 (WebFetch)", "by": "main", "status": "done", "finding": "57 events incl. mainshock: 39 on 11-28, 15 on 11-29, 3 on 11-30 (last 2026-11-30 12:37 UTC M2.46); none since as of 2026-12-01 ~03:10 UTC"},
+  {"category": "base_rate", "query": "USGS FDSN count M2+ within 30 km 2021-01-01 to 2026-11-28 (WebFetch)", "by": "main", "status": "done", "finding": "185 events in ~5.9 yr = ~0.086/day background (includes earlier clusters)"},
+  {"category": "base_rate", "query": "USGS FDSN count La Habra 2014 M2+ 30 km, first 2 days and days 9-14 (WebFetch x2)", "by": "main", "status": "done", "finding": "45 in first 2 days; 2 in days 9-14 (0.4/day) for a similar-size M5.1 LA-basin sequence"},
+  {"category": "news", "query": "Manhattan Beach earthquake aftershocks November 30 2026", "by": "main", "status": "done", "finding": ">150 aftershocks (all sizes) by 30 Nov; M3s expected for 1-2 weeks"},
+  {"category": "consensus", "query": "USGS aftershock forecast Manhattan Beach M5.0 ci41581136", "by": "main", "status": "done", "finding": "Later OAF version: week M3+ 78%, M4+ 26%, M5+ 4%"},
+  {"category": "news", "query": "Santa Monica Bay earthquake December 2026", "by": "main", "status": "done", "finding": "nothing new in December"},
+  {"category": "news", "query": "Manhattan Beach earthquake aftershock sequence slowing Lucy Jones December", "by": "main", "status": "done", "finding": "Jones: 'a bit more active than average, well within normal'; no December reports"},
+  {"category": "markets", "query": "Kalshi OR Polymarket earthquake California December 2026", "by": "main", "status": "done", "finding": "only M7/M8-in-2026 markets; none on this count"},
+  {"category": "base_rate", "query": "2014 La Habra M5.1 aftershocks number second week", "by": "main", "status": "done", "finding": "news only covers day 1 (~115 aftershocks); used catalog instead"},
+  {"category": "base_rate", "query": "Omori law aftershock decay p-value southern California typical moderate earthquake", "by": "main", "status": "done", "finding": "mean p ~1.08-1.11, range 0.7-1.8"},
+  {"category": "disconfirmation", "query": "Manhattan Beach earthquake larger quake foreshock concern Palos Verdes fault", "by": "main", "status": "done", "finding": "~4-5% chance of larger event per week (USGS/Jones); a prior small foreshock noted; no sign of renewed activity", "tests": "the assumption that the sequence keeps decaying smoothly (no renewed burst) so the 10 Dec rate is ~0.3-0.4/day"},
+  {"category": "news", "query": "earthquake El Segundo Hermosa Beach December 1 2026", "by": "main", "status": "done", "finding": "no December 1 events reported; activity through 30 Nov mostly M1.5-2.5"},
+  {"category": "consensus", "query": "Southern California Seismic Network Manhattan Beach sequence aftershock rate update", "by": "main", "status": "done", "finding": "no formal SCSN rate update; Husker: already diminishing"},
+  {"category": "markets", "query": "Manifold earthquake Los Angeles aftershock market", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "disconfirmation", "query": "aftershock secondary burst two weeks after M5 California example renewed activity", "by": "main", "status": "done", "finding": "no documented ~2-week secondary burst after a California M5; late bursts exist (Kern 1952 ~1 month, Ridgecrest 11 months)", "tests": "the assumption that the sequence keeps decaying smoothly (no renewed burst) so the 10 Dec rate is ~0.3-0.4/day"}
+],
+ "adjustments": [
+  {"event": "Sequence decayed faster than p=1 Omori: 52 M2+ on day 0, 3 on day 1, 0 in following 14.5 h", "date": "2026-12-01", "effect": "P(0) up ~5 pp vs La Habra analogue (0.4/day)", "sources": [1]}
+ ]}
