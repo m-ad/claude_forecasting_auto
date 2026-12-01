@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch stablecoins.llama.fi/stablecoincharts/all?stablecoin=262 (last 15 entries)", "by": "main", "status": "done", "finding": "Dec 1 00:00 UTC 2.4426B; Nov 30 2.5193B; Nov 29 2.5924B; Nov 28 2.8507B; Nov 17 2.985B; peak 5.389B (Feb 2026). Several flat (stale) days Nov 22-27."},
+  {"category": "news", "query": "USD1 stablecoin supply redemptions December 2026", "by": "main", "status": "done", "finding": "No December reporting; mid-Nov supply fell 11% in a week to <3B; October redemption wave ~$385-400M."},
+  {"category": "news", "query": "USD1 depeg World Liberty redemptions BitGo November 30", "by": "main", "status": "done", "finding": "Nothing newer than question background; Oct redemptions >99% via BitGo."},
+  {"category": "markets", "query": "Polymarket USD1 stablecoin market cap", "by": "main", "status": "done", "finding": "none found (only Polymarket's own pUSD)."},
+  {"category": "markets", "query": "Kalshi stablecoin market cap market USD1", "by": "main", "status": "done", "finding": "none found; Kalshi only USDC/USDT totals."},
+  {"category": "base_rate", "query": "stablecoin supply after depeg recovery history redemptions weeks later", "by": "main", "status": "done", "finding": "USDC Mar 2023 and USDT May 2022: peg recovered within days but supply kept shrinking for weeks (USDC -5.9B in ~1 month, ~14%)."},
+  {"category": "base_rate", "query": "stablecoin supply decline November 2026 DefiLlama largest decliners", "by": "main", "status": "done", "finding": "Total stablecoin supply -$14.2B in 30d to Nov 10 (largest since 2022); USD1 -525M (-13.5%) in week to Nov 9."},
+  {"category": "disconfirmation", "query": "USD1 mint new supply Binance World Liberty December", "by": "main", "status": "done", "finding": "Past large mints exist (Aug 2025 +$205M; Dec 2025 Binance promo), none found for Dec 2026.", "tests": "assumption that net outflows continue through Dec 11 (median ~30M/day decline) rather than stopping or reversing via a mint"},
+  {"category": "disconfirmation", "query": "USD1 supply rebound mint after redemptions World Liberty", "by": "main", "status": "done", "finding": "Rebounds happened (June 2026 +9.7%/week to 4.85B on Aster integration); none found after Oct/Nov 2026 redemptions.", "tests": "assumption that net outflows continue through Dec 11"},
+  {"category": "news", "query": "WLFI Dolomite USD1 peg restored outflows continue", "by": "main", "status": "done", "finding": "Only older (Apr-Jul 2026) Dolomite stories; no confirmation outflows stopped."},
+  {"category": "news", "query": "World Liberty Financial USD1 news (extended)", "by": "main", "status": "done", "finding": "CNBC Nov 30: $105M Dolomite USD1 pool lenders stuck; WLFI record low $0.012 Monday; Justin Sun (Nov 28) urged exchanges to delist USD1; WLFI retired $112.4M USD1 debt via ledger offsets."},
+  {"category": "news", "query": "USD1 Jump Crypto redeemed depeg Binance $0.94", "by": "main", "status": "done", "finding": "Only Feb 2026 brief depeg coverage; Binance held 87-93% of supply then."},
+  {"category": "other", "query": "USD1 Binance holdings share of supply exchange", "by": "main", "status": "done", "finding": "Feb 2026: ~87% ($4.7B of $5.4B) in Binance wallets (Forbes/Arkham) - concentration means a Binance decision dominates flows."},
+  {"category": "schedule", "query": "USD1 KPMG attestation November 2026 reserves", "by": "main", "status": "done", "finding": "Monthly BitGo/KPMG reports; latest found July 2026 (4.34B / 4.00B redemption assets); November report due in December."},
+  {"category": "resolution_source", "query": "USD1 circulating supply CoinGecko", "by": "main", "status": "done", "finding": "No timestamped current figure; fallback source not needed (DefiLlama live)."}
+],
+ "adjustments": [
+  {"event": "Nov 28 depeg and redemption run continuing at ~75M/day on Nov 30-Dec 1", "date": "2026-11-28", "effect": "median 2.44 -> 2.15 (continued but decaying outflow)", "sources": [1, 2]},
+  {"event": "Justin Sun calls for USD1 delisting; Dolomite USD1 lenders frozen; WLFI record low", "date": "2026-11-30", "effect": "median 2.15 -> 2.10, lower tail fattened", "sources": [7]}
+ ]}
