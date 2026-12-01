@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Deshaun Watson knee surgery", "by": "main", "status": "done", "finding": "Browns (2026-11-30): fractured left tibial plateau + lateral ligament damage; surgery Monday 11-30 at University Hospitals (Voos, Sontich); second surgery in coming months"},
+  {"category": "resolution_source", "query": "Browns Deshaun Watson injury update MRI ACL", "by": "main", "status": "done", "finding": "Pelissero: also torn ACL, to be reconstructed in coming months after fracture/ligament repairs heal"},
+  {"category": "news", "query": "Deshaun Watson torn ACL injured reserve December 2026", "by": "main", "status": "done", "finding": "out for season; no IR transaction found yet"},
+  {"category": "base_rate", "query": "Joe Burrow ACL MCL surgery date 2020", "by": "main", "status": "done", "finding": "Burrow injured 2020-11-22, surgery 2020-12-02 (10 days)"},
+  {"category": "base_rate", "query": "Deshaun Watson 2017 ACL surgery date Texans", "by": "main", "status": "done", "finding": "Watson 2017: torn 11-02, surgery 11-08 (6 days)"},
+  {"category": "resolution_source", "query": "Deshaun Watson undergoes successful surgery tibial plateau", "by": "main", "status": "done", "finding": "AP: 'underwent surgery on Monday to repair the fracture and lateral ligaments, the team said'"},
+  {"category": "resolution_source", "query": "Deshaun Watson surgery Monday University Hospitals Voos Sontich", "by": "main", "status": "done", "finding": "ESPN/TSN/Yahoo carry team statement; surgery Monday 11-30"},
+  {"category": "markets", "query": "Deshaun Watson surgery odds Polymarket Kalshi", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "disconfirmation", "query": "Deshaun Watson surgery delayed postponed knee", "by": "main", "status": "done", "finding": "no report of any delay; all reports say surgery went ahead Monday", "tests": "assumption that the scheduled Nov 30 operation actually took place and that a fracture/lateral-ligament repair counts as surgery on the left knee"},
+  {"category": "resolution_source", "query": "Watson \"underwent surgery\" Browns fracture lateral ligaments", "by": "main", "status": "done", "finding": "AP past-tense: underwent surgery Monday (wivb/local10, 2026-11-30)"},
+  {"category": "news", "query": "Deshaun Watson injured reserve Browns transaction", "by": "main", "status": "done", "finding": "nothing new for 2026 IR"},
+  {"category": "news", "query": "Deshaun Watson surgery update Tuesday Browns Monken", "by": "main", "status": "done", "finding": "reports: surgery Monday 11-30; Sanders starter"},
+  {"category": "base_rate", "query": "tibial plateau fracture NFL player surgery timing days after injury", "by": "main", "status": "done", "finding": "general literature: ORIF commonly within 0-8 days"},
+  {"category": "disconfirmation", "query": "Deshaun Watson ACL reconstruction coming months Pelissero", "by": "main", "status": "done", "finding": "Pelissero X 2026-11-30: 'fracture and ligaments repaired today' -> surgery done; ACL later", "tests": "risk that resolver treats only the ACL reconstruction (months away) as 'the knee surgery'"},
+  {"category": "news", "query": "Browns Deshaun Watson surgery successful December 1 2026", "by": "main", "status": "done", "finding": "no post-op team statement found yet; all reports say surgery set/held Monday 11-30"},
+  {"category": "base_rate", "query": "NFL quarterback ACL tear surgery days after injury", "by": "main", "status": "skipped", "finding": ""},
+  {"category": "news", "query": "Deshaun Watson MCL ACL surgery timeline swelling", "by": "main", "status": "skipped", "finding": ""},
+  {"category": "other", "query": "Deshaun Watson contract free agent knee injury future", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Browns statement that Watson would have surgery Nov 30 to repair fractured left tibial plateau and lateral ligaments; AP and Pelissero report it was done that day", "date": "2026-11-30", "effect": "+~45 pp (from ~50% base rate to ~95%)", "sources": [1, 2, 3, 4]}
+ ]}
