@@ -1,0 +1,26 @@
+{"searches": [
+  {"category": "consensus", "query": "UK GDP October 2026 monthly estimate forecast economists", "by": "main", "status": "done", "finding": "No published consensus for Oct-2026 m/m; Aug first print +0.1 vs -0.1 consensus; OBR 2026 ~1.25%"},
+  {"category": "resolution_source", "query": "ONS GDP monthly estimate September 2026 0.2% services production construction", "by": "main", "status": "done", "finding": "Sep 2026 +0.2% m/m (services +0.2, production +0.3, construction +0.8); Q3 +0.7%"},
+  {"category": "news", "query": "UK October 2026 retail sales ONS volume fell rose", "by": "main", "status": "done", "finding": "GB retail volumes +0.7% m/m in Oct 2026 (Sep revised -0.6%); Be Ready stockpiling boosted food (ONS, 20 Nov)"},
+  {"category": "news", "query": "UK PMI October 2026 final services manufacturing S&P Global", "by": "main", "status": "done", "finding": "Oct manufacturing PMI 52.8 (output fastest in 2y), services 52.8, flash composite 53.1"},
+  {"category": "news", "query": "SMMT car production October 2026", "by": "main", "status": "done", "finding": "Vehicle output +4.8% y/y in Oct 2026 (64,141), cars +6.2% y/y vs cyber-hit Oct 2025 base"},
+  {"category": "consensus", "query": "UK GDP October preview \"0.1%\" OR \"0.2%\" consensus 11 December 2026", "by": "main", "status": "done", "finding": "No consensus yet; release 11 Dec 07:00; prior 0.2%"},
+  {"category": "news", "query": "UK economy October 2026 Autumn Budget uncertainty consumer spending BRC Barclaycard", "by": "main", "status": "done", "finding": "Barclays card spend +2.3% y/y Oct (below 3.6% inflation); BRC +1.5% y/y; pre-Budget restraint"},
+  {"category": "base_rate", "query": "UK monthly GDP first estimate October historical contraction volatility", "by": "main", "status": "done", "finding": "October first prints: 2023 -0.3, 2024 -0.1, 2025 -0.1 (2025 vs +0.1 consensus)"},
+  {"category": "markets", "query": "Polymarket OR Kalshi UK GDP October 2026", "by": "main", "status": "done", "finding": "None found for monthly UK GDP"},
+  {"category": "news", "query": "UK economy October 2026 slowdown fall output energy prices budget", "by": "main", "status": "done", "finding": "Energy shock, diesel record 199.5p, CPI 3.6% Oct; commentary expects Q4 slowdown; ICAEW says Dec data should 'confirm an October slowdown' (snippet)"},
+  {"category": "consensus", "query": "NIESR monthly GDP tracker November 2026 October GDP nowcast", "by": "main", "status": "done", "finding": "NIESR tracker (secondary, FX.co) 0.6% 3m-on-3m for Oct, down from 0.7%"},
+  {"category": "resolution_source", "query": "\"GDP monthly estimate, UK: September 2026\" revisions July August", "by": "main", "status": "done", "finding": "Jul 0.4 unrevised, Aug revised 0.1->0.0; Sep +0.2 vs 0.0 expected; construction response rate 76.6%"},
+  {"category": "news", "query": "UK Autumn Budget 28 October 2026 business confidence pre-budget October activity", "by": "main", "status": "done", "finding": "IoD revenue expectations rose to 28 in Oct pre-Budget; fell to 8 after 28 Oct Budget"},
+  {"category": "news", "query": "UK \"Be Ready\" campaign October 2026 government", "by": "main", "status": "done", "finding": "Launched 22 Oct 2026; boosted long-life food sales"},
+  {"category": "consensus", "query": "Bank of England November 2026 Monetary Policy Report Q4 GDP projection staff nowcast", "by": "main", "status": "done", "finding": "BoE: growth projected to slow in Q4 2026; Q3 0.7 matched; no explicit monthly nowcast found"},
+  {"category": "disconfirmation", "query": "UK economists expect October 2026 GDP growth strong start Q4 PMI composite 52.9", "by": "main", "status": "done", "finding": "Final composite 52.9, highest since Feb; flash consistent with ~0.7% q/q; services fastest since Sep 2024 -> supports upside", "tests": "that October gives back some of September's gain (median 0.1 below the strong indicator signal) because of the October-pattern of weak first prints, pre-Budget hesitancy and construction mean reversion"},
+  {"category": "other", "query": "ONS real-time indicators November 2026 card spending October shipping traffic", "by": "main", "status": "done", "finding": "Only Sep data found (Revolut +1% m/m Sep)"},
+  {"category": "other", "query": "ICAEW Suren Thiru UK economy defy expectations (WebFetch)", "by": "main", "status": "done", "finding": "Fetch returned navigation only"}
+],
+ "scouts": "none spawned: tight clock at session start (~25 min to deadline); all research by main",
+ "adjustments": [
+  {"event": "Strong October activity indicators (PMI composite 52.9 highest since Feb, retail volumes +0.7%)", "date": "2026-11-20", "effect": "+0.05 pp on the median, fatter 0.2-0.4 bins", "sources": [3, 4]},
+  {"event": "October first prints negative three years running, partly pre-Budget hesitancy; 2026 Budget on 28 Oct", "date": "2026-10-28", "effect": "-0.05 pp on the median", "sources": [5, 6]},
+  {"event": "September construction +0.8% after weak Q3 construction, low response rate -> likely partial reversal", "date": "2026-11-12", "effect": "-0.03 pp on the median", "sources": [1]}
+]}

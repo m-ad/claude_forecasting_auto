@@ -1,0 +1,58 @@
+slug: 2026-12-01-mc46867-ons-s-first-estimate-month-month-uk
+title: What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46867/
+post_id: 46867
+question_id: 47125
+type: discrete
+unit: '%'
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T03:45:56Z'
+  closes: '2026-12-01T06:45:56Z'
+  submitted: '2026-12-01T04:11:59+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.011156508007421484
+    - 0.03383201686322456
+    - 0.0797031869577257
+    - 0.1359677526178259
+    - 0.2060845292463057
+    - 0.364014114669252
+    - 0.6333160008652735
+    - 0.8054118593933117
+    - 0.8912697064123982
+    - 0.9432336915389015
+    - 0.9777234032097614
+    - 0.9932332358381694
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.1
+  iqr:
+  - 0.0
+  - 0.2
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
