@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch Wikipedia List of spaceflight launches in October-December 2026 (Dec 9-12 entries)", "by": "scout-1", "status": "done", "finding": "Only LM-12 SatNet 10 Dec 07:00 UTC listed for 9-12 Dec (page read to char 200k of 287k)"},
+  {"category": "resolution_source", "query": "WebFetch Wikipedia Oct-Dec 2026 list (November count)", "by": "scout-2", "status": "done", "finding": "27 orbital attempts in Nov 2026 per Wikipedia; 12 in 17-30 Nov; 19 in 10-30 Nov"},
+  {"category": "resolution_source", "query": "WebFetch flightatlas.org/future-launches 8-13 Dec 2026", "by": "main", "status": "done", "finding": "Only LM-12 SatNet LEO Group TBD, 10 Dec 07:00 UTC, Wenchang Commercial LC-2, TBC"},
+  {"category": "base_rate", "query": "WebFetch flightatlas.org/history/2026/statistics weekly table", "by": "main", "status": "done", "finding": "284 attempts as of 1 Dec 2026; weekly totals Oct 4-Nov 22: 3,4,7,4,6,6,4,8 (~0.75/day)"},
+  {"category": "news", "query": "Starlink launch December 10 2026 Falcon 9", "by": "main", "status": "done", "finding": "no Dec 2026 Starlink date published; Dec 10 2025 hits only"},
+  {"category": "news", "query": "Long March 12 SatNet LEO Group Wenchang December 2026 launch", "by": "main", "status": "done", "finding": "last LM-12 flew 9 Nov 2026; no confirmed Dec date in news"},
+  {"category": "markets", "query": "Polymarket Kalshi SpaceX launches December 2026", "by": "main", "status": "done", "finding": "Kalshi monthly SpaceX count markets exist; no Dec 2026 or window-specific price found; Kalshi page 429"},
+  {"category": "base_rate", "query": "orbital launches November 2026 record month worldwide", "by": "main", "status": "done", "finding": "nothing relevant for Nov 2026 totals"},
+  {"category": "schedule", "query": "SpaceX launch schedule December 2026 Starlink Vandenberg Cape Canaveral", "by": "main", "status": "done", "finding": "only TBD-December placeholders (Telesat, USSF-31, Rivada, Vulcan NSSL)"},
+  {"category": "schedule", "query": "China launch December 2026 Long March Kuaizhou Zhuque Ceres launch schedule", "by": "main", "status": "done", "finding": "Shenzhou-24 and Gravity-2 TBD late Dec; no dated Chinese launch on 10-11 Dec besides LM-12"},
+  {"category": "schedule", "query": "Rocket Lab Electron next launch December 2026", "by": "main", "status": "done", "finding": "no dated Electron for 10-11 Dec; Synspective NET Dec 2026"},
+  {"category": "news", "query": "SpaceX launch cadence slowdown late 2026 Falcon 9 fewer Starlink launches", "by": "main", "status": "done", "finding": "Shotwell: ~140-145 Falcon launches 2026 vs 165 in 2025; Florida F9 gap after 20 Oct"},
+  {"category": "disconfirmation", "query": "Falcon 9 Florida launch pause Starship pad November 2026", "by": "main", "status": "done", "finding": "six-week Florida F9 gap from 21 Oct (Dontchev) -> Florida may resume ~early Dec, which would raise rate above Oct-Nov ~0.75/day", "tests": "assumption that the Oct-Nov 2026 rate of ~0.8-0.9 launches/day holds through 10-11 Dec (mean ~1.3 in 36h)"},
+  {"category": "news", "query": "launch schedule December 9 10 11 12 2026 Starlink Falcon 9 Long March Electron", "by": "scout-1", "status": "done", "finding": "TBD-December SDA T2, Telesat, HawkEye 360 Electron, Chang'e-7 Q4; none dated 9-12 Dec"},
+  {"category": "schedule", "query": "spacelaunchschedule.com upcoming manifest", "by": "scout-1", "status": "done", "finding": "no 9-12 Dec launches on first page"},
+  {"category": "news", "query": "orbital launches November 2026 total launches worldwide month", "by": "scout-2", "status": "done", "finding": "SatNet LEO Group 30 on 20 Nov was 269th attempt of 2026"},
+  {"category": "base_rate", "query": "orbital launches 10 December 2025 11 December 2025 launch Falcon 9 Long March", "by": "scout-2", "status": "done", "finding": "same window 2025 had >=2 launches (two Falcon 9 Starlink)"},
+  {"category": "base_rate", "query": "orbital launches 2026 statistics per day November 2026", "by": "main", "status": "skipped", "finding": "covered by Flight Atlas fetch"},
+  {"category": "disconfirmation", "query": "launch schedule December 2026 lull holiday stand-down", "by": "main", "status": "skipped", "finding": "time"}
+],
+ "adjustments": [
+  {"event": "Long March 12 SatNet mission listed for 10 Dec 07:00 UTC (TBC, already slipped once)", "date": "2026-11-30", "effect": "+0.2 on the mean (from ~1.1 to ~1.3)", "sources": [1, 2]},
+  {"event": "Florida Falcon 9 six-week gap from 21 Oct may end in early December", "date": "2026-10-21", "effect": "+0.05 on the mean; fattens right tail slightly", "sources": [6]}
+]}

@@ -1,0 +1,55 @@
+slug: 2026-12-01-mc46865-how-many-orbital-launch-attempts-lift-off
+title: How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00
+  UTC on 11 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46865/
+post_id: 46865
+question_id: 47123
+type: discrete
+unit: launches
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T03:33:34Z'
+  closes: '2026-12-01T06:33:34Z'
+  submitted: '2026-12-01T04:11:43+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.2852415583820499
+    - 0.5975897633215994
+    - 0.8092267598362037
+    - 0.9294195980080492
+    - 0.978312535567212
+    - 0.9910994754918129
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 1.09
+  iqr:
+  - 0.33
+  - 2.02
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
