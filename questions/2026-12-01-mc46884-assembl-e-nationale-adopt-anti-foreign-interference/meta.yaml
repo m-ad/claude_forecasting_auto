@@ -1,0 +1,47 @@
+slug: 2026-12-01-mc46884-assembl-e-nationale-adopt-anti-foreign-interference
+title: Will the Assemblée nationale adopt the anti-foreign-interference bill at first reading by the end
+  of its sitting of 11 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46884/
+post_id: 46884
+question_id: 47142
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T11:32:58Z'
+  closes: '2026-12-01T14:32:58Z'
+  submitted: '2026-12-01T12:12:52+00:00'
+  submitted_forecast:
+    probability_yes: 0.45
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.45
+  iqr:
+  - 0.33
+  - 0.57
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
