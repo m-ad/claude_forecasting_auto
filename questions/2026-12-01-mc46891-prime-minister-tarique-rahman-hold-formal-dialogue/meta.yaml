@@ -1,0 +1,47 @@
+slug: 2026-12-01-mc46891-prime-minister-tarique-rahman-hold-formal-dialogue
+title: Will Prime Minister Tarique Rahman hold a formal dialogue meeting with Bangladesh Jamaat-e-Islami
+  or the 11-party alliance it leads before 12 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46891/
+post_id: 46891
+question_id: 47149
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-01'
+  opened: '2026-12-01'
+  closes: '2026-12-01'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-01'
+  opened: '2026-12-01T15:53:02Z'
+  closes: '2026-12-01T18:53:02Z'
+  submitted: '2026-12-01T16:11:46+00:00'
+  submitted_forecast:
+    probability_yes: 0.52
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-01'
+  median: 0.52
+  iqr:
+  - 0.4
+  - 0.63
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-01'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
