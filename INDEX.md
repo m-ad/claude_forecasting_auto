@@ -1,6 +1,6 @@
 # Question index
 
-_Regenerated 2026-12-01 by `scripts/status.py --index`._
+_Regenerated 2026-12-02 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
@@ -247,3 +247,4 @@ _Regenerated 2026-12-01 by `scripts/status.py --index`._
 | [What will Bitcoin's USD price be at the close of December 11, 2026 (UTC)?](questions/2026-12-01-mc46896-bitcoin-s-usd-price-close-december-11/forecast.md) | numeric | 60000 [56800, 63400] | 1 | — | 2026-12-12 | — | closed |
 | [Will the United States have officially invited Ukraine to the Miami G20 Leaders' Summit before December 12, 2026?](questions/2026-12-01-mc46897-united-states-have-officially-invited-ukraine-miami/forecast.md) | binary | 18.0% [11.0%, 27.0%] | 1 | — | 2026-12-11 | — | open |
 | [Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?](questions/2026-12-01-mc46898-which-chambers-have-passed-fy2027-ndaa-compromise/forecast.md) | multiple_choice | 0.5 [0.4, 0.6] | 1 | — | 2026-12-12 | — | open |
+| [Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?](questions/2026-12-02-mc46899-bill-oath-king-introduced-quebec-s-national/forecast.md) | binary | 9.0% [5.0%, 15.0%] | 1 | — | 2026-12-11 | — | open |
