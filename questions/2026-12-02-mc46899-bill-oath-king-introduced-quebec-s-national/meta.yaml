@@ -1,0 +1,47 @@
+slug: 2026-12-02-mc46899-bill-oath-king-introduced-quebec-s-national
+title: Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December
+  11, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46899/
+post_id: 46899
+question_id: 47157
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-02'
+  opened: '2026-12-01'
+  closes: '2026-12-02'
+  resolves: '2026-12-11'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-02'
+  opened: '2026-12-01T23:28:41Z'
+  closes: '2026-12-02T02:28:41Z'
+  submitted: '2026-12-02T00:12:14+00:00'
+  submitted_forecast:
+    probability_yes: 0.09
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-02'
+  median: 0.09
+  iqr:
+  - 0.05
+  - 0.15
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-02'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
