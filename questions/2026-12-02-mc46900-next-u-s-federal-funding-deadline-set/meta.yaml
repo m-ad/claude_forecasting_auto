@@ -1,0 +1,53 @@
+slug: 2026-12-02-mc46900-next-u-s-federal-funding-deadline-set
+title: What will be the next U.S. federal funding deadline set by appropriations legislation enacted by
+  11:59 p.m. ET on December 11, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46900/
+post_id: 46900
+question_id: 47158
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-02'
+  opened: '2026-12-02'
+  closes: '2026-12-02'
+  resolves: '2026-12-12'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-02'
+  opened: '2026-12-02T00:41:09Z'
+  closes: '2026-12-02T03:41:09Z'
+  submitted: '2026-12-02T01:11:51+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 0.22
+      December 12–31, 2026: 0.11
+      January 2027: 0.05
+      February 2027: 0.09
+      March 2027: 0.42
+      April 1, 2027 or later: 0.11
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-02'
+  median: 0.42
+  iqr:
+  - 0.32
+  - 0.52
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-02'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "continuing resolution December 11 2026 government shutdown", "by": "main", "status": "done", "finding": "P.L. 119-103 funds through Dec 11; no new CR enacted or released as of Dec 1-2"},
+  {"category": "news", "query": "stopgap Iran war Senate Democrats shutdown December 2026", "by": "main", "status": "done", "finding": "Duckworth/Kaine/Merkley amendment; Collins, Thune open; stopgap 'mostly through March' / 'end of March or early April'"},
+  {"category": "markets", "query": "Kalshi government shutdown December 2026 odds", "by": "main", "status": "done", "finding": "Kalshi ~26% shutdown at Dec 12 (Dec 1), down from 44% Nov 25; Polymarket US ~27%"},
+  {"category": "news", "query": "stopgap through March 31 Thune Johnson CR text December 2026", "by": "main", "status": "done", "finding": "White House anomalies for CR to March 31; Punchbowl: end date fluid; no text as of Dec 1"},
+  {"category": "base_rate", "query": "short-term CR one week extension December 18 2026 funding", "by": "main", "status": "done", "finding": "No one-week bridge reported; House last day Dec 17, Senate Dec 18; Politico: CR to March or April 2027"},
+  {"category": "news", "query": "Schumer reelected Democratic leader December 1 2026 funding shutdown", "by": "main", "status": "done", "finding": "Schumer beat Van Hollen 38-12 on Dec 1 -> establishment, less shutdown-prone leadership"},
+  {"category": "markets", "query": "Polymarket CR end date government funding extended through March 2027", "by": "main", "status": "done", "finding": "No CR-end-date market found; Polymarket shutdown market only"},
+  {"category": "consensus", "query": "Punchbowl lame duck CR end date fluid February March", "by": "main", "status": "done", "finding": "DeLauro moved from February to mid-March; Rounds Feb or March; WH March 31"},
+  {"category": "news", "query": "House Republicans oppose Iran war restrictions CR shutdown Cole Johnson December 2026", "by": "main", "status": "done", "finding": "Cole: won't send bills Trump would veto; Clyde wants full-year CR; senators near tentative deal"},
+  {"category": "base_rate", "query": "history lame duck continuing resolutions short-term bridge CR days before deadline 2018 2022 2024", "by": "main", "status": "done", "finding": "2018: Dec 7 bridge to Dec 21 then lapse; 2022: bridges to Dec 23 and Dec 30; CRS: 11 of 13 21st-c lame ducks kept funding"},
+  {"category": "disconfirmation", "query": "Trump veto threat Iran war funding restriction stopgap", "by": "main", "status": "done", "finding": "No direct veto threat found; Rounds: restrictions limited to what Trump accepts", "tests": "that a deal lands before Dec 11 with a long (March) end date rather than a lapse or a short bridge"},
+  {"category": "news", "query": "\"continuing resolution\" \"March\" Collins Murray agreement December 1 2026", "by": "main", "status": "done", "finding": "Talks centre on CR into March; undecided which chamber goes first"},
+  {"category": "consensus", "query": "Jeffries DeLauro mid-March CR House Democrats December 2026", "by": "main", "status": "done", "finding": "DeLauro: 'March 19, and then we break for Easter'; Jeffries defers to DeLauro"},
+  {"category": "disconfirmation", "query": "December 2026 shutdown likely talks collapse Iran war stopgap Democrats block", "by": "main", "status": "done", "finding": "Thune: talks 'very fluid', no deal in sight (Dec 1); TPG forecast 27% shutdown (old)", "tests": "that a lapse at Dec 11 is ~22%, below the 26% Kalshi price"},
+  {"category": "other", "query": "CR \"early April\" OR \"April\" 2027 stopgap Politico appropriators text", "by": "main", "status": "done", "finding": "Nothing on early-April CR beyond Politico mention of 'March or April'"}
+],
+ "adjustments": [
+  {"event": "Converging reports that the stopgap would run to March (WH anomalies to Mar 31, DeLauro mid-March, Rounds Feb/March)", "date": "2026-12-01", "effect": "March to ~42%, February ~9%", "sources": [2, 3, 4, 5]},
+  {"event": "Schumer re-elected over Van Hollen and senators report a near tentative deal", "date": "2026-12-01", "effect": "-4 pp on lapse versus Kalshi 26%", "sources": [6, 7]}
+]}
