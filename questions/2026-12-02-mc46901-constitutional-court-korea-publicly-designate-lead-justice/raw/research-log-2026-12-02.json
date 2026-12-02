@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "news", "query": "조희대 탄핵소추안 발의 본회의 보고", "by": "main", "status": "done", "finding": "2 Dec: 260-page motion completed, reported to DP leadership; not yet filed; options 3 Dec filing / 7 Dec report / 9 Dec vote, or after regular session"},
+  {"category": "news", "query": "Cho Hee-dae impeachment motion December 2026", "by": "main", "status": "done", "finding": "SBS: consensus to introduce around 3 Dec, vote considered 9 Dec; nothing filed yet"},
+  {"category": "resolution_source", "query": "조희대 탄핵 헌법재판소 주심", "by": "main", "status": "done", "finding": "no Constitutional Court case or lead justice exists as of 2 Dec"},
+  {"category": "news", "query": "조희대 탄핵 정기국회 이후 처리 연기", "by": "main", "status": "done", "finding": "Newstomato 1 Dec: DP spokesman 조계원 - extraordinary session from 10 Dec with plenaries 15, 22, 29 Dec; 'process within December'"},
+  {"category": "schedule", "query": "조희대 탄핵 7일 본회의 보고 9일 표결", "by": "main", "status": "done", "finding": "9 Dec vote needs a separate plenary (7 Dec) to report; no extra plenary between 2 and 9 Dec discussed as of 1-2 Dec"},
+  {"category": "news", "query": "조희대 탄핵 임시국회 연내 처리 민주당 대변인", "by": "main", "status": "done", "finding": "dates not fixed; both 9 Dec and post-10 Dec extraordinary session under review; RKP insists on 3 Dec"},
+  {"category": "markets", "query": "Polymarket OR Manifold Korea chief justice impeachment", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "news", "query": "조희대 탄핵안 3일 발의 확정", "by": "main", "status": "done", "finding": "3 Dec filing not confirmed; leadership says dates not disclosed until budget done"},
+  {"category": "news", "query": "김병기 OR 원내대표 조희대 탄핵 표결 시점 12월 2일", "by": "main", "status": "done", "finding": "Asiatoday 1 Dec: vote within regular session 'uncertain'; timing delegated to floor leadership"},
+  {"category": "base_rate", "query": "윤석열 탄핵심판 주심 정형식 배당 공개 2024년 12월 16일", "by": "main", "status": "done", "finding": "Yoon: vote Sat 14 Dec, lead justice assigned and leaked/confirmed Mon 16 Dec"},
+  {"category": "disconfirmation", "query": "조희대 탄핵 역풍 신중론 여론조사 반대", "by": "main", "status": "done", "finding": "polls oppose impeachment (NBS 44-34, 조원씨앤아이 55.6-39.5 on 2 Dec); intra-party caution - supports delay, not acceleration", "tests": "assumption that the vote will most likely slip past 9 Dec (to the 15 Dec+ extraordinary-session plenaries)"},
+  {"category": "disconfirmation", "query": "우원식 국회의장 7일 본회의 탄핵 보고", "by": "main", "status": "done", "finding": "nothing on a 7 Dec 2026 plenary; only 2024 results", "tests": "assumption that an extra 7 Dec plenary is not yet arranged"},
+  {"category": "base_rate", "query": "박근혜 탄핵심판 주심 강일원 배당 2016년 12월", "by": "main", "status": "done", "finding": "Park: vote 9 Dec 2016, Kang Il-won assigned same day by e-allocation and made public"},
+  {"category": "disconfirmation", "query": "조희대 탄핵 9일 표결 가능성 민주당 지도부 결정", "by": "main", "status": "done", "finding": "3 Dec filing / 9 Dec vote is the most-cited plan, but final schedule undecided; may slip if no 7 Dec plenary", "tests": "assumption that the 9 Dec vote is less likely than not"},
+  {"category": "base_rate", "query": "헌법재판소 탄핵 사건 주심 비공개 방침", "by": "main", "status": "done", "finding": "Court has not disclosed lead justices since 2008 rule; in Yoon case declined, name came out via press same day"}
+],
+ "adjustments": [
+  {"event": "DP floor leadership leaves vote timing open, spokesman lays out extraordinary-session plenaries on 15/22/29 Dec and no 7 Dec plenary is scheduled", "date": "2026-12-01", "effect": "P(vote by 9 Dec) set to ~35% rather than the stated 9 Dec plan", "sources": [3, 4, 5]},
+  {"event": "Constitutional Court policy of not disclosing the lead justice (Yoon case 2024)", "date": "2024-12-16", "effect": "x0.75 conditional on timely assignment", "sources": [7, 8]}
+]}

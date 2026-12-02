@@ -1,0 +1,47 @@
+slug: 2026-12-02-mc46901-constitutional-court-korea-publicly-designate-lead-justice
+title: Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachment
+  of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/46901/
+post_id: 46901
+question_id: 47159
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-02'
+  opened: '2026-12-02'
+  closes: '2026-12-02'
+  resolves: '2026-12-12'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-02'
+  opened: '2026-12-02T06:27:34Z'
+  closes: '2026-12-02T09:27:34Z'
+  submitted: '2026-12-02T07:12:16+00:00'
+  submitted_forecast:
+    probability_yes: 0.22
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-02'
+  median: 0.22
+  iqr:
+  - 0.14
+  - 0.32
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-02'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
