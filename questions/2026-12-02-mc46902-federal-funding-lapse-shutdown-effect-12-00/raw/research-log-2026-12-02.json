@@ -1,0 +1,26 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch governmentshutdowntracker.com/funding-deadline", "by": "main", "status": "done", "finding": "No new CR text as of Dec 1; House passed 3/12, Senate 0; WH CR request Nov 23 (Punchbowl: through Mar 31)"},
+  {"category": "news", "query": "continuing resolution December 11 2026 shutdown", "by": "main", "status": "done", "finding": "Only Sept CR coverage (P.L. 119-103 through Dec 11)"},
+  {"category": "news", "query": "stopgap spending bill Senate Democrats Iran amendment December 2026", "by": "main", "status": "done", "finding": "Nov 12: Van Hollen, Duckworth, Gillibrand, Warren demand Iran funding cutoff in CR; Murray favors short CR into next year"},
+  {"category": "base_rate", "query": "history government shutdowns how often continuing resolution deadline missed", "by": "main", "status": "done", "finding": "14 lapses since 1980 among many CRs"},
+  {"category": "markets", "query": "government shutdown odds December 2026 Congress CR January", "by": "main", "status": "done", "finding": "Kalshi 43.8-44.2% Nov 13; Nov 9 38%"},
+  {"category": "news", "query": "Thune Johnson stopgap bill December 2026 vote", "by": "main", "status": "done", "finding": "nothing on December vote"},
+  {"category": "news", "query": "Senate Democratic leader elected December 1 2026 shutdown", "by": "main", "status": "done", "finding": "nothing relevant (old results)"},
+  {"category": "news", "query": "shutdown December 12 Democrats Iran \"continuing resolution\" news December 1 2026", "by": "main", "status": "done", "finding": "No CR text as of Dec 1; Newsweek early Dec: CR most likely path, admin wants Mar 31, some Dems Feb"},
+  {"category": "disconfirmation", "query": "Senate Democrats threaten shutdown over Iran war funding CR", "by": "main", "status": "done", "finding": "Covered by Iran-amendment results: 4 senators vow no; Kennedy says shutdown if tied; DeLauro against forcing shutdown", "tests": "assumption that Democrats, taking the majority in January, prefer a short CR to a lame-duck shutdown (pulls median below the ~60% recent-Congress lapse rate)"},
+  {"category": "disconfirmation", "query": "Democrats will not shut down government December lame duck short-term CR bipartisan agreement 2026", "by": "main", "status": "done", "finding": "No confirmed deal; Fox Nov 19 'nonzero chance' Dems start majority in shutdown", "tests": "assumption that Democrats prefer short CR to lame-duck shutdown"},
+  {"category": "markets", "query": "Polymarket government shutdown December 2026", "by": "scout-2", "status": "done", "finding": "Polymarket by Dec 12: 19% ($187k), by Dec 31: 23% (Dec 2)"},
+  {"category": "markets", "query": "Kalshi government shutdown December 11 2026 odds", "by": "scout-2", "status": "done", "finding": "Kalshi live fetch 429; snippets 34-44%, stale"},
+  {"category": "markets", "query": "Manifold government shutdown December 2026", "by": "scout-2", "status": "done", "finding": "Manifold 24%, 4 trades"},
+  {"category": "news", "query": "continuing resolution December 11 shutdown deadline Congress", "by": "scout-1", "status": "done", "finding": "No CR text found"},
+  {"category": "news", "query": "Senate Democrats elect new leader December 1 2026", "by": "scout-1", "status": "done", "finding": "Van Hollen challenging Schumer (Nov 12); result unconfirmed"},
+  {"category": "news", "query": "Democrats Iran war funding restrictions government funding stopgap shutdown Trump", "by": "scout-1", "status": "done", "finding": "Admin weighing CR through March; 60 votes needed"},
+  {"category": "upcoming_events", "query": "stopgap spending bill House vote this week shutdown Johnson Thune Schumer Van Hollen result", "by": "scout-1", "status": "done", "finding": "No vote schedule found"},
+  {"category": "disconfirmation", "query": "government shutdown December 11 deadline continuing resolution Democrats Senate", "by": "scout-3", "status": "done", "finding": "Tracker: 5 of 6 December deadlines since 2018 passed without lapse", "tests": "assumption that shutdown is unlikely (~15-25%)"},
+  {"category": "disconfirmation", "query": "shutdown Dec. 12 Iran war funding Democrats Thune Johnson stopgap December 2026", "by": "scout-3", "status": "done", "finding": "Bennet, Duckworth, Van Hollen, Sanders vow no without Iran limits; Kennedy: shutdown if tied", "tests": "assumption that shutdown is unlikely"},
+  {"category": "markets", "query": "omnibus or CR before Dec. 11 shutdown odds lame duck Collins Cole Schumer Iran", "by": "scout-3", "status": "done", "finding": "Action Network: Iran funding and NDAA main blockers; Kalshi 76.6% shutdown sometime next year"}
+],
+ "adjustments": [
+  {"event": "Senate Democrats demand Iran war-funding limits in CR; leadership race freezes strategy", "date": "2026-11-12", "effect": "+3 pp", "sources": [2, 3, 4]},
+  {"event": "Democrats win majorities taking effect January; short CR (Feb/Mar) favoured by DeLauro and admin; noon-Saturday requirement", "date": "2026-11-19", "effect": "-4 pp", "sources": [4, 5]}
+]}
