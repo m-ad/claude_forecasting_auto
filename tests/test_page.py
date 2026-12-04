@@ -15,6 +15,8 @@ import sys
 import allowance as al
 import build_page as bp
 import metaculus_api as mapi
+import page_calib as pc
+import page_hist as ph
 import page_usage as pu
 import pytest
 from calibration import mc_brier
@@ -89,6 +91,34 @@ def test_numeric_brier_needs_the_cdf_and_the_axis():
     )
     assert bp.score_brier("numeric", 15.0, payload, {}, None) == (None, None)
     assert bp.score_brier("numeric", None, payload, {}, snap) == (None, None)
+
+
+@pytest.mark.parametrize(
+    ("outcome", "want"),
+    [
+        (15.0, 0.25),  # halfway between the points 10 and 20
+        (10.0, 0.0),
+        (30.0, 1.0),
+        ("above_upper_bound", (0.9 + 1) / 2),  # the middle of the mass left above
+        ("below_lower_bound", 0.05),
+    ],
+)
+def test_pit_is_the_submitted_cdf_at_the_outcome(outcome, want):
+    cdf = [0.1, 0.4, 0.9] if isinstance(outcome, str) else [0.0, 0.5, 1.0]
+    assert bp.pit(cdf, [10.0, 20.0, 30.0], outcome) == pytest.approx(want)
+
+
+def test_pit_only_for_numeric_and_discrete_with_a_cdf():
+    payload = {"continuous_cdf": [0.0, 0.5, 1.0]}
+    snap = {"scaling": {"continuous_range": [10, 20, 30]}}
+    assert bp.score_pit("numeric", 15.0, payload, snap) == pytest.approx(0.25)
+    assert bp.score_pit("discrete", 25.0, payload, snap) == pytest.approx(0.75)
+    assert bp.score_pit("binary", 1.0, payload, snap) is None
+    assert bp.score_pit("numeric", 15.0, payload, None) is None
+    assert bp.score_pit("numeric", 15.0, {}, snap) is None
+    assert bp.score_pit("numeric", "annulled", payload, snap) is None
+    dates = {"scaling": {"continuous_range": ["2026-01-01", "2026-02-01", "2026-03-01"]}}
+    assert bp.score_pit("date", "2026-01-15", payload, dates) is None
 
 
 # ===================================================================== costs
@@ -305,6 +335,12 @@ def test_cli_builds_the_page_offline(tmp_path):
     assert data["leaderboard_note"].startswith("skipped")
     page = (tmp_path / "index.html").read_text(encoding="utf-8")
     assert f"Resolved ({len(data['resolved'])})" in page
+    assert "<h2>Per-question distributions</h2>" in page and "<h2>Calibration</h2>" in page
+    assert any(r["turns"] and r["web_searches"] is not None for r in data["resolved"])
+    binary = [r for r in data["resolved"] if r["brier_kind"] == "binary"]
+    assert binary and all(r["p_yes"] is not None for r in binary)
+    numeric = [r for r in data["resolved"] if r["brier_kind"] == "ranked"]
+    assert numeric and all(0 <= r["pit"] <= 1 for r in numeric)
 
 
 def test_page_tables_are_sortable():
@@ -313,7 +349,10 @@ def test_page_tables_are_sortable():
     # Resolved and closed tables; sorting is a progressive enhancement, so the
     # rows must still be in the HTML in build order without it.
     assert page.count('<table class="sortable">') == 2
-    assert page.count("<script>") == 1 and "table.sortable" in page
+    # One script in <head> marks the page as scripted (the tab CSS needs it), one at the end.
+    assert page.count("<script>") == 2 and "table.sortable" in page
+    head = page.split("</head>")[0]
+    assert f"<script>{ph.HEAD_JS}</script>" in head
 
 
 def test_page_css_sort_arrows_are_css_escapes_not_control_characters():
@@ -439,13 +478,24 @@ def test_the_tooltip_script_survives_following_the_sort_script():
     assert pu.TIP_JS.lstrip().startswith(";(function")
 
 
-def test_allowance_chart_plots_readings_and_marks_resets():
+def test_allowance_readings_are_a_table_of_the_last_five_newest_first():
     slug, meta = _meta(1, 0)
-    reading = {"windows": {"five_hour": {"first": 90.0, "last": 92.0,
-                                         "resets_at": _at(4)}}}
-    sec = pu.build([_use(slug, 1, allowance=reading)], [(slug, meta)], al.Config(), shown=3)
-    assert '<circle class="c-5h ring"' in sec.html and "92 %" in sec.html
-    assert "5-hour window reset" in sec.html
+    records = [
+        _use(slug, h, allowance={"windows": {"five_hour": {
+            "first": 90.0, "last": 90.0 + h, "resets_at": _at(h + 2)}}})
+        for h in range(1, 7)
+    ]
+    records.append(_use(slug, 7, allowance={"windows": {"seven_day": {"last": 76}}}))
+    records.append(_use(slug, 8))  # no reading: not a row
+    sec = pu.build(records, [(slug, meta)], al.Config(), shown=3)
+    assert "<circle" not in sec.html, "no allowance chart any more"
+    table = sec.html.split("<h3>Allowance readings, last 5</h3>")[1].split("</table>")[0]
+    assert table.count("<tr>") == 6, "a header and five rows"
+    # newest first: the 7-day reading at hour 7, then the 5-hour readings 96 ... 93 %
+    assert table.index("76 %") < table.index("96 %") < table.index("93 %")
+    assert "91 %" not in table and "92 %" not in table, "older readings are dropped"
+    assert "96 % <span class=\"muted\">· resets 02 Nov 08:00</span>" in table
+    assert "<th>5-hour window</th><th>7-day window</th>" in table
 
 
 @pytest.mark.parametrize(("raw", "n"), [(None, 3), ("", 3), ("5", 5), ("0", 3), ("x", 3)])
@@ -467,3 +517,186 @@ def test_the_real_ledger_builds_a_usage_section_with_its_rounds():
         assert 0 <= r["submitted"] <= r["questions"]
         assert r["refused"] <= r["sessions"]
     assert "<h2>Bot usage</h2>" in sec.html
+
+
+# ======================================================= per-question histograms
+def test_quantiles_interpolate_between_order_statistics():
+    # numpy.percentile([1, 2, 3, 4], [25, 50, 75]) == [1.75, 2.5, 3.25]
+    s = ph.summarize([4, 1, 3, 2])
+    assert (s.q1, s.median, s.q3, s.mean, s.lo, s.hi) == (1.75, 2.5, 3.25, 2.5, 1, 4)
+    assert ph.summarize([7.0]).median == 7.0
+
+
+def test_bins_count_every_value_once_from_zero():
+    values = [0.0, 0.01, 0.1, 0.1, 0.2, 0.33, 0.5, 0.81]
+    b = ph.bin_values(values, bounded=True)
+    assert b.lo == 0 and sum(b.counts) == len(values) and b.over == 0
+    assert ph.MIN_BINS <= len(b.counts) <= ph.MAX_BINS
+    assert b.cap >= max(values), "the maximum falls in the last, closed bin"
+    edges = [b.step * i for i in range(len(b.counts) + 1)]
+    for v in values:  # each value in [edge_i, edge_i+1)
+        i = min(int(v / b.step + 1e-9), len(b.counts) - 1)
+        assert edges[i] <= v <= edges[i + 1]
+
+
+def test_whole_number_bins_have_whole_widths_and_hold_the_maximum():
+    b = ph.bin_values([3, 13, 25, 29, 30, 30, 31, 35, 40, 52], integer=True)
+    assert b.step == int(b.step) >= 1
+    assert b.cap > 52 and sum(b.counts) == 10
+
+
+def test_a_far_tail_is_pooled_but_a_brier_score_never_is():
+    values = [1.0] * 10 + [1.2] * 10 + [1.4] * 10 + [6.0, 9.0]
+    b = ph.bin_values(values)
+    assert b.over == 2 and sum(b.counts) == 30, "6 and 9 are past Q3 + 3 IQR"
+    assert b.cap <= 6.0
+    assert ph.bin_values(values, bounded=True).over == 0
+    # A tail inside the fence stays in ordinary bins.
+    assert ph.bin_values([1.0, 1.1, 1.2, 1.3, 1.4, 2.0]).over == 0
+
+
+def test_histogram_draws_median_and_quartile_lines_and_says_so():
+    m = ph.Metric("turns", [10.0, 20.0, 30.0, 40.0, 50.0], "Turns.", "questions",
+                  ph._count, ph._count, integer=True, unit="turns")
+    out = ph.histogram(m)
+    assert "median <b>30</b>" in out and "quartiles <b>20 – 40</b>" in out
+    b = ph.bin_values(m.values, integer=True)
+
+    def left(v: float) -> str:
+        return ph._pct(v / b.step / b.slots * 100)
+
+    assert f'<i class="hl" style="left:{left(30)}%"></i>' in out
+    assert f'<i class="hl q" style="left:{left(20)}%"></i>' in out
+    assert f'<i class="hl q" style="left:{left(40)}%"></i>' in out
+    assert f'<i class="hiqr" style="left:{left(20)}%;' in out
+    assert out.count('class="hb"') == len(b.counts)
+    assert "5 questions. Mean 30, range 10 – 50." in out
+    assert 'role="img" aria-label="Histogram of turns: 5 questions, median 30' in out
+
+
+def test_an_empty_histogram_says_so():
+    m = ph.Metric("x", [], "Binary questions.", "resolved binary questions",
+                  ph._brier, ph._brier, bounded=True)
+    assert "No resolved binary questions yet." in ph.histogram(m)
+
+
+def _tablists(page: str) -> list[str]:
+    return [part.split("</div>")[0] for part in page.split('role="tablist"')[1:]]
+
+
+def test_distributions_are_tabs_one_visible_at_a_time_with_brier_by_kind():
+    rows = [
+        _rows(brier=0.04, brier_kind="binary", cost_usd=1.2, runs=1, peer_score=12.0),
+        _rows(brier=0.30, brier_kind="ranked", cost_usd=0.9, runs=2, pit=0.95),
+        _rows(brier=0.70, brier_kind="multi-class", cost_usd=0.0, runs=0),
+    ]
+    rows[0].turns, rows[0].web_searches = 30, 15
+    page = bp.render_html(rows, [], 0, [], "skipped: test", {}, NOW)
+    assert "<h2>Per-question distributions</h2>" in page
+    top, kinds = _tablists(page)
+    assert top.count('role="tab"') == 5 and kinds.count('role="tab"') == 3
+    for name in ("Peer", "Brier", "Turns", "Web searches", "Cost"):
+        assert name in top
+    assert "Calibration" not in top, "calibration has its own section" 
+    for name in ("Binary", "Numeric", "Multiple choice"):
+        assert name in kinds
+    for tablist in (top, kinds):
+        assert tablist.count('aria-selected="true"') == 1
+    controls = [c.split('"')[0] for c in page.split('aria-controls="')[1:]]
+    for c in controls:
+        assert page.count(f'id="{c}"') == 1, f"tab {c} has one panel"
+    assert page.count('class="tabpanel on"') == 2, "the first tab of each list"
+    assert "html.js .tabpanel:not(.on){display:none}" in page
+    assert ph.TAB_JS.lstrip().startswith(";(function")
+    # cost counts questions with a session; turns and searches those with a served one
+    assert "2 closed or resolved questions with recorded usage" in page
+    assert "1 closed or resolved questions with recorded usage" in page
+    assert "1 resolved questions with an official score" in page
+
+
+def test_rows_carry_turns_and_searches_of_served_sessions_only():
+    slug, meta = _meta(1, 0)
+    records = [_use(slug, 1), _use(slug, 2, refused=True), _use(slug, 3)]
+    use = pu.build(records, [(slug, meta)], al.Config(), shown=3).per_slug[slug]
+    assert (use["served"], use["turns"], use["searches"]) == (2, 60, 24)
+
+
+def test_signed_values_pool_both_far_tails_and_draw_the_zero_line():
+    # quartiles -1.5 and 13.5: the fences at -46.5 and 58.5 leave two values outside each
+    values = [-130.0, -86.0, *[float(v) for v in range(-10, 21)], 105.0, 169.0]
+    b = ph.bin_values(values)
+    assert b.lo < 0 < b.cap and b.lo % b.step == 0, "0 is a bin edge"
+    assert (b.under, b.over) == (2, 2) and sum(b.counts) == len(values) - 4
+    assert b.slots == len(b.counts) + 2
+    m = ph.Metric("peer score", values, "Peer.", "questions", ph._peer, ph._peer)
+    out = ph.histogram(m)
+    assert out.count('class="hb pool"') == 2
+    assert f'<i class="hz" style="left:{ph._pct(b.slot(0) / b.slots * 100)}%"></i>' in out
+    labels = [t for _x, t, _a in ph._x_labels(b, m)]
+    assert labels[0].startswith("< −") and labels[-1].startswith("≥ +") and "0" in labels
+    assert "The hatched bars pool the 2 below" in out
+    assert ph._peer(0.04) == "0" and ph._peer(-3.25) == "−3.2"
+
+
+# =============================================================== calibration
+def test_poisson_binomial_is_exact():
+    pmf = pc.poisson_binomial([0.5, 0.5])
+    assert pmf == pytest.approx([0.25, 0.5, 0.25])
+    pmf = pc.poisson_binomial([0.1, 0.9, 0.3])
+    assert sum(pmf) == pytest.approx(1)
+    assert sum(k * v for k, v in enumerate(pmf)) == pytest.approx(1.3), "the mean is sum p"
+    assert pc.poisson_binomial([]) == [1.0]
+
+
+def test_central_range_covers_at_least_the_mass():
+    from math import comb
+
+    n, q = 86, 0.2
+    pmf = [comb(n, k) * q**k * (1 - q) ** (n - k) for k in range(n + 1)]
+    lo, hi = pc.central_range(pmf)
+    assert (lo, hi) == pc.central_range(pc.poisson_binomial([q] * n)) == (11, 23)
+    assert sum(pmf[lo:hi + 1]) >= 0.9
+    assert sum(pmf[:lo]) < 0.05 and sum(pmf[hi + 1:]) <= 0.05
+    assert pc.central_range([1.0]) == (0, 0)
+
+
+def test_reliability_groups_binary_forecasts_by_tenths():
+    forecasts = [(0.02, False), (0.08, True), (0.30, False), (0.95, True), (1.0, True)]
+    pts = pc.reliability(forecasts)
+    assert [(round(p.x, 3), p.n, p.hits) for p in pts] == [
+        (0.05, 2, 1), (0.3, 1, 0), (0.975, 2, 2)
+    ], "0.30 lands in its own tenth; 1.0 in the last; empty tenths drop"
+    first = pts[0]
+    assert first.y == 0.5 and first.lo == 0 and first.hi == 0.5  # 0 or 1 Yes of 2
+
+
+def test_quantile_calibration_counts_outcomes_below_each_quantile():
+    pits = [0.01, 0.15, 0.5, 0.5, 0.97]
+    pts = pc.quantile_calibration(pits, levels=(0.1, 0.5, 0.95))
+    assert [(p.x, p.hits, p.n) for p in pts] == [(0.1, 1, 5), (0.5, 4, 5), (0.95, 4, 5)]
+    assert all(p.lo <= p.x <= p.hi for p in pts), "the diagonal is inside every bar"
+
+
+def test_calibration_section_plots_both_kinds_with_tooltips_and_tables():
+    html_ = pc.section([(0.1, False), (0.1, True), (0.8, True)], [0.2, 0.6])
+    assert "<h2>Calibration</h2>" in html_
+    assert html_.count('class="dot"') == 2 + len(pc.LEVELS)
+    assert html_.count('class="cbar"') == 2 + len(pc.LEVELS)
+    assert html_.count('class="strip"') == 10, "a count strip under the binary plot only"
+    assert html_.count('class="diag"') == 2 and html_.count("<summary>Table</summary>") == 2
+    assert "50 % resolved Yes (1 of 2)" in html_
+    assert "The forecasts add up to 1.0 expected Yes; 2 resolved Yes" in html_
+    assert "the forecast&#x27;s 50 % quantile" in html_
+
+
+def test_calibration_section_without_data_says_so():
+    html_ = pc.section([], [])
+    assert "No resolved binary question yet." in html_
+    assert "No resolved numeric or discrete question yet." in html_
+    assert "<svg" not in html_
+
+
+def test_binary_p_prefers_the_submitted_probability():
+    assert bp.binary_p({"probability_yes": 0.3}, {"current": {"median": 0.9}}) == 0.3
+    assert bp.binary_p(None, {"current": {"median": 0.9}}) == 0.9
+    assert bp.binary_p({}, {}) is None
