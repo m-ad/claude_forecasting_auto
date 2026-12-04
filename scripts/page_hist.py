@@ -9,12 +9,10 @@ visible at a time; tabs switch between them:
 2. **Brier score**, with a second toggle by kind: binary, numeric (the ranked
    probability score) and multiple choice. They are three different scores on two
    scales, so they are never pooled into one histogram or one median.
-3. **Calibration** of numeric and discrete forecasts: the probability integral
-   transform (PIT), the submitted CDF at the outcome. Calibrated forecasts give a flat
-   histogram, drawn as a dotted line (Dawid 1984; Gneiting, Balabdaoui & Raftery 2007):
-   a U shape means intervals too narrow, a hump too wide, a slope a biased median.
-4. **Turns** and 5. **Web searches** per question, summed over its served sessions.
-6. **Cost**: the API-equivalent cost per question.
+3. **Turns** and 4. **Web searches** per question, summed over its served sessions.
+5. **Cost**: the API-equivalent cost per question.
+
+Calibration is not a histogram here: it has its own section (``page_calib.py``).
 
 Each carries a solid line at the median, dashed lines at the quartiles and a wash
 between them (the interquartile range, IQR: the middle half of the questions).
@@ -30,7 +28,7 @@ because the rule is coarse for the skewed samples here) and held between ``MIN_B
 and ``MAX_BINS`` bins; a non-negative measure's axis starts at 0. A tail of an
 unbounded measure reaching past Tukey's "far out" fences (``Q1 - 3 IQR``,
 ``Q3 + 3 IQR``) is pooled in one hatched end bar, so a few outliers do not squeeze the
-bulk into two bars. Brier scores are bounded and never pooled; the PIT has fixed tenths.
+bulk into two bars. Brier scores are bounded and never pooled.
 Quartiles interpolate linearly between order statistics (Hyndman & Fan 1996 type 7,
 numpy's default).
 """
@@ -85,7 +83,6 @@ box-shadow:0 1px 2px rgba(0,0,0,.14)}
 .hkey i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
 .hkey i.m{width:2px;margin:0 11px 0 5px;background:var(--fg)}
 .hkey i.q{width:18px;background:var(--hband);border:0 dashed var(--fg);border-width:0 2px}
-.hkey i.u{width:18px;height:0;border-top:2px dotted var(--fg);vertical-align:3px}
 .hplot{--hh:220px;display:grid;grid-template-columns:2.6em minmax(0,1fr);
 grid-template-rows:auto var(--hh) auto;font-size:.8rem;color:var(--muted);
 padding-right:12px}
@@ -104,10 +101,9 @@ font-variant-numeric:tabular-nums}
 .hb.pool i{background:repeating-linear-gradient(135deg,var(--hbar) 0 2px,transparent 2px 5px);
 box-shadow:inset 0 0 0 1.5px var(--hbar)}
 .hb:hover i{opacity:.75}
-.hl,.hu{pointer-events:none}
+.hl{pointer-events:none}
 .hl{top:0;bottom:0;width:0;margin-left:-1px;border-left:2px solid var(--fg)}
 .hl.q{border-left-style:dashed;opacity:.8}
-.hu{left:0;right:0;margin-bottom:-1px;border-top:2px dotted var(--fg)}
 .hx{grid-column:2;position:relative;height:2.1em}
 .hx span{position:absolute;top:7px;transform:translateX(-50%);white-space:nowrap;
 font-variant-numeric:tabular-nums}
@@ -211,19 +207,9 @@ def _steps(integer: bool) -> list[float]:
     return [s for s in out if not integer or (s >= 1 and s == int(s))]
 
 
-def bin_values(values: Sequence[float], *, integer: bool = False, bounded: bool = False,
-               fixed: tuple[float, float, float] | None = None) -> Bins:
-    """Histogram bins for a non-empty sample (rules in the module docstring).
-
-    ``fixed`` is ``(lo, hi, step)``: those bins exactly, every value clamped into them.
-    """
-    if fixed:
-        lo, hi, step = fixed
-        n = round((hi - lo) / step)
-        counts = [0] * n
-        for v in values:
-            counts[min(max(int((v - lo) / step + 1e-9), 0), n - 1)] += 1
-        return Bins(lo, step, counts)
+def bin_values(values: Sequence[float], *, integer: bool = False,
+               bounded: bool = False) -> Bins:
+    """Histogram bins for a non-empty sample (rules in the module docstring)."""
     one = 1 if integer else 0  # whole numbers: the maximum needs a bin of its own
     s = summarize(values)
     iqr = s.q3 - s.q1
@@ -285,8 +271,6 @@ class Metric:
     integer: bool = False
     bounded: bool = False
     unit: str = ""  # after a whole-number range in a tooltip: "25–29 turns"
-    fixed: tuple[float, float, float] | None = None  # (lo, hi, step), see bin_values
-    uniform: bool = False  # draw the flat line a calibrated sample would follow
 
 
 def _decimals(step: float) -> int:
@@ -344,10 +328,9 @@ def histogram(m: Metric) -> str:
     if not m.values:
         return f'<p class="hdesc">{_e(m.describe)}</p><p class="muted">No {_e(m.population)} yet.</p>'
     s = summarize(m.values)
-    b = bin_values(m.values, integer=m.integer, bounded=m.bounded, fixed=m.fixed)
+    b = bin_values(m.values, integer=m.integer, bounded=m.bounded)
     counts = [*([b.under] if b.under else []), *b.counts, *([b.over] if b.over else [])]
-    flat = s.n / len(b.counts)
-    peak = max(*counts, flat if m.uniform else 0)
+    peak = max(counts)
     ystep = _ystep(peak)
     ytop = ystep * math.ceil(peak / ystep)
 
@@ -361,8 +344,6 @@ def histogram(m: Metric) -> str:
         (f'<span><i class="q"></i>quartiles <b>{_e(m.fmt(s.q1))} – {_e(m.fmt(s.q3))}</b>'
          ' <span class="muted">(middle half)</span></span>'),
     ]
-    if m.uniform:
-        key.append(f'<span><i class="u"></i>if calibrated <b>{flat:.1f}</b> per bar</span>')
     out = [
         f'<p class="hdesc">{_e(m.describe)}</p>',
         '<div class="hkey">', *key, "</div>",
@@ -387,10 +368,8 @@ def histogram(m: Metric) -> str:
         pooled = (b.under and i == 0) or (b.over and i == len(counts) - 1)
         out.append(f'<span class="{"hb pool" if pooled else "hb"}" data-tip="{_e(tip)}">'
                    f'<i style="height:{_pct(c / ytop * 100)}%"></i></span>')
-    out.append("</div>")
-    if m.uniform:
-        out.append(f'<i class="hu" style="bottom:{_pct(flat / ytop * 100)}%"></i>')
     out += [
+        "</div>",
         f'<i class="hl q" style="left:{x(s.q1)}%"></i>',
         f'<i class="hl q" style="left:{x(s.q3)}%"></i>',
         f'<i class="hl" style="left:{x(s.median)}%"></i>',
@@ -457,8 +436,7 @@ def _usd(v: float, d: int = 2) -> str:
 
 
 def section(brier: dict[str, list[float]], turns: list[float], searches: list[float],
-            cost: list[float], peer: Sequence[float] = (),
-            pit: Sequence[float] = ()) -> str:
+            cost: list[float], peer: Sequence[float] = ()) -> str:
     """The whole section: ``brier`` maps ``binary``/``ranked``/``multi-class`` to scores."""
     used = "closed or resolved questions with recorded usage"
     kinds = [
@@ -488,14 +466,6 @@ def section(brier: dict[str, list[float]], turns: list[float], searches: list[fl
              "average; higher is better."),
             "resolved questions with an official score", _peer, _peer))),
         ("brier", 'Brier<span class="xl"> score</span>', brier_body),
-        ("pit", "Calibration", histogram(Metric(
-            "the PIT of numeric forecasts", list(pit),
-            ("Numeric and discrete questions: the submitted CDF at the outcome (the "
-             "probability integral transform, PIT). Calibrated forecasts spread evenly, "
-             "along the dotted line, with quartiles near 0.25 and 0.75. A U shape means "
-             "intervals too narrow; a hump, too wide; a slope, a biased median."),
-            "resolved numeric and discrete questions with a submitted CDF", _brier,
-            _brier, bounded=True, fixed=(0.0, 1.0, 0.1), uniform=True))),
         ("turns", "Turns", histogram(Metric(
             "turns per question", turns, "Agent turns per question, summed over its served "
             "Claude Code sessions.", used, _count, _count, integer=True, unit="turns"))),
