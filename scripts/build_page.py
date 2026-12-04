@@ -10,6 +10,9 @@ repository already records:
 - ``ledger/usage.jsonl``: the API-equivalent cost of every Claude run, and the Bot
   usage section (``scripts/page_usage.py``): sessions, rounds, the allowance.
 
+The per-question distributions (``scripts/page_hist.py``) are histograms of the Brier
+scores, turns, web searches and cost of these rows, in a tabbed box.
+
 The leaderboards are read live from Metaculus when a token is set, and fail soft:
 an API error or a changed response shape leaves a note on the page instead of
 failing the build, because a page without ranks is better than no page.
@@ -48,6 +51,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import metaculus_api as mapi
+import page_hist
 import page_usage
 from _common import (
     LEDGER,
@@ -92,6 +96,9 @@ class Row:
     efforts: str | None = None
     modes: str | None = None
     allowance_5h_pct: float | None = None
+    # Summed over the question's served sessions; None when none was served.
+    turns: int | None = None
+    web_searches: int | None = None
 
 
 # ------------------------------------------------------------------ scoring
@@ -302,6 +309,8 @@ def build_rows(
             row.efforts = ", ".join(use["efforts"]) or None
             row.modes = ", ".join(use["modes"]) or None
             row.allowance_5h_pct = round(use["allowance"], 1)
+            if use["served"]:
+                row.turns, row.web_searches = use["turns"], use["searches"]
         if status == "resolved":
             outcome = (resolutions.get(slug) or {}).get("outcome")
             if outcome is None:
@@ -633,7 +642,8 @@ def render_html(
         '<html lang="en"><head><meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width,initial-scale=1">',
         f"<title>{_e(name)} results</title>",
-        f"<style>{CSS}{page_usage.CSS}</style></head><body><main>",
+        f"<script>{page_hist.HEAD_JS}</script>",
+        f"<style>{CSS}{page_usage.CSS}{page_hist.CSS}</style></head><body><main>",
         f"<h1>{who}: closed and resolved questions</h1>",
         (
             f'<p class="sub">An autonomous Metaculus bot (Claude Code in GitHub Actions). '
@@ -692,6 +702,12 @@ def render_html(
 
     out += [
         "</details>",
+        page_hist.section(
+            kinds,
+            [float(r.turns) for r in listed if r.turns is not None],
+            [float(r.web_searches) for r in listed if r.web_searches is not None],
+            [r.cost_usd for r in listed if r.runs],
+        ),
         # Resolved is the long table; collapsed so the page opens on the short sections.
         f"<details><summary><h2>Resolved ({len(resolved)})</h2></summary>",
         (
@@ -782,7 +798,10 @@ def render_html(
             "are not listed.</li>"
         )
     out += [
-        f"</ul></main><script>{SORT_JS}{page_usage.TIP_JS}</script></body></html>",
+        (
+            f"</ul></main><script>{SORT_JS}{page_usage.TIP_JS}{page_hist.TAB_JS}</script>"
+            "</body></html>"
+        ),
         "",
     ]
     return "\n".join(out)
