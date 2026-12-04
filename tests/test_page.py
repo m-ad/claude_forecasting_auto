@@ -92,6 +92,34 @@ def test_numeric_brier_needs_the_cdf_and_the_axis():
     assert bp.score_brier("numeric", None, payload, {}, snap) == (None, None)
 
 
+@pytest.mark.parametrize(
+    ("outcome", "want"),
+    [
+        (15.0, 0.25),  # halfway between the points 10 and 20
+        (10.0, 0.0),
+        (30.0, 1.0),
+        ("above_upper_bound", (0.9 + 1) / 2),  # the middle of the mass left above
+        ("below_lower_bound", 0.05),
+    ],
+)
+def test_pit_is_the_submitted_cdf_at_the_outcome(outcome, want):
+    cdf = [0.1, 0.4, 0.9] if isinstance(outcome, str) else [0.0, 0.5, 1.0]
+    assert bp.pit(cdf, [10.0, 20.0, 30.0], outcome) == pytest.approx(want)
+
+
+def test_pit_only_for_numeric_and_discrete_with_a_cdf():
+    payload = {"continuous_cdf": [0.0, 0.5, 1.0]}
+    snap = {"scaling": {"continuous_range": [10, 20, 30]}}
+    assert bp.score_pit("numeric", 15.0, payload, snap) == pytest.approx(0.25)
+    assert bp.score_pit("discrete", 25.0, payload, snap) == pytest.approx(0.75)
+    assert bp.score_pit("binary", 1.0, payload, snap) is None
+    assert bp.score_pit("numeric", 15.0, payload, None) is None
+    assert bp.score_pit("numeric", 15.0, {}, snap) is None
+    assert bp.score_pit("numeric", "annulled", payload, snap) is None
+    dates = {"scaling": {"continuous_range": ["2026-01-01", "2026-02-01", "2026-03-01"]}}
+    assert bp.score_pit("date", "2026-01-15", payload, dates) is None
+
+
 # ===================================================================== costs
 def test_costs_sum_every_run_of_a_slug(tmp_path):
     usage = tmp_path / "usage.jsonl"
@@ -553,16 +581,16 @@ def _tablists(page: str) -> list[str]:
 
 def test_distributions_are_tabs_one_visible_at_a_time_with_brier_by_kind():
     rows = [
-        _rows(brier=0.04, brier_kind="binary", cost_usd=1.2, runs=1),
-        _rows(brier=0.30, brier_kind="ranked", cost_usd=0.9, runs=2),
+        _rows(brier=0.04, brier_kind="binary", cost_usd=1.2, runs=1, peer_score=12.0),
+        _rows(brier=0.30, brier_kind="ranked", cost_usd=0.9, runs=2, pit=0.95),
         _rows(brier=0.70, brier_kind="multi-class", cost_usd=0.0, runs=0),
     ]
     rows[0].turns, rows[0].web_searches = 30, 15
     page = bp.render_html(rows, [], 0, [], "skipped: test", {}, NOW)
     assert "<h2>Per-question distributions</h2>" in page
     top, kinds = _tablists(page)
-    assert top.count('role="tab"') == 4 and kinds.count('role="tab"') == 3
-    for name in ("Brier", "Turns", "Web searches", "Cost"):
+    assert top.count('role="tab"') == 6 and kinds.count('role="tab"') == 3
+    for name in ("Peer", "Brier", "Calibration", "Turns", "Web searches", "Cost"):
         assert name in top
     for name in ("Binary", "Numeric", "Multiple choice"):
         assert name in kinds
@@ -577,6 +605,8 @@ def test_distributions_are_tabs_one_visible_at_a_time_with_brier_by_kind():
     # cost counts questions with a session; turns and searches those with a served one
     assert "2 closed or resolved questions with recorded usage" in page
     assert "1 closed or resolved questions with recorded usage" in page
+    assert "1 resolved questions with an official score" in page
+    assert "1 resolved numeric and discrete questions with a submitted CDF" in page
 
 
 def test_rows_carry_turns_and_searches_of_served_sessions_only():
@@ -584,3 +614,32 @@ def test_rows_carry_turns_and_searches_of_served_sessions_only():
     records = [_use(slug, 1), _use(slug, 2, refused=True), _use(slug, 3)]
     use = pu.build(records, [(slug, meta)], al.Config(), shown=3).per_slug[slug]
     assert (use["served"], use["turns"], use["searches"]) == (2, 60, 24)
+
+
+def test_signed_values_pool_both_far_tails_and_draw_the_zero_line():
+    # quartiles -1.5 and 13.5: the fences at -46.5 and 58.5 leave two values outside each
+    values = [-130.0, -86.0, *[float(v) for v in range(-10, 21)], 105.0, 169.0]
+    b = ph.bin_values(values)
+    assert b.lo < 0 < b.cap and b.lo % b.step == 0, "0 is a bin edge"
+    assert (b.under, b.over) == (2, 2) and sum(b.counts) == len(values) - 4
+    assert b.slots == len(b.counts) + 2
+    m = ph.Metric("peer score", values, "Peer.", "questions", ph._peer, ph._peer)
+    out = ph.histogram(m)
+    assert out.count('class="hb pool"') == 2
+    assert f'<i class="hz" style="left:{ph._pct(b.slot(0) / b.slots * 100)}%"></i>' in out
+    labels = [t for _x, t, _a in ph._x_labels(b, m)]
+    assert labels[0].startswith("< −") and labels[-1].startswith("≥ +") and "0" in labels
+    assert "The hatched bars pool the 2 below" in out
+    assert ph._peer(0.04) == "0" and ph._peer(-3.25) == "−3.2"
+
+
+def test_the_calibration_histogram_has_fixed_tenths_and_a_flat_reference():
+    values = [0.0, 0.05, 0.5, 0.99, 1.0]
+    b = ph.bin_values(values, fixed=(0.0, 1.0, 0.1))
+    assert (b.lo, b.step, b.counts) == (0.0, 0.1, [2, 0, 0, 0, 0, 1, 0, 0, 0, 2])
+    m = ph.Metric("PIT", values, "PIT.", "questions", ph._brier, ph._brier, bounded=True,
+                  fixed=(0.0, 1.0, 0.1), uniform=True)
+    out = ph.histogram(m)
+    assert "if calibrated <b>0.5</b> per bar" in out
+    assert '<i class="hu" style="bottom:25%"></i>' in out  # 0.5 of a 2-question axis
+    assert 'class="hz"' not in out
