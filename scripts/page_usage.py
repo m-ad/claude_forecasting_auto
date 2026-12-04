@@ -4,7 +4,7 @@
 Built by ``scripts/build_page.py`` from ``ledger/usage.jsonl`` and ``meta.yaml``, no
 network (issue #20, section 4). Charts are inline SVG, so the page stays one
 self-contained file with no script or style from elsewhere; a small inline script adds
-the hover tooltips, and every value is also in a table.
+the tooltips (hover, or tap on a phone).
 
 1. **Sessions, by index**: API-equivalent cost, turns and web searches of every
    session on a MiniBench question, one panel each (three scales, so three charts, never
@@ -13,8 +13,9 @@ the hover tooltips, and every value is also in a table.
 2. **Question cadence per round**: each question's window as a bar, submitted or
    missed, with the periods of refused sessions shaded; the last ``PAGE_USAGE_ROUNDS``
    rounds.
-3. **Allowance over time**: the CLI's 5-hour and 7-day utilization readings, with the
-   window resets marked.
+3. **Allowance readings**: the CLI's last ``ALLOWANCE_ROWS`` 5-hour and 7-day
+   utilization readings and the resets they announced, as a table (the readings come
+   only at warning thresholds, too sparse for a chart to say more).
 4. **Per-round table**: questions, share submitted, cost, estimated allowance, median
    searches, models, efforts, refused sessions.
 
@@ -45,6 +46,7 @@ import allowance as al
 ROUND_TOURNAMENT = "minibench"
 ROUND_GAP = dt.timedelta(hours=72)
 DEFAULT_ROUNDS_SHOWN = 3
+ALLOWANCE_ROWS = 5
 # Two refused sessions further apart than this, or with a served one between them, are
 # two refusal periods; a period ends at the next served session or this long after its
 # last refusal (about the next sweep), whichever is first.
@@ -53,11 +55,9 @@ REFUSAL_TAIL = dt.timedelta(minutes=30)
 
 # Chart colours by entity (the CSS defines each class in light and dark mode). The
 # first three categorical slots validate all-pairs in both modes; a fourth family folds
-# into "other". Windows take a validated pair of their own, so no colour means a model
-# in one chart and a window in another.
+# into "other".
 FAMILY_CLASS = {"opus": "c-opus", "sonnet": "c-sonnet", "fable": "c-fable"}
 FAMILY_LABEL = {"opus": "Opus", "sonnet": "Sonnet", "fable": "Fable", "other": "other"}
-WINDOW_CLASS = {"five_hour": "c-5h", "seven_day": "c-7d"}
 WINDOW_LABEL = {"five_hour": "5-hour window", "seven_day": "7-day window"}
 
 CSS = r"""
@@ -76,13 +76,10 @@ vertical-align:-1px}.legend i.dot{border-radius:50%}
 .c-refused{fill:#898781;background:#898781}.c-band{fill:#898781;fill-opacity:.16;
 background:rgba(137,135,129,.28)}
 .c-ok{fill:#0ca30c;background:#0ca30c}.c-miss{fill:#d03b3b;background:#d03b3b}
-.c-5h{fill:#6250d6;background:#6250d6;stroke:#6250d6}.c-7d{fill:#1baf7a;background:#1baf7a;stroke:#1baf7a}
-.ring{stroke:var(--card);stroke-width:2}
 :root{--grid:#e1e0d9;--axis:#c3c2b7}
 @media (prefers-color-scheme:dark){:root{--grid:#2c2c2a;--axis:#383835}
 .c-opus{fill:#3987e5;background:#3987e5}.c-sonnet{fill:#d95926;background:#d95926}
-.c-fable{fill:#199e70;background:#199e70}.c-other{fill:#c3c2b7;background:#c3c2b7}
-.c-5h{fill:#9085e9;background:#9085e9;stroke:#9085e9}.c-7d{fill:#199e70;background:#199e70;stroke:#199e70}}
+.c-fable{fill:#199e70;background:#199e70}.c-other{fill:#c3c2b7;background:#c3c2b7}}
 .tip{position:fixed;z-index:9;pointer-events:none;max-width:340px;white-space:pre-line;
 background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;
 padding:6px 9px;font-size:.8rem;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,.15)}
@@ -90,7 +87,9 @@ padding:6px 9px;font-size:.8rem;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,
 """
 
 # One delegated listener for every mark: the tooltip text is set with textContent, since
-# titles come from Metaculus. Its first line, the values, is set bold.
+# titles come from Metaculus. Its first line, the values, is set bold. A tap fires no
+# pointermove, hence pointerdown; a fixed tooltip would float over scrolled content.
+# Losing focus hides only a tooltip focus opened: a tap also moves focus, right after.
 # The leading semicolon: this script follows build_page's sort script, which ends in a
 # call; without it `(function(){...})` would be parsed as a call on that call's result.
 TIP_JS = r"""
@@ -102,12 +101,14 @@ if(lines.length>1){tip.appendChild(document.createTextNode("\n"+lines.slice(1).j
 tip.hidden=false;var w=tip.offsetWidth,h=tip.offsetHeight;
 tip.style.left=Math.min(x+14,window.innerWidth-w-8)+"px";
 tip.style.top=(y+h+20>window.innerHeight?y-h-10:y+14)+"px"}
-document.addEventListener("pointermove",function(e){
-var el=e.target.closest&&e.target.closest("[data-tip]");
-if(el){show(el,e.clientX,e.clientY)}else{tip.hidden=true}});
+var byFocus=false;
+function at(e){var el=e.target.closest&&e.target.closest("[data-tip]");byFocus=false;
+if(el){show(el,e.clientX,e.clientY)}else{tip.hidden=true}}
+document.addEventListener("pointermove",at);document.addEventListener("pointerdown",at);
+window.addEventListener("scroll",function(){tip.hidden=true},{passive:true});
 document.addEventListener("focusin",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");
-if(el){var r=el.getBoundingClientRect();show(el,r.right,r.top)}});
-document.addEventListener("focusout",function(){tip.hidden=true})})();
+if(el){var r=el.getBoundingClientRect();show(el,r.right,r.top);byFocus=true}});
+document.addEventListener("focusout",function(){if(byFocus){tip.hidden=true}})})();
 """
 
 
@@ -273,12 +274,18 @@ def rates(records: list[dict[str, Any]], cfg: al.Config) -> Rates:
 def slug_usage(
     sessions: list[UsageSession], rate: Rates
 ) -> dict[str, dict[str, Any]]:
-    """Per question: its models, efforts and modes, and its estimated 5-hour allowance."""
+    """Per question: models, efforts, modes, estimated 5-hour allowance; and the turns
+    and web searches of its served sessions (``served`` counts them)."""
     out: dict[str, dict[str, Any]] = {}
     for s in sessions:
         if not s.slug:
             continue
-        u = out.setdefault(s.slug, {"models": [], "efforts": [], "modes": [], "allowance": 0.0})
+        u = out.setdefault(s.slug, {"models": [], "efforts": [], "modes": [], "allowance": 0.0,
+                                    "served": 0, "turns": 0, "searches": 0})
+        if not s.refused:
+            u["served"] += 1
+            u["turns"] += s.turns
+            u["searches"] += s.searches
         if not s.refused and FAMILY_LABEL[s.family] not in u["models"]:
             u["models"].append(FAMILY_LABEL[s.family])
         for key, value in (("efforts", s.effort), ("modes", s.mode)):
@@ -453,53 +460,30 @@ def cadence_chart(rnd: Round, periods: list[tuple[dt.datetime, dt.datetime]]) ->
     return "\n".join(out)
 
 
-def allowance_chart(records: list[dict[str, Any]]) -> str:
-    """The CLI's utilization readings over time, resets marked (chart 3)."""
-    sessions = al.parse_sessions(records)
-    points = [(s.ts, w, u) for s in sessions for w, (u, _r) in s.windows.items()
-              if w in WINDOW_CLASS and u is not None]
-    resets = sorted({(w, r) for s in sessions for w, (_u, r) in s.windows.items()
-                     if w in WINDOW_CLASS and r is not None})
-    if not points:
+def allowance_table(records: list[dict[str, Any]], last: int = ALLOWANCE_ROWS) -> str:
+    """The CLI's last ``last`` utilization readings, newest first: one row per session."""
+    read = [s for s in al.parse_sessions(records)
+            if any(s.windows.get(w, (None, None))[0] is not None for w in WINDOW_LABEL)]
+    if not read:
         return ('<p class="muted">No allowance reading recorded yet. The CLI reports '
                 "utilization only at its warning thresholds (5-hour window: 90 %; 7-day: "
                 "25, 50, 75 %); every session records the reset times it saw.</p>")
-    lo = min(t for t, _w, _u in points) - dt.timedelta(hours=6)
-    hi = max(t for t, _w, _u in points) + dt.timedelta(hours=6)
-    span = (hi - lo).total_seconds()
-    top, ph = 10, 150
-    height = top + ph + 40
-
-    def x(t: dt.datetime) -> float:
-        return LEFT + (t - lo).total_seconds() / span * (W - LEFT - RIGHT)
-
-    def y(u: float) -> float:
-        return top + ph - min(u, 100) / 100 * ph
-
-    out = [(f'<svg viewBox="0 0 {W} {height}" role="img" aria-label="{len(points)} allowance '
-           'readings over time">')]
-    for u in (0, 25, 50, 75, 100):
-        out.append(f'<line class="{"axis" if u == 0 else "grid"}" x1="{LEFT}" x2="{W - RIGHT}" '
-                   f'y1="{_f(y(u))}" y2="{_f(y(u))}"/>')
-        out.append(f'<text x="{LEFT - 6}" y="{_f(y(u) + 4)}" text-anchor="end">{u} %</text>')
-    for t in _time_ticks(lo, hi):
-        out.append(f'<text x="{_f(x(t))}" y="{top + ph + 16}" text-anchor="middle">'
-                   f'{_time_label(t)}</text>')
-    for w, r in resets:
-        if lo <= r <= hi:
-            tip = f"{WINDOW_LABEL[w]} reset\n{r:%Y-%m-%d %H:%M} UTC"
-            out.append(f'<rect class="{WINDOW_CLASS[w]}" x="{_f(x(r) - 1)}" y="{top + ph - 5}" '
-                       f'width="2" height="10" data-tip="{_e(tip)}"/>')
-    for t, w, u in points:
-        tip = f"{u:.0f} %\n{WINDOW_LABEL[w]} · {t:%Y-%m-%d %H:%M} UTC"
-        out.append(f'<circle class="{WINDOW_CLASS[w]} ring" cx="{_f(x(t))}" cy="{_f(y(u))}" '
-                   f'r="4.5" data-tip="{_e(tip)}"/>')
-    out.append("</svg>")
-    present = [w for w in WINDOW_CLASS if any(pw == w for _t, pw, _u in points)]
-    legend = [(WINDOW_CLASS[w], WINDOW_LABEL[w], True) for w in present]
-    return _legend(legend) + "\n".join(out) + (
-        '<p class="muted">Ticks on the axis: window resets, in the window\'s colour.</p>'
-    )
+    rows = []
+    for s in reversed(read[-last:]):
+        cells = []
+        for w in WINDOW_LABEL:
+            used, reset = s.windows.get(w, (None, None))
+            if used is None:
+                cells.append('<td class="muted">—</td>')
+                continue
+            when = f' <span class="muted">· resets {reset:%d %b %H:%M}</span>' if reset else ""
+            cells.append(f"<td>{used:.0f} %{when}</td>")
+        rows.append(f'<tr><td>{s.ts:%Y-%m-%d %H:%M}</td>{"".join(cells)}</tr>')
+    head = "".join(f"<th>{_e(WINDOW_LABEL[w])}</th>" for w in WINDOW_LABEL)
+    return ('<div class="wrap"><table><thead><tr><th>Recorded (UTC)</th>' + head
+            + "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
+            '<p class="muted">The CLI reports utilization only at its warning thresholds '
+            "(5-hour window: 90 %; 7-day: 25, 50, 75 %), so readings are sparse.</p>")
 
 
 def round_rows(rnds: list[Round], rate: Rates) -> list[dict[str, Any]]:
@@ -592,8 +576,8 @@ def build(
         "<details open><summary><h2>Bot usage</h2></summary>",
         ('<p class="muted">Every Claude Code session on a MiniBench question, the windows '
          "of each round's questions, and the subscription allowance, from "
-         "<code>ledger/usage.jsonl</code>. Hover a mark for its values; the tables below "
-         "hold them all.</p>"),
+         "<code>ledger/usage.jsonl</code>. Hover or tap a mark for its values; the tables "
+         "below hold them all.</p>"),
         "<h3>Sessions, by index</h3>",
         f'<div class="viz">{sessions_chart(mine, round_of)}</div>',
         f"<h3>Question windows, last {min(shown, len(rnds)) or shown} round(s)</h3>",
@@ -612,8 +596,8 @@ def build(
             f"{cadence_chart(r, periods)}</div>"
         )
     out += [
-        "<h3>Allowance readings</h3>",
-        f'<div class="viz">{allowance_chart(records)}</div>',
+        f"<h3>Allowance readings, last {ALLOWANCE_ROWS}</h3>",
+        allowance_table(records),
         "<h3>Per round</h3>",
         _round_table(rows) if rows else '<p class="muted">No round yet.</p>',
         "</details>",
