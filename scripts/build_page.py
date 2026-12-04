@@ -11,7 +11,8 @@ repository already records:
   usage section (``scripts/page_usage.py``): sessions, rounds, the allowance.
 
 The per-question distributions (``scripts/page_hist.py``) are histograms of the peer
-scores, Brier scores, PITs, turns, web searches and cost of these rows, in a tabbed box.
+scores, Brier scores, turns, web searches and cost of these rows, in a tabbed box; the
+calibration section (``scripts/page_calib.py``) plots the binary forecasts and the PITs.
 
 The leaderboards are read live from Metaculus when a token is set, and fail soft:
 an API error or a changed response shape leaves a note on the page instead of
@@ -28,7 +29,7 @@ Brier score, by question type (lower is better everywhere):
   Raftery 2007). 0 to 1, on the same scale as a binary Brier score.
 
 Numeric and discrete questions also get their PIT (probability integral transform),
-the submitted CDF at the outcome, for the page's calibration histogram (``pit``).
+the submitted CDF at the outcome, for the page's calibration plot (``pit``).
 
 Output: ``<out>/index.html`` and the same data as ``<out>/results.json``.
 
@@ -55,6 +56,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import metaculus_api as mapi
+import page_calib
 import page_hist
 import page_usage
 from _common import (
@@ -92,6 +94,7 @@ class Row:
     brier: float | None = None
     brier_kind: str | None = None
     pit: float | None = None  # numeric and discrete: the submitted CDF at the outcome
+    p_yes: float | None = None  # binary: the probability submitted
     peer_score: float | None = None
     cost_usd: float = 0.0
     runs: int = 0
@@ -179,6 +182,14 @@ def score_pit(
         return None
 
 
+def binary_p(payload: dict[str, Any] | None, meta: dict[str, Any]) -> float | None:
+    """The binary probability scored: as submitted, else the ledger's median."""
+    p = (payload or {}).get("probability_yes")
+    if p is None:
+        p = (meta.get("current") or {}).get("median")
+    return float(p) if p is not None else None
+
+
 def score_brier(
     qtype: str,
     outcome: Any,
@@ -202,14 +213,8 @@ def score_brier(
     if outcome is None:
         return None, None
     if qtype == "binary":
-        p = payload.get("probability_yes")
-        if p is None:
-            p = (meta.get("current") or {}).get("median")
-        return (
-            (brier(float(p), float(outcome)), "binary")
-            if p is not None
-            else (None, None)
-        )
+        p = binary_p(payload, meta)
+        return (brier(p, float(outcome)), "binary") if p is not None else (None, None)
     if qtype == "multiple_choice":
         probs = payload.get("probability_yes_per_category") or probabilities
         label = mc_label(outcome, list(probs)) if probs else None
@@ -366,6 +371,8 @@ def build_rows(
                 qtype, outcome, payload, meta, snapshot, probs
             )
             row.pit = score_pit(qtype, outcome, payload, snapshot)
+            if qtype == "binary" and outcome is not None:
+                row.p_yes = binary_p(payload, meta)
             row.peer_score = tour.get("official_score")
             row.resolves = (meta.get("resolution") or {}).get("date") or row.resolves
             resolved.append(row)
@@ -689,7 +696,7 @@ def render_html(
         '<meta name="viewport" content="width=device-width,initial-scale=1">',
         f"<title>{_e(name)} results</title>",
         f"<script>{page_hist.HEAD_JS}</script>",
-        f"<style>{CSS}{page_usage.CSS}{page_hist.CSS}</style></head><body><main>",
+        f"<style>{CSS}{page_usage.CSS}{page_hist.CSS}{page_calib.CSS}</style></head><body><main>",
         f"<h1>{who}: closed and resolved questions</h1>",
         (
             f'<p class="sub">An autonomous Metaculus bot (Claude Code in GitHub Actions). '
@@ -754,6 +761,9 @@ def render_html(
             [float(r.web_searches) for r in listed if r.web_searches is not None],
             [r.cost_usd for r in listed if r.runs],
             peers,
+        ),
+        page_calib.section(
+            [(r.p_yes, r.outcome == "Yes") for r in resolved if r.p_yes is not None],
             [r.pit for r in resolved if r.pit is not None],
         ),
         # Resolved is the long table; collapsed so the page opens on the short sections.
@@ -824,9 +834,12 @@ def render_html(
             "daily. A tournament score is the sum.</li>"
         ),
         (
-            "<li><b>Calibration</b> (numeric and discrete): the PIT, the submitted CDF at "
-            "the outcome, linear between its points. An outcome outside the question's "
-            "bounds counts at the middle of the probability the forecast left there.</li>"
+            "<li><b>Calibration</b>: numeric and discrete, an outcome is below the "
+            "forecast's q-quantile when the submitted CDF at it (its PIT, linear between "
+            "the CDF's points) is at most q; one outside the question's bounds counts at "
+            "the middle of the probability the forecast left there. The bars: where a "
+            "calibrated forecaster's share would fall 90 % of the time, given the same "
+            "forecasts (consistency bars, Bröcker &amp; Smith 2007), point by point.</li>"
         ),
         (
             "<li><b>API cost</b>: the API-equivalent price of the Claude Code runs on the "

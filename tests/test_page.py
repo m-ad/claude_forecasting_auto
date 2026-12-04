@@ -15,6 +15,7 @@ import sys
 import allowance as al
 import build_page as bp
 import metaculus_api as mapi
+import page_calib as pc
 import page_hist as ph
 import page_usage as pu
 import pytest
@@ -334,8 +335,12 @@ def test_cli_builds_the_page_offline(tmp_path):
     assert data["leaderboard_note"].startswith("skipped")
     page = (tmp_path / "index.html").read_text(encoding="utf-8")
     assert f"Resolved ({len(data['resolved'])})" in page
-    assert "<h2>Per-question distributions</h2>" in page
+    assert "<h2>Per-question distributions</h2>" in page and "<h2>Calibration</h2>" in page
     assert any(r["turns"] and r["web_searches"] is not None for r in data["resolved"])
+    binary = [r for r in data["resolved"] if r["brier_kind"] == "binary"]
+    assert binary and all(r["p_yes"] is not None for r in binary)
+    numeric = [r for r in data["resolved"] if r["brier_kind"] == "ranked"]
+    assert numeric and all(0 <= r["pit"] <= 1 for r in numeric)
 
 
 def test_page_tables_are_sortable():
@@ -589,9 +594,10 @@ def test_distributions_are_tabs_one_visible_at_a_time_with_brier_by_kind():
     page = bp.render_html(rows, [], 0, [], "skipped: test", {}, NOW)
     assert "<h2>Per-question distributions</h2>" in page
     top, kinds = _tablists(page)
-    assert top.count('role="tab"') == 6 and kinds.count('role="tab"') == 3
-    for name in ("Peer", "Brier", "Calibration", "Turns", "Web searches", "Cost"):
+    assert top.count('role="tab"') == 5 and kinds.count('role="tab"') == 3
+    for name in ("Peer", "Brier", "Turns", "Web searches", "Cost"):
         assert name in top
+    assert "Calibration" not in top, "calibration has its own section" 
     for name in ("Binary", "Numeric", "Multiple choice"):
         assert name in kinds
     for tablist in (top, kinds):
@@ -606,7 +612,6 @@ def test_distributions_are_tabs_one_visible_at_a_time_with_brier_by_kind():
     assert "2 closed or resolved questions with recorded usage" in page
     assert "1 closed or resolved questions with recorded usage" in page
     assert "1 resolved questions with an official score" in page
-    assert "1 resolved numeric and discrete questions with a submitted CDF" in page
 
 
 def test_rows_carry_turns_and_searches_of_served_sessions_only():
@@ -633,13 +638,65 @@ def test_signed_values_pool_both_far_tails_and_draw_the_zero_line():
     assert ph._peer(0.04) == "0" and ph._peer(-3.25) == "−3.2"
 
 
-def test_the_calibration_histogram_has_fixed_tenths_and_a_flat_reference():
-    values = [0.0, 0.05, 0.5, 0.99, 1.0]
-    b = ph.bin_values(values, fixed=(0.0, 1.0, 0.1))
-    assert (b.lo, b.step, b.counts) == (0.0, 0.1, [2, 0, 0, 0, 0, 1, 0, 0, 0, 2])
-    m = ph.Metric("PIT", values, "PIT.", "questions", ph._brier, ph._brier, bounded=True,
-                  fixed=(0.0, 1.0, 0.1), uniform=True)
-    out = ph.histogram(m)
-    assert "if calibrated <b>0.5</b> per bar" in out
-    assert '<i class="hu" style="bottom:25%"></i>' in out  # 0.5 of a 2-question axis
-    assert 'class="hz"' not in out
+# =============================================================== calibration
+def test_poisson_binomial_is_exact():
+    pmf = pc.poisson_binomial([0.5, 0.5])
+    assert pmf == pytest.approx([0.25, 0.5, 0.25])
+    pmf = pc.poisson_binomial([0.1, 0.9, 0.3])
+    assert sum(pmf) == pytest.approx(1)
+    assert sum(k * v for k, v in enumerate(pmf)) == pytest.approx(1.3), "the mean is sum p"
+    assert pc.poisson_binomial([]) == [1.0]
+
+
+def test_central_range_covers_at_least_the_mass():
+    from math import comb
+
+    n, q = 86, 0.2
+    pmf = [comb(n, k) * q**k * (1 - q) ** (n - k) for k in range(n + 1)]
+    lo, hi = pc.central_range(pmf)
+    assert (lo, hi) == pc.central_range(pc.poisson_binomial([q] * n)) == (11, 23)
+    assert sum(pmf[lo:hi + 1]) >= 0.9
+    assert sum(pmf[:lo]) < 0.05 and sum(pmf[hi + 1:]) <= 0.05
+    assert pc.central_range([1.0]) == (0, 0)
+
+
+def test_reliability_groups_binary_forecasts_by_tenths():
+    forecasts = [(0.02, False), (0.08, True), (0.30, False), (0.95, True), (1.0, True)]
+    pts = pc.reliability(forecasts)
+    assert [(round(p.x, 3), p.n, p.hits) for p in pts] == [
+        (0.05, 2, 1), (0.3, 1, 0), (0.975, 2, 2)
+    ], "0.30 lands in its own tenth; 1.0 in the last; empty tenths drop"
+    first = pts[0]
+    assert first.y == 0.5 and first.lo == 0 and first.hi == 0.5  # 0 or 1 Yes of 2
+
+
+def test_quantile_calibration_counts_outcomes_below_each_quantile():
+    pits = [0.01, 0.15, 0.5, 0.5, 0.97]
+    pts = pc.quantile_calibration(pits, levels=(0.1, 0.5, 0.95))
+    assert [(p.x, p.hits, p.n) for p in pts] == [(0.1, 1, 5), (0.5, 4, 5), (0.95, 4, 5)]
+    assert all(p.lo <= p.x <= p.hi for p in pts), "the diagonal is inside every bar"
+
+
+def test_calibration_section_plots_both_kinds_with_tooltips_and_tables():
+    html_ = pc.section([(0.1, False), (0.1, True), (0.8, True)], [0.2, 0.6])
+    assert "<h2>Calibration</h2>" in html_
+    assert html_.count('class="dot"') == 2 + len(pc.LEVELS)
+    assert html_.count('class="cbar"') == 2 + len(pc.LEVELS)
+    assert html_.count('class="strip"') == 10, "a count strip under the binary plot only"
+    assert html_.count('class="diag"') == 2 and html_.count("<summary>Table</summary>") == 2
+    assert "50 % resolved Yes (1 of 2)" in html_
+    assert "The forecasts add up to 1.0 expected Yes; 2 resolved Yes" in html_
+    assert "the forecast&#x27;s 50 % quantile" in html_
+
+
+def test_calibration_section_without_data_says_so():
+    html_ = pc.section([], [])
+    assert "No resolved binary question yet." in html_
+    assert "No resolved numeric or discrete question yet." in html_
+    assert "<svg" not in html_
+
+
+def test_binary_p_prefers_the_submitted_probability():
+    assert bp.binary_p({"probability_yes": 0.3}, {"current": {"median": 0.9}}) == 0.3
+    assert bp.binary_p(None, {"current": {"median": 0.9}}) == 0.9
+    assert bp.binary_p({}, {}) is None
