@@ -27,6 +27,7 @@ on:
       - "questions/**/meta.yaml"
       - "scripts/build_page.py"
       - "scripts/page_usage.py"
+      - "scripts/page_hist.py"
       - "scripts/allowance.py"
       - ".github/workflows/publish-page.yml"
   workflow_dispatch:
