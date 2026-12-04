@@ -10,8 +10,8 @@ repository already records:
 - ``ledger/usage.jsonl``: the API-equivalent cost of every Claude run, and the Bot
   usage section (``scripts/page_usage.py``): sessions, rounds, the allowance.
 
-The per-question distributions (``scripts/page_hist.py``) are histograms of the Brier
-scores, turns, web searches and cost of these rows, in a tabbed box.
+The per-question distributions (``scripts/page_hist.py``) are histograms of the peer
+scores, Brier scores, PITs, turns, web searches and cost of these rows, in a tabbed box.
 
 The leaderboards are read live from Metaculus when a token is set, and fail soft:
 an API error or a changed response shape leaves a note on the page instead of
@@ -27,6 +27,9 @@ Brier score, by question type (lower is better everywhere):
   of the submitted CDF (Epstein 1969; the discrete form of the CRPS, Gneiting &
   Raftery 2007). 0 to 1, on the same scale as a binary Brier score.
 
+Numeric and discrete questions also get their PIT (probability integral transform),
+the submitted CDF at the outcome, for the page's calibration histogram (``pit``).
+
 Output: ``<out>/index.html`` and the same data as ``<out>/results.json``.
 
 Examples
@@ -38,6 +41,7 @@ Examples
 from __future__ import annotations
 
 import argparse
+import bisect
 import datetime as dt
 import html
 import json
@@ -87,6 +91,7 @@ class Row:
     outcome: str | None = None
     brier: float | None = None
     brier_kind: str | None = None
+    pit: float | None = None  # numeric and discrete: the submitted CDF at the outcome
     peer_score: float | None = None
     cost_usd: float = 0.0
     runs: int = 0
@@ -133,6 +138,45 @@ def ranked_brier(
     else:
         hits = [1.0 if outcome <= x else 0.0 for x in xs]
     return sum((f - h) ** 2 for f, h in zip(cdf, hits, strict=True)) / len(cdf)
+
+
+def pit(cdf: Sequence[float], xs: Sequence[float], outcome: float | str) -> float | None:
+    """The probability integral transform: the submitted CDF at the outcome, 0 to 1.
+
+    Linear between the CDF's points. An outcome out of bounds lies somewhere in the
+    probability the CDF leaves outside them (``1 - cdf[-1]`` above, ``cdf[0]`` below);
+    it counts at the middle of that, a fixed stand-in for drawing it at random there
+    (the randomized PIT). The same refusals as ``ranked_brier``.
+    """
+    if not cdf or len(cdf) != len(xs):
+        return None
+    if isinstance(outcome, str):
+        return {"above_upper_bound": (cdf[-1] + 1) / 2,
+                "below_lower_bound": cdf[0] / 2}.get(outcome.lower())
+    i = bisect.bisect_left(xs, outcome)
+    if i == 0:
+        return cdf[0]
+    if i == len(xs):
+        return cdf[-1]
+    frac = (outcome - xs[i - 1]) / (xs[i] - xs[i - 1])
+    return cdf[i - 1] + (cdf[i] - cdf[i - 1]) * frac
+
+
+def score_pit(
+    qtype: str, outcome: Any, payload: dict[str, Any] | None, snapshot: dict[str, Any] | None
+) -> float | None:
+    """``pit`` of a numeric or discrete question's submitted CDF; None for other types."""
+    if qtype not in ("numeric", "discrete") or outcome is None:
+        return None
+    cdf = (payload or {}).get("continuous_cdf")
+    xs = ((snapshot or {}).get("scaling") or {}).get("continuous_range")
+    if not cdf or not xs:
+        return None
+    try:
+        out = outcome if isinstance(outcome, str) else float(outcome)
+        return pit([float(c) for c in cdf], [float(x) for x in xs], out)
+    except (TypeError, ValueError):  # e.g. ISO-date points on a date question
+        return None
 
 
 def score_brier(
@@ -317,9 +361,11 @@ def build_rows(
                 outcome = (meta.get("resolution") or {}).get("outcome")
             if outcome is not None:
                 row.outcome = _outcome_text(outcome, qtype, meta.get("unit"))
+            snapshot = latest_snapshot(slug)
             row.brier, row.brier_kind = score_brier(
-                qtype, outcome, payload, meta, latest_snapshot(slug), probs
+                qtype, outcome, payload, meta, snapshot, probs
             )
+            row.pit = score_pit(qtype, outcome, payload, snapshot)
             row.peer_score = tour.get("official_score")
             row.resolves = (meta.get("resolution") or {}).get("date") or row.resolves
             resolved.append(row)
@@ -707,6 +753,8 @@ def render_html(
             [float(r.turns) for r in listed if r.turns is not None],
             [float(r.web_searches) for r in listed if r.web_searches is not None],
             [r.cost_usd for r in listed if r.runs],
+            peers,
+            [r.pit for r in resolved if r.pit is not None],
         ),
         # Resolved is the long table; collapsed so the page opens on the short sections.
         f"<details><summary><h2>Resolved ({len(resolved)})</h2></summary>",
@@ -774,6 +822,11 @@ def render_html(
             "<li><b>Peer score</b>: the official Metaculus spot peer score, relative to the "
             "other forecasters on the question (0 = average, higher is better), as synced "
             "daily. A tournament score is the sum.</li>"
+        ),
+        (
+            "<li><b>Calibration</b> (numeric and discrete): the PIT, the submitted CDF at "
+            "the outcome, linear between its points. An outcome outside the question's "
+            "bounds counts at the middle of the probability the forecast left there.</li>"
         ),
         (
             "<li><b>API cost</b>: the API-equivalent price of the Claude Code runs on the "
