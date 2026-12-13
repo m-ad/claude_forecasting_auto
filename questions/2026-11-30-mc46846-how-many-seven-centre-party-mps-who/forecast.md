@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T20:31:19Z -> 2026-11-30T23:31:19Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 0.25, IQR [-0.1, 0.7] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -80,3 +80,7 @@ Rough chances that each MP leaves within the window: Ohlsson about 18 %, the oth
 **Date**: 2026-11-30
 **Forecast**: Median 0.25 MPs, IQR [-0.1, 0.7] MPs (P(0) ≈ 62 %, P(1) ≈ 21 %, P(≥2) ≈ 17 %)
 **Thesis**: Swedish MPs who rebel on a big vote rarely leave their party. After the vote Ahlstedt said she is staying, Demirok and Lasses calmed things down, and Ohlsson, the most likely to leave, put her decision off to Christmas, after the 11 December deadline. The C leadership's expectation of departures from the Riksdag group keeps a fat right tail. The forecast is most sensitive to whether Ohlsson decides early.
+
+## Resolution — 2026-12-13
+
+Resolved **0.0** (synced from the Metaculus API). The bot's forecast was 0.25 [-0.1, 0.7]. Official spot peer score: +17.84.

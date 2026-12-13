@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-02T06:27:34Z -> 2026-12-02T09:27:34Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-02 / 2026-12-02 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 22.0%, IQR [14.0%, 32.0%] (v1, 2026-12-02) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ The most important fact is an announcement of a plenary on 7 Dec (or any day bef
 **Date**: 2026-12-02
 **Forecast**: Median 22.0%, IQR [14.0%, 32.0%]
 **Thesis**: YES requires the Democratic Party's file-3-Dec / vote-9-Dec plan, which needs an extra 7 Dec plenary that has not been scheduled; otherwise the vote falls in the extraordinary session (plenaries 15/22/29 Dec) and the question resolves NO [1][3][4]. Even with a 9 Dec vote, the Court's non-disclosure policy (Yoon 2024) leaves a gap; the forecast is most sensitive to whether a 7 Dec plenary is called.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 22.0% [14.0%, 32.0%]. Official spot peer score: +20.41.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T12:03:38Z -> 2026-12-01T15:03:38Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 5.06, IQR [4.28, 5.95] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -83,3 +83,7 @@ The sum is about 4.4, and with the floor at 4 the median is about 5. ORTEX gives
 **Date**: 2026-12-01
 **Forecast**: Median 5.06 companies, IQR [4.28, 5.95]
 **Thesis**: Four non-members (Anthropic, Hilton, GM, Kimberly-Clark) rank in the top 75 at the 11-27 close, so at least 4 removals are forced. Alnylam and probably CoreWeave fall below 125th, while Nebius likely recovered on 11-30, and ODFL, MCHP and DXCM sit outside the top 100 for a second year (IBD/FactSet, ORTEX). The count hinges on those three names' 11-30 ranks against the 100th place.
+
+## Resolution — 2026-12-13
+
+Resolved **5.0** (synced from the Metaculus API). The bot's forecast was 5.06 [4.28, 5.95]. Official spot peer score: +15.75.

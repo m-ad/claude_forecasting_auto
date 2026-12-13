@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T06:45:43Z -> 2026-12-01T09:45:43Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 65.0%, IQR [50.0%, 78.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -65,3 +65,7 @@ The question is really about one thing: does Oslo Børs suspend trading when a l
 **Date**: 2026-12-01
 **Forecast**: Median 65.0%, IQR [50.0%, 78.0%]
 **Thesis**: The listed parent filed for bankruptcy after the 30 Nov close of NOK 0.0237, above the threshold. Oslo Børs usually suspends shares on a bankruptcy filing (Flyr, Circa, TECO 2030), and under the fine print a suspension would freeze resolution at that close, giving YES. The forecast hinges on whether the exchange suspends NORSE before it trades again, rather than letting it trade on in the Recovery Box, where it would almost surely close under 2 øre.
+
+## Resolution — 2026-12-13
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 65.0% [50.0%, 78.0%]. Official spot peer score: +55.39.

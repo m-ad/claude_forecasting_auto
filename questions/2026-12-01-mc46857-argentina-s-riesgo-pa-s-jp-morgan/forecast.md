@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T02:24:11Z -> 2026-12-01T05:24:11Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 975, IQR [900, 1055] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -62,3 +62,7 @@ The timing and outcome of the IMF board vote: approval before 10 Dec could pull 
 **Date**: 2026-12-01
 **Forecast**: Median 975 bp, IQR [900 bp, 1055 bp]
 **Thesis**: A random walk from Rava's last close of 985 bp (30 Nov), 7 sessions ahead, with November's very high volatility (about 6% a day), shaded slightly down for partial retracement of the spike and an expected IMF board approval of the review. The forecast is most sensitive to whether the IMF vote lands before 10 Dec and to global risk appetite.
+
+## Resolution — 2026-12-13
+
+Resolved **940.0** (synced from the Metaculus API). The bot's forecast was 975 [900, 1055]. Official spot peer score: +9.97.

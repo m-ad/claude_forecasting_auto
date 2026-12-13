@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T18:03:25Z -> 2026-11-30T21:03:25Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 26, IQR [21, 31] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -75,3 +75,7 @@ Median 26, IQR 21–31, p5 14, p95 42.
 **Date**: 2026-11-30
 **Forecast**: Median 26 attacks, IQR [21, 31]
 **Thesis**: Recent pairs of consecutive daily General Staff counts for the sector sum to 21–27 (late November, Ukrinform), down from 30–45 in early November and the summer. There is no local ceasefire in sight, so the forecast is centred on the current level, with a heavier right tail for a renewed Russian push. It is most sensitive to whether assault tempo rebounds in early December.
+
+## Resolution — 2026-12-13
+
+Resolved **17.0** (synced from the Metaculus API). The bot's forecast was 26 [21, 31]. Official spot peer score: +18.29.

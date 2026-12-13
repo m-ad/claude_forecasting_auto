@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T19:34:10Z -> 2026-11-30T22:34:10Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-10 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 55.0%, IQR [42.0%, 67.0%] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -79,3 +79,7 @@ Net: roughly a coin flip, tilted slightly toward YES because the current CEC reg
 **Date**: 2026-11-30
 **Forecast**: Median 55.0%, IQR [42.0%, 67.0%]
 **Thesis**: Precedent is split: the CEC registered candidates on a rolling basis in 2017 and 2025 but in one batch near the deadline in 2020. Japykeyev's signatures were already verified on 27 Nov, and the law requires a decision within 10 days of a complete package. The forecast turns on whether any candidate files the remaining documents before the 13 Dec deadline.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 55.0% [42.0%, 67.0%]. Official spot peer score: +3.33.

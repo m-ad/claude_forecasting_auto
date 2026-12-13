@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T02:58:34Z -> 2026-12-01T05:58:34Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 57.0%, IQR [48.0%, 65.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -68,3 +68,7 @@ A coronal hole crossing the central meridian around 5–7 Dec that was not prese
 **Date**: 2026-12-01
 **Forecast**: Median 57.0% (Kp 2.67 or lower), IQR [48.0%, 65.0%]
 **Thesis**: November 2026's daily-max Kp base rate is 63/20/10/7 % across the four bins; 10 Dec falls between the recurrent coronal-hole streams expected 4–6 Dec and 15–16 Dec, and SWPC's 27-day outlook forecasts Kp 2 for it. Held back from more confidence by the outlook's low long-range skill, stream timing slips, and NOAA's estimated Kp easily touching 3.00 on an unsettled day.
+
+## Resolution — 2026-12-13
+
+Resolved **Kp 2.67 or lower** (synced from the Metaculus API). The bot's forecast was 0.57 [0.48, 0.65]. Official spot peer score: +51.40.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T20:03:20Z -> 2026-11-30T23:03:20Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 17, IQR [11, 24] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -67,3 +67,7 @@ Where the remaining D0 sits: if it is mostly in SoCal deserts/interior hit by th
 **Date**: 2026-11-30
 **Forecast**: Median 17.0%, IQR [11.0%, 24.0%]
 **Thesis**: From 32.5% on the Nov 24 map, two more weekly USDM revisions fall in a wet pattern (Dec 1 SoCal storm, NorCal rain and Sierra snow, CPC wet Dec 6–10), so further D0 removal is likely; the remaining dryness is the stubborn NE/interior part, so decrements shrink. Most sensitive to where the residual D0 lies and how fast USDM removes long-term deficits.
+
+## Resolution — 2026-12-13
+
+Resolved **19.6** (synced from the Metaculus API). The bot's forecast was 17 [11, 24]. Official spot peer score: +8.65.

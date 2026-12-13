@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T03:45:56Z -> 2026-12-01T06:45:56Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 0.1, IQR [0, 0.2] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ October's indicators were strong. The final composite PMI was 52.9, the highest 
 **Date**: 2026-12-01
 **Forecast**: Median 0.1%, IQR [0.0%, 0.2%]
 **Thesis**: Recent monthly prints averaged +0.2%, but October first estimates were negative in 2023–2025 and the 2026 Budget again fell on 28 October (ONS, IoD). Strong October PMIs (52.9) and +0.7% retail volumes offset that. The forecast is most sensitive to whether September's construction and production gains reversed.
+
+## Resolution — 2026-12-13
+
+Resolved **0.0** (synced from the Metaculus API). The bot's forecast was 0.1 [0, 0.2]. Official spot peer score: +9.77.

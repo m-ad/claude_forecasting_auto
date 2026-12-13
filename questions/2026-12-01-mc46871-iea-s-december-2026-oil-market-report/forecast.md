@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T04:12:10Z -> 2026-12-01T07:12:10Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 8.53, IQR [8.43, 8.63] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -65,3 +65,7 @@ The October rebound came during a lull in strikes (the "energy ceasefire" and th
 **Date**: 2026-12-01
 **Forecast**: Median 8.53 mb/d, IQR [8.43, 8.63] mb/d
 **Thesis**: Starting from October's IEA figure of 8.73 mb/d, I shift down ~0.2 because Ukraine's renewed November strikes cut Russian refinery runs ~45%, while exports (4-week 3.92 mb/d) and thin storage only partly absorbed it (Reuters, Bloomberg). The forecast is most sensitive to how much of the lost refinery offtake was exported rather than shut in.
+
+## Resolution — 2026-12-13
+
+Resolved **8.06** (synced from the Metaculus API). The bot's forecast was 8.53 [8.43, 8.63]. Official spot peer score: -10.35.

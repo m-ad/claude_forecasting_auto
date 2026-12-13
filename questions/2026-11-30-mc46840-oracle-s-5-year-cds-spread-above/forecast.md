@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T18:52:34Z -> 2026-11-30T21:52:34Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 23.0%, IQR [16.0%, 32.0%] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -65,3 +65,7 @@ The 27 Nov–1 Dec prints: a move above ~380 would make 400 roughly a coin flip;
 **Date**: 2026-11-30
 **Forecast**: Median 23.0%, IQR [16.0%, 32.0%]
 **Thesis**: Investing.com's series last printed 364.25 bp (26 Nov), ~10 % below 400 with 10 trading days left and ~2.8 % daily volatility, giving ~15 % on a driftless walk; strong recent momentum, fat tails and a small chance Oracle's earnings land before 10 Dec lift that to ~23 %. Most sensitive to the late-Nov/early-Dec prints.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 23.0% [16.0%, 32.0%]. Official spot peer score: +16.19.

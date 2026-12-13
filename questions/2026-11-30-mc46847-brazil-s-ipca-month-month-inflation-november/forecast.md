@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T21:31:50Z -> 2026-12-01T00:31:50Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 0.26, IQR [0.18, 0.34] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -85,3 +85,7 @@ The IQR half-width of 0.08 is about 0.55× the historical mean absolute error. I
 **Date**: 2026-11-30
 **Forecast**: Median 0.26%, IQR [0.18%, 0.34%]
 **Thesis**: Anchored on the November IPCA-15 (+0.22%, released 26 Nov) and XP's post-preview call of 0.31%. Strong food prices and the late-October electricity tariff revisions push up; Black Friday discounts and falling fuel prices push down, as in most recent Novembers, when the full-month IPCA printed below the IPCA-15 (2023–2025 misses: −0.05, −0.23, −0.02 pp). The forecast is most sensitive to whether late-November food prices kept rising.
+
+## Resolution — 2026-12-13
+
+Resolved **0.36** (synced from the Metaculus API). The bot's forecast was 0.26 [0.18, 0.34]. Official spot peer score: +0.23.

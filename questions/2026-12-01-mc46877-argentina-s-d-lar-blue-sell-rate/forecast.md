@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T07:18:34Z -> 2026-12-01T10:18:34Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 1700, IQR [1665, 1740] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -102,3 +102,7 @@ Net: I put the median slightly above the last value, at 1,700. The distribution 
 **Date**: 2026-12-01
 **Forecast**: Median 1700 ARS, IQR [1665 ARS, 1740 ARS]
 **Thesis**: The forecast takes the last Rava close (1,695 on 30 Nov) forward 8 sessions, with an 8-session standard deviation of about 3.4% and fat tails. The November rally stalled with the blue above the MEP rate, while December seasonality and high country risk skew the risk upward. The forecast is most sensitive to whether the IMF Board approval arrives quickly or the November run resumes.
+
+## Resolution — 2026-12-13
+
+Resolved **1680.0** (synced from the Metaculus API). The bot's forecast was 1700 [1665, 1740]. Official spot peer score: +5.68.

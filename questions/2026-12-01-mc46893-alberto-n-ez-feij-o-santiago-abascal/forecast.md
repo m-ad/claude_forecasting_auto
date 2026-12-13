@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T16:05:56Z -> 2026-12-01T19:05:56Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 28.0%, IQR [20.0%, 38.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -78,3 +78,7 @@ The two adjustments roughly cancel. Median 28 %, with an IQR reflecting uncertai
 **Date**: 2026-12-01
 **Forecast**: Median 28.0%, IQR [20.0%, 38.0%]
 **Thesis**: Feijóo and Abascal have so far only spoken by phone, the PP is aiming for a government in January, and the Cortes are not constituted until 23 Dec, so nothing in the window forces a meeting. In 2023, though, they met secretly 4 days after the election and Vox leaked it. The forecast depends most on whether the two sides' declared "total secrecy" holds.
+
+## Resolution — 2026-12-13
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 28.0% [20.0%, 38.0%]. Official spot peer score: -23.19.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T15:36:32Z -> 2026-12-01T18:36:32Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 73.0%, IQR [62.0%, 82.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -74,3 +74,7 @@ I put P(carried by 11 Dec KST) ≈ 25% and P(Cho leaves office by then) ≈ 2%, 
 **Date**: 2026-12-01
 **Forecast**: Median 73.0%, IQR [62.0%, 82.0%]
 **Thesis**: Announced Korean impeachment timetables often slip, and the vote arithmetic needs an extra, unscheduled plenary before 11 Dec. On 1 Dec the DPK left the timing to its floor leadership because of the budget and listed extraordinary-session plenaries for 15, 22 and 29 Dec (Newstomato, Kyunghyang). The forecast is most sensitive to whether the Speaker adds a reporting or voting plenary on 7–8 or 10–11 Dec.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 73.0% [62.0%, 82.0%]. Official spot peer score: -50.70.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T01:29:46Z -> 2026-12-01T04:29:46Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 3.1, IQR [2.65, 3.6] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -85,3 +85,7 @@ The week 48 value in the 3 Dec report. A print above 3.4 would mean the jump was
 **Date**: 2026-12-01
 **Forecast**: Median 3.1 per 100k, IQR [2.65, 3.6] per 100k
 **Thesis**: From the last value of 2.96 (week 47), I expect slow underlying growth (positivity +0.4–0.5 pp, hospital cases +1.5%, SARS-CoV-2 rising across Europe), with partial reversion of the outsized, South-West-led week-47 jump. The forecast is most sensitive to whether the week 48 print (3 Dec) confirms that jump.
+
+## Resolution — 2026-12-13
+
+Resolved **3.2** (synced from the Metaculus API). The bot's forecast was 3.1 [2.65, 3.6]. Official spot peer score: +13.14.

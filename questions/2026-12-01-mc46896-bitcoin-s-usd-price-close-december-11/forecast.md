@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T17:49:19Z -> 2026-12-01T20:49:19Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 60000, IQR [56800, 63400] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ I treat BTC over 10 days as a near-martingale (no predictable drift), with fat t
 **Date**: 2026-12-01
 **Forecast**: Median 60000 $, IQR [56800 $, 63400 $]
 **Thesis**: A random walk from spot of about $60.3k (CoinGecko, 1 Dec) over 10.25 days, with width set by Deribit implied vol of about 55% (1σ ≈ ±9%) and fat tails. Bearish options skew and the FOMC/CPI on 9–10 Dec shade the median to $60k and fatten the left tail. The forecast is most sensitive to how the market reacts to the Fed and CPI.
+
+## Resolution — 2026-12-13
+
+Resolved **46930.0** (synced from the Metaculus API). The bot's forecast was 60000 [56800, 63400]. Official spot peer score: -5.35.

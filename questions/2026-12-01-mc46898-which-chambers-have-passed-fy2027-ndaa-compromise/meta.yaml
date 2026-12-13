@@ -12,7 +12,7 @@ dates:
   opened: '2026-12-01'
   closes: '2026-12-02'
   resolves: '2026-12-12'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -27,7 +27,7 @@ tournament:
       The Senate has passed FY2027 NDAA compromise text, but the House has not: 0.03
       Neither chamber has passed FY2027 NDAA compromise text: 0.5
   comment_posted: true
-  official_score: null
+  official_score: 16.01596195291796
   missed_window: false
 current:
   version: 1
@@ -45,6 +45,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: Neither chamber has passed FY2027 NDAA compromise text
+  date: '2026-12-13'
+  source: 'Metaculus API: question 47156 resolution'

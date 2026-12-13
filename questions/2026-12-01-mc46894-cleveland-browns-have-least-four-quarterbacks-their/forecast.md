@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T16:18:54Z -> 2026-12-01T19:18:54Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 15.0%, IQR [9.0%, 23.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -64,3 +64,7 @@ When a team announces a season-ending injury, the player usually goes to IR with
 **Date**: 2026-12-01
 **Forecast**: Median 15.0%, IQR [9.0%, 23.0%]
 **Thesis**: Watson's fractured tibial plateau was confirmed as season-ending on Nov 30 (Yahoo/ESPN), so a move to reserve/injured within the 10-day window is very likely; the Browns have done that within 0–2 days in past Watson injuries. Reports say the team will stick with Sanders, Gabriel and Green rather than sign a veteran, which leaves three active QBs. The forecast is most sensitive to whether Cleveland delays the IR move past Dec 11.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 15.0% [9.0%, 23.0%]. Official spot peer score: +5.97.

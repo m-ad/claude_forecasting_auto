@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-02T10:08:08Z -> 2026-12-02T13:08:08Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-02 / 2026-12-02 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 24.0%, IQR [16.0%, 33.0%] (v1, 2026-12-02) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -102,3 +102,7 @@ Weighting the two classes, I take a prior of about 25%. The question also requir
 **Date**: 2026-12-02
 **Forecast**: Median 24.0%, IQR [16.0%, 33.0%]
 **Thesis**: This Congress has lapsed at 3 of its last 5 funding deadlines, but December lame-duck deadlines usually pass, and Democrats, who take control in January, gain more from a short CR than from a holiday shutdown. Polymarket is at 19% (December 2). With no CR text 9 days out and Senate Democrats demanding Iran war-funding limits, the risk is real but less than even. The forecast is most sensitive to whether new Democratic leadership makes the Iran rider a condition for its votes.
+
+## Resolution — 2026-12-13
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 24.0% [16.0%, 33.0%]. Official spot peer score: -14.43.

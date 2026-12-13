@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T06:21:06Z -> 2026-12-01T09:21:06Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 2.1, IQR [1.86, 2.3] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -82,3 +82,7 @@ The reference class is fiat-backed stablecoins in the weeks after a depeg or con
 **Date**: 2026-12-01
 **Forecast**: Median 2.10 B USD1, IQR [1.86, 2.30] B USD1
 **Thesis**: DefiLlama shows 2.443B at Dec 1 00:00 UTC, after a post-depeg run of about 75M/day. Past stablecoin depegs (USDC 2023, USDT 2022) kept shrinking for weeks after the peg returned. Justin Sun's delisting call and the frozen Dolomite pool add pressure, so I project a continued but decaying outflow over the 10 days. The forecast is most sensitive to whether redemptions stop or a discretionary WLFI mint arrives.
+
+## Resolution — 2026-12-13
+
+Resolved **2.097** (synced from the Metaculus API). The bot's forecast was 2.1 [1.86, 2.3]. Official spot peer score: +16.90.

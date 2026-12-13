@@ -13,7 +13,7 @@ dates:
   opened: '2026-11-30'
   closes: '2026-11-30'
   resolves: '2026-12-11'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -196,7 +196,7 @@ tournament:
     - 0.9959833085656848
     - 0.9964894489992505
   comment_posted: true
-  official_score: null
+  official_score: 12.070526816726494
   missed_window: false
 current:
   version: 1
@@ -214,6 +214,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: 2.03
+  date: '2026-12-13'
+  source: 'Metaculus API: question 47096 resolution'

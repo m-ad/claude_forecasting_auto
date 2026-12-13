@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T17:48:53Z -> 2026-11-30T20:48:53Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 3,050,000, IQR [2,950,000, 3,180,000] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -93,3 +93,7 @@ This is a random walk from the last value with an upward drift.
 **Date**: 2026-11-30
 **Forecast**: Median 3,050,000 IRR, IQR [2,950,000 IRR, 3,180,000 IRR]
 **Thesis**: The forecast is a random walk from Alanchand's latest value of about 2.99M, plus the 2026 drift of about +2.4% per 10 days, with fat tails taken from the archive's recent 10-day moves (−4% to +12%). The war, the blockade and inflation of about 89% keep the risk skewed upward. Central-bank intervention or any deal news is the main path to a pullback below 2.9M.
+
+## Resolution — 2026-12-13
+
+Resolved **2939000.0** (synced from the Metaculus API). The bot's forecast was 3,050,000 [2,950,000, 3,180,000]. Official spot peer score: +18.93.

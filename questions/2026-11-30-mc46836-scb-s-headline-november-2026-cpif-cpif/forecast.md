@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T18:23:01Z -> 2026-11-30T21:23:01Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 38.0%, IQR [28.0%, 48.0%] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -65,3 +65,7 @@ The two-decimal flash values published on 4 December: if all four sit near the m
 **Date**: 2026-11-30
 **Forecast**: Median 38.0%, IQR [28.0%, 48.0%]
 **Thesis**: Since flash estimates began, at least 5 of about 26 months saw a printed CPIF or CPIF-XE figure change between the flash and the final release, most recently October 2026 (CPIF-XE m/m −0.2 → −0.1). With four one-decimal figures exposed to revisions of 0.01–0.03 pp, the chance that at least one crosses a rounding boundary is about 35–40 %. The forecast is most sensitive to how close the 4 December two-decimal flash values sit to a rounding boundary.
+
+## Resolution — 2026-12-13
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 38.0% [28.0%, 48.0%]. Official spot peer score: +30.76.

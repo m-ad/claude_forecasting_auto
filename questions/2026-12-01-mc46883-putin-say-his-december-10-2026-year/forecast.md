@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T10:46:24Z -> 2026-12-01T13:46:24Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 6.0%, IQR [3.5%, 10.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -80,3 +80,7 @@ A Kremlin or Ushakov announcement before 10 December that Putin will travel to M
 **Date**: 2026-12-01
 **Forecast**: Median 6.0%, IQR [3.5%, 10.0%]
 **Thesis**: Putin has skipped every G20 since 2019. On 19 November he said "I'll think over it", Peskov said on 24 November that no decision had been made, and Bloomberg's sources say he will likely skip the summit, so P(attend) is about 12%. YES also needs an unhedged "I will go" on air, and Putin habitually hedges and leaves trip announcements to Ushakov or Peskov. The forecast is most sensitive to whether the Kremlin decides to go before 10 December.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 6.0% [3.5%, 10.0%]. Official spot peer score: +7.12.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T17:48:26Z -> 2026-11-30T20:48:26Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-10 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 5.32, IQR [5.215, 5.43] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -79,3 +79,7 @@ The forecast is most sensitive to the November CPI print on auction morning and 
 **Date**: 2026-11-30
 **Forecast**: Median 5.32%, IQR [5.215%, 5.43%]
 **Thesis**: The forecast is a random walk from the ~5.31% 30-year yield on Nov 30 (Treasury par curve), plus the ~1 bp typical 2026 auction tail. The width comes from November's ~5 bp/day realised volatility over 8 trading days, widened for the jobs report, FOMC and same-morning CPI. It is most sensitive to the Dec 10 CPI print and the Dec 9 FOMC dots.
+
+## Resolution — 2026-12-13
+
+Resolved **5.3** (synced from the Metaculus API). The bot's forecast was 5.32 [5.215, 5.43]. Official spot peer score: +4.79.

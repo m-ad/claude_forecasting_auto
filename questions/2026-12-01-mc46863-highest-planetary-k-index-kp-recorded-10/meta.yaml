@@ -12,7 +12,7 @@ dates:
   opened: '2026-12-01'
   closes: '2026-12-01'
   resolves: '2026-12-11'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -27,7 +27,7 @@ tournament:
       Kp 4.00, 4.33 or 4.67: 0.11
       Kp 5.00 or higher: 0.05
   comment_posted: true
-  official_score: null
+  official_score: 51.402063787794404
   missed_window: false
 current:
   version: 1
@@ -45,6 +45,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: Kp 2.67 or lower
+  date: '2026-12-13'
+  source: 'Metaculus API: question 47121 resolution'

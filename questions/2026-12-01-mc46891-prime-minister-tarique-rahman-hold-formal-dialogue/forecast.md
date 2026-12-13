@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T15:53:02Z -> 2026-12-01T18:53:02Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 52.0%, IQR [40.0%, 63.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -66,3 +66,7 @@ No clean reference class fits. The nearest is a meeting both sides have publicly
 **Date**: 2026-12-01
 **Forecast**: Median 52.0%, IQR [40.0%, 63.0%]
 **Thesis**: Both the government and the Jamaat-led alliance say the meeting is "when, not whether", and the coalition format is settled (Prothom Alo, 28 Nov; Daily Star). But the 27–29 Nov target slipped, the venue is still disputed and there is no date with about 8 working days left in a crowded Victory Month. That makes it close to a coin flip, most sensitive to whether a date is announced in the first days of December.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 52.0% [40.0%, 63.0%]. Official spot peer score: +3.28.

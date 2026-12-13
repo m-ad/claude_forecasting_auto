@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T19:26:40Z -> 2026-11-30T22:26:40Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 55.0%, IQR [42.0%, 67.0%] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -66,3 +66,7 @@ Net: about 75% if the wave persists, which I put at about 60%, and about 25% if 
 **Date**: 2026-11-30
 **Forecast**: Median 55.0%, IQR [42.0%, 67.0%]
 **Thesis**: The late-November wave produced qualifying port claims on about half of all days (Jazan 25 Nov, Jazan refinery 28 Nov, Jeddah 29 Nov), which implies about 75% for a 2-day window if it persists. That is discounted for the 10-day gap, the fading of past waves, and the Mashat ceasefire offer via Oman. The forecast is most sensitive to whether Riyadh engages with that offer before 10 Dec.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 55.0% [42.0%, 67.0%]. Official spot peer score: -11.40.

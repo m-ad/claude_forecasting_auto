@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T23:28:41Z -> 2026-12-02T02:28:41Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-02 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 9.0%, IQR [5.0%, 15.0%] (v1, 2026-12-02) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ Each is plausible but unannounced, so I put the total at about 9%.
 **Date**: 2026-12-02
 **Forecast**: Median 9.0%, IQR [5.0%, 15.0%]
 **Thesis**: The question's main YES path was a government bill forced by an enforced oath requirement. It disappeared on 2026-11-30, when the Court of Appeal suspended the Superior Court order and let MNAs sit without the royal oath; the merits hearing is set for 2027-01-11 (Radio-Canada, Le Devoir). Neither the government nor any opposition party has announced an oath bill for the 8-sitting-day session. What remains is an unannounced symbolic, validation or private member's bill, the fact this forecast is most sensitive to.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 9.0% [5.0%, 15.0%]. Official spot peer score: +17.00.
