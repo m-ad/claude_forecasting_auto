@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T03:33:34Z -> 2026-12-01T06:33:34Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 1.09, IQR [0.33, 2.02] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -88,3 +88,7 @@ The answer is the count of orbital launch attempts, worldwide and from any site 
 **Date**: 2026-12-01
 **Forecast**: Median 1.09 launches, IQR [0.33, 2.02] launches
 **Thesis**: The recent worldwide pace is about 0.75–0.86 launches per day, so the 36-hour window expects about 1.2 launches, with SpaceX's Florida Falcon 9 flights paused since October. One TBC Long March 12 is listed for 10 Dec. Most likely is 1 launch (~34 %), then 0 (~30 %) and 2 (~21 %). The count is most sensitive to whether Florida Falcon 9 flights resume by 10 Dec.
+
+## Resolution — 2026-12-13
+
+Resolved **1.0** (synced from the Metaculus API). The bot's forecast was 1.09 [0.33, 2.02]. Official spot peer score: +2.26.

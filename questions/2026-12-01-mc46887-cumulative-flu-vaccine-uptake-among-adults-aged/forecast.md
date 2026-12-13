@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T12:55:27Z -> 2026-12-01T15:55:27Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 69.7, IQR [69.4, 70.1] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -74,3 +74,7 @@ I set the median at 69.7, the IQR at 69.4–70.1, and the 5th–95th percentile 
 **Date**: 2026-12-01
 **Forecast**: Median 69.7%, IQR [69.4%, 70.1%]
 **Thesis**: In the last two seasons, 65+ uptake rose by +1.9 and +2.1 pp from week 47 to week 49 (UKHSA reports). This season has run a steady 2.0 pp behind last season, which points to about 69.7% from 67.6%. The early, steep flu wave and UKHSA's 30 November appeal add a little upside. The forecast is most sensitive to the week-48 value due on 3 December.
+
+## Resolution — 2026-12-13
+
+Resolved **70.3** (synced from the Metaculus API). The bot's forecast was 69.7 [69.4, 70.1]. Official spot peer score: +5.03.

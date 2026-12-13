@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T18:29:08Z -> 2026-11-30T21:29:08Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-10 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 235, IQR [211, 261] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -70,3 +70,7 @@ Net about +$60bn, giving a median of **$235bn**. October's adjusted YoY deterior
 **Date**: 2026-11-30
 **Forecast**: Median 235 $bn, IQR [211 $bn, 261 $bn]
 **Thesis**: November 2026 has the same calendar as November 2025 ($173bn: November 1 payments shifted into October, none pulled in from December). Adding roughly $60bn of underlying deterioration (outlay growth in Medicare, defense and interest, plus about $12bn/month lower customs after the tariff ruling) gives about $235bn. The forecast is most sensitive to whether October 2026's +$94bn adjusted year-over-year jump is the true run-rate or partly a shutdown-base artefact.
+
+## Resolution — 2026-12-13
+
+Resolved **182.6** (synced from the Metaculus API). The bot's forecast was 235 [211, 261]. Official spot peer score: -1.60.

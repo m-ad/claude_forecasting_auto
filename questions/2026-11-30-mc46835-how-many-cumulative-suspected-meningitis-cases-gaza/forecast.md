@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T18:19:42Z -> 2026-11-30T21:19:42Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 800, IQR [705, 868] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ Result: median ≈ 800, IQR 705–868, p5–p95 688–960. The tails are open: a
 **Date**: 2026-11-30
 **Forecast**: Median 800 cases, IQR [705 cases, 868 cases]
 **Thesis**: OCHA's last count was 692 suspected cases through 23 Nov, accruing about 13 a day. One or two more roughly weekly reports should come before 12 Dec, giving about 785 (data to ~30 Nov) or about 875 (data to ~7 Dec). About 25% of the weight stays on 692 because OCHA's 18 Nov report left meningitis out entirely. The answer is most sensitive to which report is the last one carrying the figure.
+
+## Resolution — 2026-12-13
+
+Resolved **692.0** (synced from the Metaculus API). The bot's forecast was 800 [705, 868]. Official spot peer score: +114.53.

@@ -13,7 +13,7 @@ dates:
   opened: '2026-12-02'
   closes: '2026-12-02'
   resolves: '2026-12-12'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -30,7 +30,7 @@ tournament:
       March 2027: 0.42
       April 1, 2027 or later: 0.11
   comment_posted: true
-  official_score: null
+  official_score: -19.725501060005893
   missed_window: false
 current:
   version: 1
@@ -48,6 +48,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)
+  date: '2026-12-13'
+  source: 'Metaculus API: question 47158 resolution'

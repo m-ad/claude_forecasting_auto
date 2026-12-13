@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T14:19:02Z -> 2026-12-01T17:19:02Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 20.0%, IQR [14.0%, 28.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -64,3 +64,7 @@ The net is ~20%.
 **Date**: 2026-12-01
 **Forecast**: Median 20.0%, IQR [14.0%, 28.0%]
 **Thesis**: Days with outflows above $400M are rare overall but made up about half of late-November 2026 sessions in a record outflow regime. Outflow streaks after record months have historically faded (Dec 2025), and the bar sits above November's −$304M daily mean. The FOMC decision and CPI release around 10 Dec add variance, and the forecast is most sensitive to whether the outflow regime persists into December.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 20.0% [14.0%, 28.0%]. Official spot peer score: +20.92.

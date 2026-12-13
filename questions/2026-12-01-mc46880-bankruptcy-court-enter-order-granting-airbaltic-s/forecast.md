@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T09:03:03Z -> 2026-12-01T12:03:03Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 45.0%, IQR [35.0%, 55.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -82,3 +82,7 @@ Combined: 0.45 × 0.70 + 0.55 × 0.30 ≈ 0.48. The tight two-day window and the
 **Date**: 2026-12-01
 **Forecast**: Median 45.0%, IQR [35.0%, 55.0%]
 **Thesis**: A priming order of some kind is likely: all three DIP offers required priming, cash runs out in early December and liquidation would leave bondholders worse off. But YES needs a signed order on the docket within a two-day window (hearing 9 Dec, continuation 10 Dec), and bench rulings are often entered days later. The 4 Dec bondholder consent vote is the swing factor.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 45.0% [35.0%, 55.0%]. Official spot peer score: +18.21.

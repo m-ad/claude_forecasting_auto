@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T19:06:36Z -> 2026-11-30T22:06:36Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 13100, IQR [13035, 13170] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -64,3 +64,7 @@ The last 7 days (20→27 Nov) averaged 70.3/day, slightly above early November's
 **Date**: 2026-11-30
 **Forecast**: Median 13100 cases, IQR [13035 cases, 13170 cases]
 **Thesis**: The cumulative count has risen a very steady 760–830 per 12 days throughout November (INSP via ebola-tracker), and the last week ran ~70/day. Twelve steps from 12,254 on 27 Nov gives ~13,100. The forecast is most sensitive to whether the daily rate shifts away from ~70 before 9 Dec.
+
+## Resolution — 2026-12-13
+
+Resolved **13037.0** (synced from the Metaculus API). The bot's forecast was 13100 [13035, 13170]. Official spot peer score: +11.23.

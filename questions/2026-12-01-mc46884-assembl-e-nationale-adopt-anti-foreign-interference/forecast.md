@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T11:32:58Z -> 2026-12-01T14:32:58Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 45.0%, IQR [33.0%, 57.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -65,3 +65,7 @@ Today's Conférence des présidents (1 Dec): if it sets a solemn vote for Tue 15
 **Date**: 2026-12-01
 **Forecast**: Median 45.0%, IQR [33.0%, 57.0%]
 **Thesis**: The official agenda gives this short, near-consensual bill about five sittings (8, 9, 11 Dec) and lists no solemn vote, so a vote at the end of Friday's debate is plausible; but agenda pressure from the PLFSS new reading, the risk of not finishing, and the habit of deferring government bills to a Tuesday solemn vote (housing bill, 24 Nov) each cut it. Most sensitive to whether today's Conférence des présidents sets a solemn vote for 15 Dec.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 45.0% [33.0%, 57.0%]. Official spot peer score: +16.32.

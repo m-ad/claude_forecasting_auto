@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T18:37:45Z -> 2026-11-30T21:37:45Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 2.06, IQR [1.9, 2.22] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -77,3 +77,7 @@ The typical level is about 2.1–2.2, and one auction to the next moves by about
 **Date**: 2026-11-30
 **Forecast**: Median 2.06, IQR [1.90, 2.22]
 **Thesis**: Spanish bond auctions in 2026 have covered about 2.1–2.3 in aggregate (19 Nov: 2.21, from Tesoro data), while the small year-end December auction in 2025 covered 1.88, so I shade the median slightly below the last print. The outcome is most sensitive to which lines the Tesoro announces around 4 Dec.
+
+## Resolution — 2026-12-13
+
+Resolved **2.03** (synced from the Metaculus API). The bot's forecast was 2.06 [1.9, 2.22]. Official spot peer score: +12.07.

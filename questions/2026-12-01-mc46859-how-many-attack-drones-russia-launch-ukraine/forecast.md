@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T02:30:46Z -> 2026-12-01T05:30:46Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 147, IQR [112, 205] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -80,3 +80,7 @@ Resulting percentiles (drones): p5 62, p10 82, p25 112, p50 147, p75 205, p90 33
 **Date**: 2026-12-01
 **Forecast**: Median 147 drones, IQR [112 drones, 205 drones]
 **Thesis**: Routine nights in late November 2026 ran 113–162 (139 on 29–30 Nov), so the median is about 145. Mass combined strikes (289–450+ in November) recur every week or two as the winter energy campaign intensifies, which gives a fat right tail. The forecast is most sensitive to whether 10–11 December is a mass-strike night; a ceasefire before then is about 2 %.
+
+## Resolution — 2026-12-13
+
+Resolved **158.0** (synced from the Metaculus API). The bot's forecast was 147 [112, 205]. Official spot peer score: +2.31.

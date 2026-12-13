@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T15:53:15Z -> 2026-12-01T18:53:15Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 3640, IQR [3490, 3790] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -90,3 +90,7 @@ Neither side gives a drift I can trust. I added no directional adjustment. The o
 **Date**: 2026-12-01
 **Forecast**: Median 3640 $/oz, IQR [3490 $/oz, 3790 $/oz]
 **Thesis**: I treat gold as a driftless random walk from spot of about $3,640 (LBMA PM $3,653.20 on 30 Nov), with no directional adjustment. Over 8 trading days I use σ ≈ $225, a blend of implied volatility (GVZ 30) and much higher realised November volatility, with payrolls, the FOMC and CPI all inside the window. The result is most sensitive to the hawkishness of the 9 Dec FOMC guidance.
+
+## Resolution — 2026-12-13
+
+Resolved **3692.0** (synced from the Metaculus API). The bot's forecast was 3640 [3490, 3790]. Official spot peer score: +1.97.

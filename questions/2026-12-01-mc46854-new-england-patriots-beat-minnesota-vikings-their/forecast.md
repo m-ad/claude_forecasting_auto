@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T00:22:40Z -> 2026-12-01T03:22:40Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 65.0%, IQR [60.0%, 69.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -73,3 +73,7 @@ Net: ~68 % market → **65 %**.
 **Date**: 2026-12-01
 **Forecast**: Median 65.0%, IQR [60.0%, 69.0%]
 **Thesis**: Sportsbooks have New England at home as a 4.5–5.5-point favourite (−250 moneyline, ~68% after removing the vig), and spreads that size historically convert to 66–71% wins. I shade down ~3 pp because backup QB Tommy DeVito has one start against the NFL's top pass rush and a power-rating model has the teams even. The forecast is most sensitive to the New England QB situation and to injuries in the 6 Dec Bills game.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 65.0% [60.0%, 69.0%]. Official spot peer score: -22.73.

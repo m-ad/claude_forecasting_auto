@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T21:42:18Z -> 2026-12-01T00:42:18Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 98, IQR [85, 111] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -87,3 +87,7 @@ My central daily rate is $4.5–5.2bn, giving a median of +98%. Shipment lumpine
 **Date**: 2026-11-30
 **Forecast**: Median 98.0%, IQR [85.0%, 111.0%]
 **Thesis**: Both 10-day periods have 8.5 working days, so growth tracks the daily rate against a $2.42bn/day base. November 2026 ran at $4.46–5.17bn/day (+84% to +114% equivalent), driven by memory chips (+~300%). The main sensitivity is whether the early-December chip shipment rate holds as memory-price gains fade.
+
+## Resolution — 2026-12-13
+
+Resolved **83.4** (synced from the Metaculus API). The bot's forecast was 98 [85, 111]. Official spot peer score: +4.05.

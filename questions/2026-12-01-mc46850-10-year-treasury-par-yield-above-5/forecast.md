@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T23:34:38Z -> 2026-12-01T02:34:38Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 39.0%, IQR [33.0%, 45.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -80,3 +80,7 @@ I see no clear directional drift. The event-heavy window fattens the tails, so I
 **Date**: 2026-12-01
 **Forecast**: Median 39.0%, IQR [33.0%, 45.0%]
 **Thesis**: The official 10 Yr par yield was 4.93% on 30 Nov, so it needs a rise of about 6.5 bp over 9 trading days. November's realised volatility of about 6 bp/day gives a 9-day σ of about 20 bp. A near-driftless random walk, with fat tails from payrolls, the FOMC and CPI inside the window, gives about 39%. The forecast is most sensitive to the volatility assumption and to whether the hawkish Fed path is already priced.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 39.0% [33.0%, 45.0%]. Official spot peer score: +5.47.

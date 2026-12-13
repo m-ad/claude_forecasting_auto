@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T14:40:23Z -> 2026-12-01T17:40:23Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 4.0%, IQR [2.5%, 7.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ I put these together at about 4%.
 **Date**: 2026-12-01
 **Forecast**: Median 4.0%, IQR [2.5%, 7.0%]
 **Thesis**: The count is zero. On Nov 30 the Court of Appeal stayed the order that would have forced MNAs to swear, so the royal oath stays optional until at least the Jan 11, 2027 hearing, and every party welcomed sitting without it. In 2022 only compulsion produced mass swearing. YES now needs a caucus to swear as legal insurance, or a new court order within 10 days; I found no sign of either.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 4.0% [2.5%, 7.0%]. Official spot peer score: +11.80.

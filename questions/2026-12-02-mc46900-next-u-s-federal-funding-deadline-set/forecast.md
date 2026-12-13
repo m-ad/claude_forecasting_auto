@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-02T00:41:09Z -> 2026-12-02T03:41:09Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-02 / 2026-12-02 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 42.0%, IQR [32.0%, 52.0%] (v1, 2026-12-02) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -79,3 +79,7 @@ The main sensitivity is whether the leaders release CR text with a stated end da
 **Date**: 2026-12-02
 **Forecast**: Median 42.0% (March 2027), IQR [32.0%, 52.0%]
 **Thesis**: Lame-duck Congresses usually punt into late winter, and the White House anomalies (Mar 31), DeLauro (mid-March) and Senate negotiators all point to a March end date. A lapse is the main alternative (~22%, slightly below Kalshi's 26%), given the unresolved Iran-war-restriction fight. The forecast is most sensitive to whether CR text with a March date appears and clears the House before Dec 11.
+
+## Resolution — 2026-12-13
+
+Resolved **December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)** (synced from the Metaculus API). The bot's forecast was 0.42 [0.32, 0.52]. Official spot peer score: -19.73.

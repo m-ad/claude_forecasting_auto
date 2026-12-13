@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T02:13:49Z -> 2026-12-01T05:13:49Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 0.24, IQR [-0.13, 0.82] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -60,3 +60,7 @@ A renewed burst (an M4+ aftershock in the days before 10 Dec) would push the mea
 **Date**: 2026-12-01
 **Forecast**: Median 0.24 quakes, IQR [-0.13, 0.82] (i.e. P(0) 68%, P(1) 22%, P(≥2) 10%)
 **Thesis**: The ComCat M2+ count fell from 52 on day 0 to 3 on day 1 and 0 since; Omori decay plus ~0.09/day background and the La Habra 2014 analogue (~0.4/day in week 2) give an expected ~0.35 events on 10 Dec. Most sensitive to a renewed burst from a late M4 aftershock.
+
+## Resolution — 2026-12-13
+
+Resolved **0.0** (synced from the Metaculus API). The bot's forecast was 0.24 [-0.13, 0.82]. Official spot peer score: +30.69.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T18:50:05Z -> 2026-11-30T21:50:05Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 3246, IQR [3229, 3264] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -95,3 +95,7 @@ The 5th percentile (about 11/day) and the 95th (about 19.5/day) cover every pace
 **Date**: 2026-11-30
 **Forecast**: Median 3246, IQR [3229, 3264]
 **Thesis**: The top report is 2026/3090 (received 28 Nov). Reports approved by 10 Dec will cover about 10.5 more days of submissions. November's pace was 13.5/day on average and 18/day in the last week, and neither 2024 nor 2025 slowed in early December, so I project about 15/day. The forecast is most sensitive to whether the late-November surge lasts.
+
+## Resolution — 2026-12-13
+
+Resolved **3229.0** (synced from the Metaculus API). The bot's forecast was 3246 [3229, 3264]. Official spot peer score: +22.49.

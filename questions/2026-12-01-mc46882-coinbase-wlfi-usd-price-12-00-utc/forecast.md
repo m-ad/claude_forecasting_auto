@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T09:47:13Z -> 2026-12-01T12:47:13Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 0.0126, IQR [0.0101, 0.0157] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -66,3 +66,7 @@ A random walk from the last price, $0.0132. WLFI is in a crash regime: −65% in
 **Date**: 2026-12-01
 **Forecast**: Median 0.0126 $, IQR [0.0101 $, 0.0157 $]
 **Thesis**: A random walk from Coinbase's $0.0132 print (10:00 UTC Dec 1), with crash-regime volatility (log σ ≈ 0.33 over 10 days) and a slight downward tilt for the persistent downtrend, the ongoing treasury selling and the $0.0085 AI Financial liquidation overhang. The forecast is most sensitive to whether $0.0085 breaks (a cascade) or crowded shorts get squeezed.
+
+## Resolution — 2026-12-13
+
+Resolved **0.00675** (synced from the Metaculus API). The bot's forecast was 0.0126 [0.0101, 0.0157]. Official spot peer score: -0.11.

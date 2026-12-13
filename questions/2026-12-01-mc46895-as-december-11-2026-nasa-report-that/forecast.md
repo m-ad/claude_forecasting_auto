@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T16:33:09Z -> 2026-12-01T19:33:09Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 10.0%, IQR [6.0%, 16.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -87,3 +87,7 @@ Net: about 10%. That is a little below the ~15% prior, because no news in two we
 **Date**: 2026-12-01
 **Forecast**: Median 10.0%, IQR [6.0%, 16.0%]
 **Thesis**: Voyager 1 has sent only a carrier since 14 Nov 2026. NASA's last update (18–19 Nov) gives no diagnosis and says it "may take weeks or longer", and the only comparable flight-data-subsystem fault (2023) took about 5 months to recover engineering data. A quick fix inside the remaining 10 days, about five command cycles, and its announcement are possible but unlikely; the forecast is most sensitive to whether a simple, transient cause has already been found.
+
+## Resolution — 2026-12-13
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 10.0% [6.0%, 16.0%]. Official spot peer score: -47.87.

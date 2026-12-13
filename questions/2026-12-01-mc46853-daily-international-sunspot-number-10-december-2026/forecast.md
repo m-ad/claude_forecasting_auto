@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T00:17:10Z -> 2026-12-01T03:17:10Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 67, IQR [48, 90] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -67,3 +67,7 @@ A large, complex region appearing at the east limb in 1–5 Dec (a mid-Nov regio
 **Date**: 2026-12-01
 **Forecast**: Median 67, IQR [48, 90]
 **Thesis**: Declining Cycle 25 with 2026 monthly means of 45–95 sets a prior near 70; late-Nov persistence (~50) and the SWPC 27-day outlook's flux of 110 on 10 Dec (recurrence of the mid-Nov active longitudes, which left decaying) roughly offset. Most sensitive to whether a mid-Nov region returns intact at the east limb in early December.
+
+## Resolution — 2026-12-13
+
+Resolved **69.0** (synced from the Metaculus API). The bot's forecast was 67 [48, 90]. Official spot peer score: +7.29.

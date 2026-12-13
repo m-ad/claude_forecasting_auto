@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T20:53:13Z -> 2026-12-01T23:53:13Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 18.0%, IQR [11.0%, 27.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ A dated trilateral or peace-signing event set for Miami during summit week, or P
 **Date**: 2026-12-01
 **Forecast**: Median 18.0%, IQR [11.0%, 27.0%]
 **Thesis**: No invitation has come after six weeks of "I would, no problem"; Trump is now at "we'll see" (29 Nov) and the guest list is small and personally controlled, so the status quo dominates a 10-day window. The upside is a last-minute, deal-driven invitation if the front-line ceasefire track (which Trump called "progress") produces a trilateral in Miami.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 18.0% [11.0%, 27.0%]. Official spot peer score: +11.38.

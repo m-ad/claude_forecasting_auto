@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T09:37:14Z -> 2026-12-01T12:37:14Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 13.0%, IQR [8.0%, 19.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -71,3 +71,7 @@ Net: about 13%.
 **Date**: 2026-12-01
 **Forecast**: Median 13.0%, IQR [8.0%, 19.0%]
 **Thesis**: To resolve YES, a dated round must be announced within 10 days and it must be four-way. Moscow says the next round is trilateral, with Europe's seat "not agreed" (Ushakov, 16 Nov), and as of 30 Nov says no timing is agreed (Peskov, Ryabkov). US and Kyiv pressure for a quadrilateral round, plus ~8-day announcement lead times, keep a modest chance. The forecast is most sensitive to whether the Kremlin accepts Europe for the very next round.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 13.0% [8.0%, 19.0%]. Official spot peer score: +20.52.

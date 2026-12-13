@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T19:35:32Z -> 2026-11-30T22:35:32Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-11-30 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 11.96, IQR [11.84, 12.08] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -71,3 +71,7 @@ A fresh leg up like September's (parallel pulling away above 12.2) would push th
 **Date**: 2026-11-30
 **Forecast**: Median 11.96 Bs/USD, IQR [11.84, 12.08]
 **Thesis**: A random walk from the latest TCO of 11.90 (BCB, cut-off 27 Nov) over nine daily fixings, nudged up by an eight-session rising streak, a parallel rate ~1% above official and December dollar demand, and held back by expected IMF inflows and BCB smoothing. The result is most sensitive to whether a September-style surge toward 12.3–12.6 repeats.
+
+## Resolution — 2026-12-13
+
+Resolved **12.0** (synced from the Metaculus API). The bot's forecast was 11.96 [11.84, 12.08]. Official spot peer score: +13.72.

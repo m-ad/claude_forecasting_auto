@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T12:00:49Z -> 2026-12-01T15:00:49Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 50.0%, IQR [38.0%, 62.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -87,3 +87,7 @@ The extra day relative to the 10 Dec sibling question is worth roughly +5 pp.
 **Date**: 2026-12-01
 **Forecast**: Median 50.0%, IQR [38.0%, 62.0%]
 **Thesis**: The court will probably grant priming in some form: cash runs out in early December, liquidation is far worse for the noteholders, the committee supports the order, and the judge already approved the final DIP over their objections. But YES needs the order entered within three days of a contested evidentiary hearing (9–11 Dec), in a case whose hearings have slipped twice. That timing risk holds the forecast near a coin flip.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 50.0% [38.0%, 62.0%]. Official spot peer score: +38.59.

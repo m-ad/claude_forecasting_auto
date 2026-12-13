@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T23:41:44Z -> 2026-12-01T02:41:44Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 146, IQR [124, 175] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -93,3 +93,7 @@ I centre the median at about 145, slightly above the last-week mean, because the
 **Date**: 2026-12-01
 **Forecast**: Median 146 clashes, IQR [124, 175]
 **Thesis**: Daily General Staff counts fell from 200–250 in Sep–Oct to about 130–150 in late November (145 for 29 Nov; 93 partial for 30 Nov). The median sits near that recent level, with a long right tail for a frozen-ground winter push. A ceasefire before 10 Dec is unlikely (Moscow rejects a pause) and sits in the far left tail.
+
+## Resolution — 2026-12-13
+
+Resolved **110.0** (synced from the Metaculus API). The bot's forecast was 146 [124, 175]. Official spot peer score: +26.20.

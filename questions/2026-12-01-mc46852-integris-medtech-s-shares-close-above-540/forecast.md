@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T00:07:43Z -> 2026-12-01T03:07:43Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 32.0%, IQR [25.0%, 40.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -67,3 +67,7 @@ The subscription figures (4–8 Dec) and the GMP on 9–10 Dec matter most. Heav
 **Date**: 2026-12-01
 **Forecast**: Median 32.0%, IQR [25.0%, 40.0%]
 **Thesis**: ₹540 needs a +14.2% listing-day close, above the ~+10–12% the grey market implies (₹45 verified on ipoguru, ₹51–90 elsewhere). Mainboard GMPs run ~3 pp optimistic, and the closest stent-maker peer (Sahajanand) listed only +8% in Oct 2026. The forecast is most sensitive to the 4–8 Dec subscription and the GMP trend into listing.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 32.0% [25.0%, 40.0%]. Official spot peer score: +16.17.

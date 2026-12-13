@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-11-30T22:43:59Z -> 2026-12-01T01:43:59Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-11-30 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 136, IQR [127.5, 145] (v1, 2026-11-30) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ The reference class is a random walk from the last close, with volatility set by
 **Date**: 2026-11-30
 **Forecast**: Median 136.0, IQR [127.5, 145.0]
 **Thesis**: SPCX closed at $137.92 on Nov 30. I modelled a 9-session random walk at about 65% implied volatility, with fat tails for the possible Tesla merger announcement and a −1.5% drift for the Dec 8 lock-up of 798M shares (event-study base rate about −2%). The forecast is most sensitive to the merger terms and to how the unlocked shares are absorbed on Dec 9–11.
+
+## Resolution — 2026-12-13
+
+Resolved **144.8** (synced from the Metaculus API). The bot's forecast was 136 [127.5, 145]. Official spot peer score: +8.69.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T03:54:24Z -> 2026-12-01T06:54:24Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 45.0%, IQR [37.0%, 54.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -74,3 +74,7 @@ Subscription numbers by 4 Dec: QIB >50× and overall >20× would put this near 6
 **Date**: 2026-12-01
 **Forecast**: Median 45.0%, IQR [37.0%, 54.0%]
 **Thesis**: 2026 mainboard IPOs list above issue ~59% of the time, but Swara's grey market premium collapsed from ₹20 to ₹1.5–2 (+1–2%), and the closest recent low-demand debut (Mahanadi Coalfields) opened below issue and drifted lower over its first sessions. A strong November market only partly offsets this; the subscription figures due 2–4 December are the fact the outcome is most sensitive to.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 45.0% [37.0%, 54.0%]. Official spot peer score: -0.51.

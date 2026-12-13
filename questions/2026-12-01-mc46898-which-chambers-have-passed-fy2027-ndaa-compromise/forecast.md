@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T23:03:45Z -> 2026-12-02T02:03:45Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-02 / 2026-12-12 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 50.0%, IQR [40.0%, 60.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -67,3 +67,7 @@ Overall: about 47 % that the House passes by Dec 11, and Senate-first is a small
 **Date**: 2026-12-01
 **Forecast**: Median 50.0% (Neither chamber has passed FY2027 NDAA compromise text), IQR [40.0%, 60.0%]
 **Thesis**: No compromise text exists as of Dec 1. Wicker calls end-of-week text realistic, but the House would have to vote Dec 8–11 alongside the stopgap fight, and the Senate normally follows about a week later (ndaa.ai, Roll Call, Senate floor logs). Probabilities: Neither 50 %, House only 34 %, Both 13 % (mainly if the NDAA rides on the stopgap), Senate only 3 %. The forecast is most sensitive to whether text lands by Dec 6.
+
+## Resolution — 2026-12-13
+
+Resolved **Neither chamber has passed FY2027 NDAA compromise text** (synced from the Metaculus API). The bot's forecast was 0.5 [0.4, 0.6]. Official spot peer score: +16.02.

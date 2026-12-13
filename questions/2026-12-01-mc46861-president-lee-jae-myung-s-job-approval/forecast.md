@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-01T02:35:05Z -> 2026-12-01T05:35:05Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-01 / 2026-12-01 / 2026-12-11 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 22.0%, IQR [16.0%, 29.0%] (v1, 2026-12-01) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ A Dec 1wk Gallup (Dec 4) reading of 42+ would move this to ~50%; a 39 or lower t
 **Date**: 2026-12-01
 **Forecast**: Median 22.0%, IQR [16.0%, 29.0%]
 **Thesis**: Gallup Korea has printed 37–41% for ~12 straight weeks (latest 41%, band mean ~40) with no reading at 42+ since August; a printed 42 two reports ahead needs a ~1 pp break above the band, and the unpopular push to impeach Chief Justice Cho during the Dec 8–10 fieldwork is a mild drag. Most sensitive to the Dec 4 Gallup reading.
+
+## Resolution — 2026-12-13
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 22.0% [16.0%, 29.0%]. Official spot peer score: +6.05.
