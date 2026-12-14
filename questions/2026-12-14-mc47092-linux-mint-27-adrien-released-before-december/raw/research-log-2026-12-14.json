@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "fetch blog.linuxmint.com ?m=202612", "by": "main", "status": "done", "finding": "2026-12-14: December archive holds only Monthly News - November 2026 (11 Dec); no stable announcement"},
+  {"category": "resolution_source", "query": "Linux Mint 27 Adrien released", "by": "main", "status": "done", "finding": "not released as of 2026-12-14; beta 27 Nov; target Christmas, no day given"},
+  {"category": "resolution_source", "query": "fetch community.linuxmint.com/iso", "by": "main", "status": "done", "finding": "2026-12-14: new Mint 27 Cinnamon/MATE/Xfce builds dated 2026.12.14 'Being tested' (stable candidates); beta builds 25 Nov approved"},
+  {"category": "news", "query": "Linux Mint 27 stable release date December 2026 delay", "by": "main", "status": "done", "finding": "no delay announcement; outlets say Christmas or early January"},
+  {"category": "markets", "query": "Polymarket OR Manifold \"Linux Mint 27\"", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "base_rate", "query": "Linux Mint 22.3 stable ISO tracker testing before release January 2026", "by": "main", "status": "done", "finding": "22.3 stable builds 2026-01-08 approved, release 11-13 Jan (3-5 days)"},
+  {"category": "news", "query": "Linux Mint 27 stable ISO images mirrors December 2026", "by": "main", "status": "done", "finding": "only beta ISOs on mirrors as of search"},
+  {"category": "base_rate", "query": "Linux Mint 20.1 Ulyssa beta stable release date Christmas slip January", "by": "main", "status": "done", "finding": "20.1 targeted before Christmas, beta 16 Dec 2020, stable 6-8 Jan 2021: slipped"},
+  {"category": "disconfirmation", "query": "Linux Mint 27 beta critical bugs regression December 2026", "by": "main", "status": "done", "finding": "tester reports (installer, Wayland, monitor rotation crash); no blocker publicly flagged", "tests": "that the 14 Dec stable-candidate builds are approved and released within ~3-7 days as in 22.1/22.2/22.3"},
+  {"category": "base_rate", "query": "fetch community.linuxmint.com/iso/?page=1", "by": "main", "status": "done", "finding": "22.1 stable builds 2025-01-10 -> release 16 Jan (6d); 22.2 builds 2025-08-28 -> release 4 Sep (7d); 22.3 builds 2026-01-08 -> release 11 Jan (3d)"},
+  {"category": "other", "query": "fetch forums.linuxmint.com t=472516", "by": "main", "status": "done", "finding": "irrelevant (Aug 2026 22.3 respin)"},
+  {"category": "news", "query": "\"Linux Mint 27\" \"being tested\" stable", "by": "main", "status": "done", "finding": "nothing new; Christmas target"},
+  {"category": "base_rate", "query": "Linux Mint 22.1 Xia ISO tracker approved stable January 2025 release", "by": "main", "status": "done", "finding": "22.1 mirrors 14 Jan, blog 16 Jan 2025"},
+  {"category": "base_rate", "query": "Linux Mint 21.1 Vera released December 20 2022 ISO testing", "by": "main", "status": "done", "finding": "21.1 released 20 Dec 2022, Christmas target met"},
+  {"category": "disconfirmation", "query": "Linux Mint 27 release postponed January", "by": "main", "status": "done", "finding": "no postponement announced", "tests": "that the release is not deferred past Christmas holidays as 22.3 was"},
+  {"category": "base_rate", "query": "Linux Mint 22.3 Zena release delay later than we anticipated", "by": "main", "status": "done", "finding": "22.3 slipped past Christmas partly due to holidays, beta was only 20 Dec"},
+  {"category": "news", "query": "Linux Mint 27 news this week", "by": "main", "status": "done", "finding": "nothing after 11 Dec monthly news"},
+  {"category": "base_rate", "query": "Linux Mint 22.2 Zara ISO rejected stable release September 2025 tracker", "by": "main", "status": "done", "finding": "no stable-stage rejection reported"},
+  {"category": "markets", "query": "Kalshi OR Metaculus Linux Mint release date prediction", "by": "main", "status": "done", "finding": "none found"}
+],
+ "adjustments": [
+  {"event": "Mint 27 stable-candidate ISO builds dated 2026-12-14 appear on ISO tracker 'Being tested'", "date": "2026-12-14", "effect": "+25 pp (from ~55% beta-gap base rate to ~80%)", "sources": [2, 5]}
+]}
