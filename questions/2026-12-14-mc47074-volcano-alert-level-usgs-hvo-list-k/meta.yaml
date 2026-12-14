@@ -1,0 +1,51 @@
+slug: 2026-12-14-mc47074-volcano-alert-level-usgs-hvo-list-k
+title: What volcano alert level will USGS HVO list for Kīlauea in the daily update issued on December
+  25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47074/
+post_id: 47074
+question_id: 47325
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T04:04:12Z'
+  closes: '2026-12-14T07:04:12Z'
+  submitted: '2026-12-14T04:14:22+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      NORMAL: 0.01
+      ADVISORY: 0.78
+      WATCH: 0.195
+      WARNING: 0.015
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.78
+  iqr:
+  - 0.7
+  - 0.85
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

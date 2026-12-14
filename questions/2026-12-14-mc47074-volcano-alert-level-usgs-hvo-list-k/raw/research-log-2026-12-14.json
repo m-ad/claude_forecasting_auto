@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch usgs.gov/volcanoes/kilauea/volcano-updates", "by": "main", "status": "done", "finding": "Dec 13 2026 9:27 HST update: WATCH/ORANGE; ep58 precursors since Dec 8; ep58 likely Dec 13-15; no ep59 forecast"},
+  {"category": "resolution_source", "query": "WebFetch volcanoes.usgs.gov/hans-public/volcano/hi3", "by": "main", "status": "done", "finding": "HTTP 403, fetch failed"},
+  {"category": "news", "query": "Kilauea episode 58 lava fountain December 2026", "by": "main", "status": "done", "finding": "WATCH raised Dec 8 on precursory overflows; windows slipped Dec 9-10 -> 10-12 -> 13-15"},
+  {"category": "base_rate", "query": "Kilauea episode intervals 2026 days between episodes", "by": "main", "status": "done", "finding": "median pause ~10 d over 53 pauses (range 16 h to 30 d); recent 18-19 d; ~53 d before ep55"},
+  {"category": "markets", "query": "Kilauea alert level Polymarket OR Kalshi OR Manifold", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "base_rate", "query": "Kilauea alert level raised watch episode 57 November 2026 precursory overflows", "by": "main", "status": "done", "finding": "WATCH Nov 22 01:21 HST, ep57 fountain Nov 23 00:15-06:00, lowered to ADVISORY Nov 23 ~06:04; precursors began ~15 d after ep56"},
+  {"category": "news", "query": "Kilauea episode 58 begins fountaining December 14 2026", "by": "main", "status": "done", "finding": "no onset report through Dec 11-13; 'protracted lead-up' per HVO Dec 11"},
+  {"category": "base_rate", "query": "Kilauea episode 56 November 5 2026 alert level watch raised", "by": "main", "status": "done", "finding": "WATCH Nov 2 11:43 HST (~16 d after ep55), fountain Nov 5, lowered Nov 6 14:50 HST"},
+  {"category": "disconfirmation", "query": "Kilauea episode 55 October 2026 alert watch raised precursory overflows date", "by": "main", "status": "done", "finding": "ep55 precursors began Sep 7; WATCH persisted >5 weeks (still WATCH Oct 2) until fountaining Oct 17 -> protracted-stall scenario is real", "tests": "that episode 58 fountains within days and the level returns to ADVISORY well before Dec 25 (i.e. WATCH is not still in force from a stalled ep58 lead-up)"},
+  {"category": "news", "query": "Kilauea protracted lead-up episode 58 December 13 2026 update", "by": "main", "status": "done", "finding": "Dec 13: renewed overflow, steady inflation, >60 N-vent and 11 SW-vent overflows; ep58 likely Dec 13-15"},
+  {"category": "news", "query": "Kilauea episode 58 lava fountain December 2026", "by": "scout-2", "status": "done", "finding": "ep58 not begun as of Dec 13"},
+  {"category": "resolution_source", "query": "HVO Kilauea update alert level WATCH episode 59 forecast", "by": "scout-2", "status": "done", "finding": "no ep59 forecast; inflation 17.0 of 18 urad recovered, ~0.7 urad/day"},
+  {"category": "news", "query": "Kīlauea episode 58 fountaining ends Halemaʻumaʻu HVO December 2026", "by": "scout-2", "status": "done", "finding": "nothing newer"},
+  {"category": "base_rate", "query": "Kilauea episode 56 date November 2026 lava fountain began interval since episode 55", "by": "scout-2", "status": "done", "finding": "ep54 Aug 25, ep55 Oct 17, ep56 Nov 5, ep57 Nov 23"},
+  {"category": "disconfirmation", "query": "strongest case for WATCH on Dec 25 (scout-2 tail brief)", "by": "scout-2", "status": "done", "finding": "WATCH on Dec 25 requires ep59 overflows within ~10-11 d of ep58 or ep58 slipping to ~Dec 20-25; no sign of WARNING/NORMAL", "tests": "that ADVISORY is modal on Dec 25"},
+  {"category": "news", "query": "Kilauea episode 58 lava fountain HVO", "by": "scout-1", "status": "done", "finding": "no onset reported; Dec 13 HVO page latest"},
+  {"category": "news", "query": "Kilauea episode 58 December 2026 fountaining watch", "by": "scout-1", "status": "done", "finding": "WATCH raised Dec 8 ~13:19 HST; windows slipped repeatedly"},
+  {"category": "base_rate", "query": "Kīlauea alert level raised to WATCH episode 56 OR 55 OR 54 lowered ADVISORY date", "by": "scout-1", "status": "done", "finding": "ep54 ended Aug 25 19:33 HST, ADVISORY 19:47; WATCH dropped within minutes of fountaining end"},
+  {"category": "news", "query": "Kilauea precursory activity episode 58 raised to WATCH December 8 HVO volcano activity notice", "by": "scout-1", "status": "done", "finding": "VAN Dec 8 23:19 UTC; SO2 2,500 t/d Dec 8"},
+  {"category": "disconfirmation", "query": "Kilauea episode 58 fountaining begins OR ends December 12 OR 13 2026", "by": "scout-1", "status": "done", "finding": "no report of ep58 fountaining", "tests": "that episode 58 has already occurred and the level was lowered"}
+],
+ "adjustments": [
+  {"event": "Episode 58 still in protracted precursory phase on Dec 13 (WATCH since Dec 8), forecast Dec 13-15", "date": "2026-12-13", "effect": "shifts ep59 precursor window to ~Dec 28-Jan 3, i.e. after Dec 25: WATCH from ep59 ~8%; adds ~9% for ep58 stalling past Dec 24 (ep55 precedent)", "sources": [1, 3, 6]}
+ ]}
