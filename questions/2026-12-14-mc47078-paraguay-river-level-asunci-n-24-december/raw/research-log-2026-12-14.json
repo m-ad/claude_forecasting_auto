@@ -1,0 +1,27 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch DMH vermascalendario Asunción 01-12-2026..31-12-2026", "by": "main", "status": "done", "finding": "Daily series 3.96 (1 Dec) ... 6.08 (11), 6.38 (12), 6.63 (13 Dec); +14..+30 cm/day, no slowdown"},
+  {"category": "resolution_source", "query": "río Paraguay Asunción nivel metros diciembre 2026", "by": "main", "status": "done", "finding": "nothing newer than DMH; mostly misdated old articles"},
+  {"category": "news", "query": "crecida río Paraguay Asunción pronóstico Navidad 2026", "by": "main", "status": "done", "finding": "no Christmas-specific projection found"},
+  {"category": "news", "query": "Paraguay River flood Asuncion December 2026", "by": "main", "status": "done", "finding": "Rio Times: 4.76 m on 4 Dec, 1.73 m on 18 Nov; mayor expects rise toward Christmas; Jan rain above normal"},
+  {"category": "resolution_source", "query": "río Paraguay Asunción 6,63 metros", "by": "main", "status": "done", "finding": "nothing relevant for Dec 2026"},
+  {"category": "consensus", "query": "Meteorología río Paraguay llegaría 8 metros Asunción diciembre", "by": "main", "status": "done", "finding": "Telesur 11 Dec: ANNP says 6.8 m (ANNP scale), >9 m possible in January if pace continues"},
+  {"category": "markets", "query": "Polymarket Kalshi Manifold Paraguay River level", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "base_rate", "query": "crecida diciembre 2015 río Paraguay Asunción subió centímetros por día 7 metros", "by": "main", "status": "done", "finding": "2015: ~6.24 m early Dec, >7 m mid-Dec, 7.82-7.88 m crest 26-31 Dec; slower rise than 2026"},
+  {"category": "news", "query": "río Paraguay Concepción Vallemí nivel récord crecida bajando", "by": "main", "status": "done", "finding": "Concepción record 8.66 m (May 1992, when Asunción reached 8.55); no December falling reports"},
+  {"category": "resolution_source", "query": "WebFetch DMH indexconvencional (all stations)", "by": "main", "status": "done", "finding": "13 Dec: Concepción 7.54 (+12), Vallemí 6.59 (+17), Isla Margarita 6.34 (+25), Fuerte Olimpo 6.04 (+12), Ladário 1.47 (11 Dec, Pantanal not in flood), Pilar 6.79 (+12), Paso de Patria 6.18 (+28)"},
+  {"category": "news", "query": "río Paraguay sigue subiendo Asunción 13 diciembre", "by": "main", "status": "done", "finding": "11 Dec reports: ~4,000 families affected, 20,000 possible"},
+  {"category": "consensus", "query": "río Paraguay pico crecida estabilización Asunción pronóstico DMH semana", "by": "main", "status": "done", "finding": "no current-week DMH forecast found"},
+  {"category": "upcoming_events", "query": "lluvias pronóstico Paraguay norte Chaco diciembre 2026 alerta", "by": "main", "status": "done", "finding": "11 Dec storm alerts 9 depts; cold front; rain forecast until ~16 Dec"},
+  {"category": "other", "query": "nível rio Paraguai Ladário dezembro 2026", "by": "main", "status": "done", "finding": "no Dec bulletin; Ladário alert 4.00 m vs 1.47 m now -> Pantanal not flooding, wave is mid-basin driven"},
+  {"category": "disconfirmation", "query": "río Paraguay Asunción crecida se frena desacelera repunte diciembre 2026", "by": "main", "status": "done", "finding": "no report of slowing/crest; nothing current", "tests": "that the rise continues (decaying) to ~7.7 m by 24 Dec rather than cresting near 6.8-7.2 m because the wave is a flashy mid-basin pulse with no Pantanal support"},
+  {"category": "news", "query": "WebFetch Telesur 11 Dec article", "by": "main", "status": "done", "finding": "ANNP gauge 6.8 m on 11 Dec (+21 cm), rain to Wednesday could push higher"},
+  {"category": "consensus", "query": "Jorge Sánchez hidrología río Paraguay 7,88 metros proyección", "by": "main", "status": "done", "finding": "could not verify the DMH 7.88-8 m projection from search; only question text"},
+  {"category": "news", "query": "Rio Times Paraguay River Asuncion flood level December", "by": "main", "status": "done", "finding": "2015 crest 7.82-7.88 late Dec; Rio Times Dec 2026 (AI newsroom) mayor expects rise toward Christmas"},
+  {"category": "news", "query": "Pilar río Paraguay nivel diciembre 2026", "by": "main", "status": "skipped", "finding": "covered by DMH station index"},
+  {"category": "news", "query": "ANNP río Paraguay Asunción 7 metros", "by": "main", "status": "skipped", "finding": "covered by Telesur fetch"}
+],
+ "adjustments": [
+  {"event": "Asunción rise accelerating to +25..30 cm/day on 12-13 Dec, above DMH 7-Dec bulletin path", "date": "2026-12-13", "effect": "median from ~7.4 (rate-decay extrapolation of 11-Dec state) to ~7.7 m", "sources": [1, 2]},
+  {"event": "Upstream (Concepción 7.54, Vallemí, Isla Margarita) still rising on 13 Dec; Paraná backwater rising at Pilar/Paso de Patria", "date": "2026-12-13", "effect": "+0.1 m on median, thinner lower tail", "sources": [2]},
+  {"event": "Pantanal (Ladário 1.47 m) not in flood: pulse is mid-basin rainfall, likely to crest within weeks rather than sustain", "date": "2026-12-11", "effect": "-0.1 m on median, wider lower tail", "sources": [2, 5]}
+]}
