@@ -1,0 +1,26 @@
+{"searches": [
+  {"category": "resolution_source", "query": "stat.go.jp sokuhou kubu.pdf (pdf_text.py fetch, Nov 2026 release)", "by": "main", "status": "done", "finding": "Core index Nov2025 101.1, Dec2025 100.8 (NSA -0.3% m/m), Nov2026 103.9, y/y 2.9; SA m/m Dec2025 core 0.0, core-core 0.1"},
+  {"category": "base_rate", "query": "東京都区部 消費者物価指数 2025年12月 生鮮食品を除く総合 2.3% 前月比 ガソリン 電気代", "by": "main", "status": "done", "finding": "Dec 2025 core 2.3% (from 2.8): energy -3.4% y/y on gasoline subsidy expansion ahead of tax abolition and electricity base effect"},
+  {"category": "news", "query": "Tokyo core CPI November 2026 2.9% energy electricity", "by": "main", "status": "done", "finding": "Nov 2026 core 2.9 vs 3.0 consensus; energy +9.5% y/y after summer subsidy ended; core-core 2.5"},
+  {"category": "news", "query": "電気料金 2026年12月 燃料費調整 東京電力 都市ガス 東京ガス 12月分", "by": "scout-1", "status": "done", "finding": "TEPCO Dec 2026 bill FCA -4.65 yen/kWh, +0.68 vs Nov; model bill ~+1.9%"},
+  {"category": "news", "query": "ガソリン価格 全国平均 2026年12月 資源エネルギー庁", "by": "scout-1", "status": "done", "finding": "24 Nov 169.90 yen; subsidy reference price raised 172 (3 Dec), 174 (10 Dec), 175 (17 Dec)"},
+  {"category": "schedule", "query": "帝国データバンク 値上げ 12月 2026 品目", "by": "scout-1", "status": "done", "finding": "Nov 2026 1,477 item hikes; Dec count not found"},
+  {"category": "base_rate", "query": "東京都区部 消費者物価 2025年12月 中旬速報 電気代 都市ガス ガソリン 前月比", "by": "scout-1", "status": "done", "finding": "Dec 2025 elec+gas contribution -0.16 vs +0.14 in Nov 2025; gasoline -6.4% y/y vs -0.6%"},
+  {"category": "consensus", "query": "東京都区部 消費者物価 12月 予測 コアCPI 2026", "by": "scout-2", "status": "done", "finding": "no December consensus found yet"},
+  {"category": "consensus", "query": "全国消費者物価 11月 2026 コア 見通し 第一生命経済研究所 12月", "by": "scout-2", "status": "done", "finding": "DLRI ex-special-factors measure 3.2% Oct and Nov"},
+  {"category": "disconfirmation", "query": "Tokyo core CPI November 2026 forecast December energy subsidies gasoline", "by": "scout-2", "status": "done", "finding": "winter subsidy restarts with December usage (lands in Jan 2027 CPI per question text); no December-CPI downside policy found", "tests": "assumption that December 2026 y/y rises vs November because the Dec 2025 base was soft (core fell 0.5pt Nov->Dec 2025) and no new subsidy hits the Dec 2026 index"},
+  {"category": "consensus", "query": "ニッセイ基礎研究所 消費者物価 2026年11月 東京都区部 先行き", "by": "scout-2", "status": "done", "finding": "NLI: national core to reach 3% in December"},
+  {"category": "news", "query": "東京ガス 2026年12月検針分 ガス料金 原料費調整 値上がり", "by": "main", "status": "done", "finding": "Tokyo Gas Dec bill +7.66 yen/m3, standard home 6,488 -> 6,718 yen (+3.5%)"},
+  {"category": "markets", "query": "Kalshi Japan CPI December 2026", "by": "main", "status": "done", "finding": "none found (only US CPI and USD/JPY markets)"},
+  {"category": "news", "query": "ガソリン 全国平均 12月 2026 店頭価格 週次 上昇", "by": "main", "status": "done", "finding": "7 Dec national average 171.8 yen, +1.8 w/w; heading to 174-175"},
+  {"category": "consensus", "query": "消費者物価 見通し 2026年12月 コアCPI 3%台 エネルギー 補助金終了 予測 都区部", "by": "main", "status": "done", "finding": "Daiwa: Tokyo Dec core likely above 3%; NLI national core 3%+ in Dec"},
+  {"category": "disconfirmation", "query": "Tokyo CPI December 2026 inflation expected to slow", "by": "main", "status": "done", "finding": "no slowdown forecast found; Nov core-core miss (2.5 vs 2.7) is the main soft signal", "tests": "assumption that December 2026 y/y rises vs November because the Dec 2025 base was soft"},
+  {"category": "consensus", "query": "大和総研 東京都区部 2026年11月 消費者物価 12月分 コア 3％を上回る", "by": "main", "status": "done", "finding": "confirms Daiwa view: Dec Tokyo core likely >3%; elec+gas y/y 2.6 -> 10.8 in Nov"},
+  {"category": "upcoming_events", "query": "national CPI November 2026 Japan release December 18", "by": "main", "status": "skipped", "finding": ""},
+  {"category": "other", "query": "円相場 2026年12月 輸入物価", "by": "scout-2", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Dec 2025 base: core NSA index fell 0.3% m/m (gasoline subsidy expansion), so an ordinary Dec 2026 month lifts y/y", "date": "2025-12-26", "effect": "+0.2 on the median vs Nov's 2.9", "sources": [1, 2]},
+  {"event": "December 2026 bills: TEPCO FCA +0.68 yen/kWh, Tokyo Gas +3.5%, gasoline subsidy phase-down (+~2 yen/L)", "date": "2026-10-29", "effect": "+0.1 on the median", "sources": [3, 4, 5]},
+  {"event": "Nov 2026 core-core undershoot (2.5 vs 2.7 expected), recent prints below consensus", "date": "2026-11-27", "effect": "-0.1 on the median", "sources": [1, 6]}
+]}
