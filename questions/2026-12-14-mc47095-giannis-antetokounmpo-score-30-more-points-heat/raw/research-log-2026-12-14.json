@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "news", "query": "Giannis Antetokounmpo Heat December 2026", "by": "main", "status": "done", "finding": "Missed Dec 7 (toe); 21 pts in 27 min Dec 10 (blowout); 23 pts/16 reb vs Knicks Dec 12; ~27.9 ppg"},
+  {"category": "markets", "query": "Giannis Antetokounmpo points prop Heat Celtics Christmas odds", "by": "main", "status": "done", "finding": "No Christmas prop yet; Dimers Dec 7 over 29.5 at 46c, generic line ~28.9"},
+  {"category": "base_rate", "query": "Giannis Antetokounmpo career vs Celtics points average", "by": "main", "status": "done", "finding": "Stathead: 23.1 ppg in 39 regular-season games vs BOS; 29.4 in 19 playoff games"},
+  {"category": "resolution_source", "query": "Giannis Antetokounmpo game log 2026-27 Heat 30 points", "by": "main", "status": "done", "finding": "30+ games found: 35 (Oct21), 31 (Oct30), 30 (Nov2), 30 (Nov10), 34 (Nov14), 36 (Nov29) - at least 6 of ~22"},
+  {"category": "upcoming_events", "query": "Heat Celtics December 25 2026 Christmas preview", "by": "main", "status": "done", "finding": "Early line BOS -5.5, total 228.5 (lowest of day)"},
+  {"category": "base_rate", "query": "Celtics defense 2026-27 defensive rating December", "by": "main", "status": "done", "finding": "BOS 2nd in DRtg 105.7 (Dec 9), 102.7 ppg allowed"},
+  {"category": "base_rate", "query": "Giannis Antetokounmpo Christmas Day career stats", "by": "main", "status": "done", "finding": "6 Christmas games, 26.3 ppg; 36 vs BOS in 2021"},
+  {"category": "news", "query": "Giannis Antetokounmpo Heat minutes load management back-to-back", "by": "main", "status": "done", "finding": "~32 min/game; 25 min on a B2B in Oct"},
+  {"category": "resolution_source", "query": "Heat vs Celtics November 2026 Giannis points", "by": "main", "status": "done", "finding": "No earlier 2026-27 MIA-BOS meeting; ESPN lists him at 28.4 ppg"},
+  {"category": "news", "query": "Giannis Antetokounmpo toe soreness update Heat", "by": "main", "status": "done", "finding": "Still on injury report (left toe) but available Dec 14 vs CHI"},
+  {"category": "news", "query": "Giannis Antetokounmpo scored 36 points Heat 2026", "by": "main", "status": "done", "finding": "36 off bench at CLE Nov 29 despite Achilles discomfort"},
+  {"category": "markets", "query": "Kalshi Polymarket Giannis points Heat", "by": "main", "status": "done", "finding": "Polymarket 30+ vs Knicks Dec 12 at 43%; Kalshi 25+ 67%; opener 30+ at 45c"},
+  {"category": "base_rate", "query": "NBA star scoring variance single game standard deviation 28 ppg", "by": "main", "status": "done", "finding": "28+ ppg scorers have game SD 8.4-11.3"},
+  {"category": "news", "query": "Giannis Antetokounmpo Bulls December 14 2026", "by": "main", "status": "done", "finding": "Available tonight at CHI; projection ~27 pts"},
+  {"category": "disconfirmation", "query": "Giannis Antetokounmpo Achilles soreness Heat November 2026", "by": "main", "status": "done", "finding": "He dismissed Achilles concern; no missed games from it; supports high availability", "tests": "assumption that ~10% non-appearance risk plus Boston's elite defense trims his P(30+) below his market baseline of ~43-46%"}
+],
+ "adjustments": [
+  {"event": "Opponent Boston is a top-2 defense and road favourite; his career regular-season avg vs BOS is 23.1", "date": "2026-12-09", "effect": "-5 pp", "sources": [3, 4, 5]},
+  {"event": "Recurring left toe soreness (missed Dec 7, still on injury report)", "date": "2026-12-07", "effect": "-4 pp", "sources": [1, 6]}
+ ]}
