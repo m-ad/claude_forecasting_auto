@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england", "by": "main", "status": "done", "finding": "England Total 24 (0 H5N5, 24 H5N1), last updated 12 Dec 2026; sixth Driffield premises AIV2026/46 confirmed 12 Dec"},
+  {"category": "news", "query": "bird flu confirmed England December 2026 premises", "by": "main", "status": "done", "finding": "Dec cases: 8 Dec Driffield 4, 9 Dec Little Waltham + Northallerton 2, 11 Dec Driffield 5 + Billinghay"},
+  {"category": "news", "query": "avian influenza H5N1 confirmed near Driffield December 2026", "by": "main", "status": "done", "finding": "Driffield cluster: 20 Nov, 29 Nov x2, 8 Dec, 11 Dec (+12 Dec per situation page)"},
+  {"category": "news", "query": "bird flu confirmed 13 December 2026 England poultry", "by": "main", "status": "done", "finding": "nothing found for 13 Dec"},
+  {"category": "markets", "query": "Polymarket OR Manifold UK bird flu cases December 2026", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "base_rate", "query": "England avian influenza cases December 2025 number confirmed season 2025-26 pace", "by": "main", "status": "done", "finding": "2025-26: UK 58 early Dec -> 80 end Dec; England ~56 mid-Dec -> 65 end Dec"},
+  {"category": "news", "query": "BFREPA bird flu slowest season Europe December 2026", "by": "main", "status": "done", "finding": "Reuters: slowest European season since 2020; 51 EU+UK farm outbreaks by 23 Nov vs 330 a year earlier"},
+  {"category": "consensus", "query": "Defra outbreak assessment HPAI Great Britain December 2026 wild birds risk", "by": "main", "status": "done", "finding": "12 Nov 2026: wild bird risk VERY HIGH"},
+  {"category": "disconfirmation", "query": "bird flu cases slowing England December 2026 housing order effect", "by": "main", "status": "done", "finding": "no evidence of slowdown after housing order; 12 cases by 23 Nov", "tests": "assumption that the ~0.55/day confirmation rate of the last 3-4 weeks persists through 24 Dec (no sharp slowdown from housing order / Christmas)"},
+  {"category": "resolution_source", "query": "\"sixth premises near Driffield\" bird flu", "by": "main", "status": "done", "finding": "search index lags; situation page already lists it (12 Dec)"},
+  {"category": "resolution_source", "query": "AIV2026/46 bird flu", "by": "main", "status": "done", "finding": "case page not indexed yet"},
+  {"category": "base_rate", "query": "England bird flu cases December 2024 Christmas number confirmed 2024-25 season", "by": "main", "status": "done", "finding": "2024-25: 6 H5N1 mid-Dec -> 11 by ~25 Dec -> 15 late Dec (about +5 in ~10 days)"},
+  {"category": "news", "query": "bird flu England cases surge risk Christmas turkeys December 2026 news", "by": "main", "status": "done", "finding": "ongoing outbreaks, no surge narrative"},
+  {"category": "markets", "query": "Kalshi bird flu market UK", "by": "main", "status": "done", "finding": "no UK market; only US human-case markets"},
+  {"category": "disconfirmation", "query": "H5N5 England poultry confirmed December 2026", "by": "main", "status": "done", "finding": "no England H5N5 poultry case yet; upside risk only", "tests": "no new strain-driven acceleration"}
+],
+ "adjustments": [
+  {"event": "Sixth Driffield premises confirmed 12 Dec (count 24, above the question's 23)", "date": "2026-12-12", "effect": "+1 on starting count", "sources": [1]},
+  {"event": "Active clusters (Driffield x6, Northallerton x2) generating linked cases", "date": "2026-12-12", "effect": "keep recent rate ~0.55/day rather than season-average 0.45/day", "sources": [1, 2]}
+ ]}
