@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "ogimet MPTO METAR December 2026", "by": "main", "status": "done", "finding": "no Ogimet result indexed; direct Ogimet fetch returned an empty page; used IEM daily MPTO summary instead (Dec 1-13 2026 METAR maxima 30,30,32,33,32,29,31,33,34,33,33,33,34 C)"},
+  {"category": "resolution_source", "query": "MPTO METAR Tocumen latest", "by": "main", "status": "done", "finding": "only stale METARs (June 2026) indexed; nothing new"},
+  {"category": "resolution_source", "query": "IMHPA Tocumen temperatura máxima diciembre 2026", "by": "main", "status": "done", "finding": "no Dec 2026 station table found; IMHPA Dec25-Mar26 outlook gave +~1 C on max temps"},
+  {"category": "news", "query": "Panamá calor temperaturas diciembre 2026", "by": "main", "status": "done", "finding": "early Dec 2026 IMHPA daily forecasts: heat up to 34-35 C in central provinces, scattered Pacific showers (Dec 4, Dec 10)"},
+  {"category": "news", "query": "IMHPA pronóstico estación seca 2026 El Niño", "by": "main", "status": "done", "finding": "IMHPA (Nov 2026): Dec 2026-Mar 2027 Pacific slope dry season with below-normal rain, above-normal temperatures"},
+  {"category": "news", "query": "Panama weather forecast late December 2026", "by": "main", "status": "skipped", "finding": ""},
+  {"category": "news", "query": "Panama City 14 day forecast December 24 2026", "by": "main", "status": "done", "finding": "no usable day-specific forecast for Dec 24"},
+  {"category": "news", "query": "Panamá lluvias aguaceros pronóstico semana 14 diciembre 2026 IMHPA", "by": "main", "status": "done", "finding": "latest daily forecasts Dec 6-10: showers/storms some regions; nothing for week of Dec 14"},
+  {"category": "news", "query": "clima Panamá 13 diciembre 2026 IMHPA pronóstico", "by": "main", "status": "done", "finding": "IMHPA expected unstable conditions with a convergence zone around 13 Dec (snippet)"},
+  {"category": "markets", "query": "Polymarket Kalshi Panama temperature market", "by": "main", "status": "done", "finding": "Polymarket runs Panama City daily-high markets but on Marcos A. Gelabert (MPMG), not MPTO; no Dec 24 price found; no Kalshi market"},
+  {"category": "base_rate", "query": "Tocumen December daily maximum temperature climatology", "by": "main", "status": "done", "finding": "aggregator climatologies conflict; question text: Dec daily max avg ~30-31 C (0.1 C), most days 28.5-33.5"},
+  {"category": "base_rate", "query": "Tocumen December 2025 weather history maximum temperature", "by": "main", "status": "done", "finding": "nothing direct; IEM fetch: Dec 2025 METAR maxima mostly 30-32 C, 24 Dec 2025 = 31 C; Dec 2024 late-month 26-34, 24 Dec 2024 = 32 C"},
+  {"category": "base_rate", "query": "Tocumen December 2023 El Niño temperatures record Panama", "by": "main", "status": "done", "finding": "context only (early dry season 2023); IEM fetch: Dec 15-31 2023 maxima 30-33 C, 24 Dec 2023 = 33 C"},
+  {"category": "consensus", "query": "Tocumen weather forecast 10 day December 2026", "by": "main", "status": "done", "finding": "no dated current forecast retrievable"},
+  {"category": "upcoming_events", "query": "Panamá frente frío vientos alisios diciembre 2026", "by": "main", "status": "done", "finding": "Sinaproc strong-wind / rough-sea notice to 10 Dec 2026 (trade-wind surge); no cold-front notice for late Dec"},
+  {"category": "disconfirmation", "query": "Panamá lluvias tormentas diciembre 2026 aviso de prevención", "by": "main", "status": "done", "finding": "no December 2026 rain/storm alert found; latest early Nov 2026", "tests": "assumption that the warm/dry December anomaly (~+1 C over climatology) persists to 24 Dec rather than a rainy/cloudy spell or trade-wind surge suppressing maxima to 30-31 C"},
+  {"category": "disconfirmation", "query": "ENSO update December 2026 El Niño strength", "by": "main", "status": "done", "finding": "CPC Dec 10 2026: very strong El Niño (96%), peaking Dec-Jan; WMO: persists through JFM 2027", "tests": "assumption that El Niño warm/dry conditions are active and persisting"}
+],
+ "adjustments": [
+  {"event": "December 2026 running warm at MPTO (METAR maxima 33-34 C on most days since Dec 8; very strong El Niño, IMHPA dry/warm outlook)", "date": "2026-12-13", "effect": "+1 C on the median vs climatological ~31 C", "sources": [1, 2, 3, 4]},
+  {"event": "Late-December climatological cooling/trade-wind surges seen in prior years (2023: early-Dec 33 -> late-Dec 31-32)", "date": "2023-12-31", "effect": "-0.5 C on the median vs persistence of ~33 C", "sources": [1]}
+]}

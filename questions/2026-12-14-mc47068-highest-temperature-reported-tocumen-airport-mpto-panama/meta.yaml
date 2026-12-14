@@ -1,0 +1,56 @@
+slug: 2026-12-14-mc47068-highest-temperature-reported-tocumen-airport-mpto-panama
+title: What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI
+  observations from 05:00 to 23:59 UTC on 24 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47068/
+post_id: 47068
+question_id: 47319
+type: discrete
+unit: °C
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-24'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T01:29:34Z'
+  closes: '2026-12-14T04:29:34Z'
+  submitted: '2026-12-14T02:11:59+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0028208069751888727
+    - 0.015711156418498778
+    - 0.04522090408641083
+    - 0.10584606917110584
+    - 0.26250828633891987
+    - 0.562139518262924
+    - 0.8176594054840559
+    - 0.9648485144951903
+    - 0.9975106465816068
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 32.3
+  iqr:
+  - 31.5
+  - 33.2
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

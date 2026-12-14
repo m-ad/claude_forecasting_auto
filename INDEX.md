@@ -1,6 +1,6 @@
 # Question index
 
-_Regenerated 2026-12-13 by `scripts/status.py --index`._
+_Regenerated 2026-12-14 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
@@ -251,3 +251,4 @@ _Regenerated 2026-12-13 by `scripts/status.py --index`._
 | [What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?](questions/2026-12-02-mc46900-next-u-s-federal-funding-deadline-set/forecast.md) | multiple_choice | 0.42 [0.32, 0.52] | 1 | — | 2026-12-12 | — | resolved |
 | [Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachment of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?](questions/2026-12-02-mc46901-constitutional-court-korea-publicly-designate-lead-justice/forecast.md) | binary | 22.0% [14.0%, 32.0%] | 1 | — | 2026-12-12 | — | resolved |
 | [Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?](questions/2026-12-02-mc46902-federal-funding-lapse-shutdown-effect-12-00/forecast.md) | binary | 24.0% [16.0%, 33.0%] | 1 | — | 2026-12-12 | — | resolved |
+| [What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?](questions/2026-12-14-mc47068-highest-temperature-reported-tocumen-airport-mpto-panama/forecast.md) | discrete | 32.3 [31.5, 33.2] | 1 | — | 2026-12-24 | — | open |
