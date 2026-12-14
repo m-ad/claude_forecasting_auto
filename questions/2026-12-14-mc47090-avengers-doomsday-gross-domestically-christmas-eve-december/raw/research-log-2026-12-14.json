@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Avengers Doomsday opening weekend projection box office", "by": "main", "status": "done", "finding": "Tracking spread $260M (Collider/GBO) to $410M; BoxOfficePro $370-400M (Nov 27); Sacnilk ~$400M"},
+  {"category": "news", "query": "Avengers Doomsday previews Thursday tracking Deadline December 2026", "by": "main", "status": "done", "finding": "No Deadline preview number found; some theaters list Thu Dec 17 shows"},
+  {"category": "base_rate", "query": "Spider-Man Brand New Day daily box office first week Monday Tuesday Wednesday Thursday", "by": "main", "status": "done", "finding": "BND OW $360M (Fri $169.8M incl previews), Tue $42M, Wed $33M, first week $510.1M => Mon-Thu ~$150M; Thu ~$28M (~0.078x OW)"},
+  {"category": "markets", "query": "Kalshi Avengers Doomsday opening weekend market odds", "by": "main", "status": "done", "finding": "No Kalshi OW market; Manifold >$375M ~81% (undated); Polymarket biggest 2026 opening 75-81%"},
+  {"category": "base_rate", "query": "Christmas Eve box office record single day December 24 highest gross", "by": "main", "status": "done", "finding": "TFA Christmas Eve record $27.59M (Numbers)/27.4M (BOM); Rogue One ~$15M (2016, Sat); Fire and Ash $10.7M (2025)"},
+  {"category": "disconfirmation", "query": "Avengers Doomsday frontloaded fans weekday holds concerns Christmas", "by": "main", "status": "done", "finding": "Nothing on weekday holds; BoxOfficeTheory $375-424M; >70% presales Infinity Vision premium format", "tests": "Christmas Eve / opening-weekend ratio well below TFA's 0.11 (I use ~0.085) because Doomsday is more fan-frontloaded"},
+  {"category": "news", "query": "Box Office Pro Avengers Doomsday tracking update December 11 2026", "by": "main", "status": "done", "finding": "No Dec 11 update; latest BOP $370-400M (Nov 27); GBO $260-300M"},
+  {"category": "base_rate", "query": "Rise of Skywalker Christmas Eve 2019 box office gross December 24", "by": "main", "status": "done", "finding": "RoS Tue Dec 24 2019 (day 5) $20.27M, Mon $29.3M, OW $177.4M => 0.114x OW"},
+  {"category": "base_rate", "query": "Spider-Man No Way Home Christmas Eve 2021 Friday gross", "by": "main", "status": "done", "finding": "NWH Fri Dec 24 2021 (day 8) $19.65M vs OW $260M => 0.076x"},
+  {"category": "news", "query": "Avengers: Doomsday opening weekend box office tracking", "by": "scout-1", "status": "done", "finding": "BOP $370-400M, BOT $375-424M, NRG $270M+, Collider $260-300M"},
+  {"category": "news", "query": "Avengers Doomsday presales Fandango opening weekend projection December 2026", "by": "scout-1", "status": "done", "finding": "~Dec 11: WW presales >$400M; domestic presales >$100M unofficial"},
+  {"category": "markets", "query": "Avengers Doomsday opening weekend Kalshi OR Polymarket", "by": "scout-1", "status": "done", "finding": "Polymarket (via Decrypt, undated snapshot) $400M+ 95%, 360-400 4%; earlier snapshot ~66%"},
+  {"category": "base_rate", "query": "Spider-Man: Brand New Day box office daily grosses opening weekend Thursday previews (+ BOM date pages 2015-2025 Dec 23/24)", "by": "scout-2", "status": "done", "finding": "Dec24/OW: TFA .110, R1 .099, TLJ .080, RoS .114, NWH .076, AWoW .111, F&A .122; Dec24/Dec23 0.58-0.77; BND Thu day7 $28.2M (.078 OW)"},
+  {"category": "news", "query": "Avengers Doomsday first reactions reviews Rotten Tomatoes December 2026", "by": "main", "status": "done", "finding": "No RT score yet; test screenings/insiders positive (Apr, Oct 2026)"},
+  {"category": "upcoming_events", "query": "Dune Part Three opening weekend tracking December 18 2026", "by": "main", "status": "done", "finding": "Dune 3 tracking $75-125M same day, holds IMAX; competes for premium screens"}
+],
+ "adjustments": [
+  {"event": "Opening-weekend tracking and Polymarket point to ~$380-400M+ OW (vs TFA $248M)", "date": "2026-12-14", "effect": "scales TFA analog: median from 27.4 to ~43 before frontloading cut", "sources": [3, 4, 5]},
+  {"event": "Doomsday expected to be BND-style frontloaded (BND Thu day7 = 0.078x OW vs TFA 0.110x)", "date": "2026-08-06", "effect": "ratio 0.110 -> ~0.085, median ~33", "sources": [2, 6]}
+]}
