@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "pdf_text.py on ai_20261211.pdf (Number 1074)", "by": "main", "status": "done", "finding": "No 1074 (11 Dec 2026, covers 4-10 Dec): no new case of H5N1, H5N6, H5, H3N8, H7N4, H7N9, H9N2"},
+  {"category": "resolution_source", "query": "Avian Influenza Weekly Update Number 1074 December 2026 WPRO", "by": "main", "status": "done", "finding": "index lacks Dec 2026 issues; confirmed PDF naming pattern"},
+  {"category": "news", "query": "Cambodia H5N1 human case December 2026", "by": "main", "status": "done", "finding": "no Cambodian case since 27 Sep 2026 (6th of 2026)"},
+  {"category": "news", "query": "H9N2 human case China December 2026", "by": "main", "status": "done", "finding": "H9N2 cases in issues of 20 Nov (Henan), 27 Nov (Zhejiang), 4 Dec (Guangdong)"},
+  {"category": "news", "query": "human infection avian influenza H5N6 OR H10N3 China December 2026", "by": "main", "status": "done", "finding": "none new; last H5N6 onset 16 Apr 2026, H10N3 onset 29 Dec 2025"},
+  {"category": "markets", "query": "Polymarket OR Manifold bird flu human case Asia December 2026", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "base_rate", "query": "WPRO avian influenza weekly update 26 December 2025 ai_20251226", "by": "main", "status": "done", "finding": "No 1027 = 19 Dec 2025, next No 1028 = 9 Jan 2026 covering 19 Dec-8 Jan; no 26 Dec / 2 Jan issue"},
+  {"category": "base_rate", "query": "\"Avian Influenza Weekly Update\" 1028 \"19 December 2025\" to \"8 January 2026\"", "by": "main", "status": "done", "finding": "1028: no H5, three new H9N2 cases in the 3-week combined window"},
+  {"category": "base_rate", "query": "Avian Influenza Weekly Update 27 December 2024 OR 3 January 2025 WPRO", "by": "main", "status": "done", "finding": "no 27 Dec 2024 / 3 Jan 2025 issue found; 981 = 17 Jan 2025 had 1 H5N1"},
+  {"category": "disconfirmation", "query": "WPRO \"Avian Influenza Weekly Update\" \"29 December 2023\" OR \"22 December 2023\" OR \"5 January 2024\"", "by": "main", "status": "done", "finding": "no late-Dec 2023 issue found either", "tests": "assumption that the 25 Dec 2026 issue is skipped and the next issue covers ~3 weeks (18 Dec-7 Jan)"},
+  {"category": "news", "query": "Cambodia H5N1 human case December 2026", "by": "scout-1", "status": "done", "finding": "no Dec 2026 Cambodian case found"},
+  {"category": "news", "query": "CHP avian influenza report human case H9N2 H5N6 December 2026", "by": "scout-1", "status": "done", "finding": "nothing new for December"},
+  {"category": "resolution_source", "query": "WHO Western Pacific avian influenza weekly update December 2026", "by": "scout-1", "status": "done", "finding": "4 Dec issue: 1 H9N2 Guangdong"},
+  {"category": "disconfirmation", "query": "bird flu human case Cambodia OR Vietnam OR China H5N1 confirmed ministry of health December 2026", "by": "scout-1", "status": "done", "finding": "no new H5 human case 1-14 Dec 2026", "tests": "assumption that no H5 case is already in the reporting pipeline"},
+  {"category": "schedule", "query": "WHO Western Pacific \"Avian Influenza Weekly Update\" December 2025", "by": "scout-2", "status": "done", "finding": "issue numbers skip weeks; latest listed is 1074 (11 Dec 2026); 1070 missing"},
+  {"category": "schedule", "query": "\"Avian Influenza Weekly Update\" Western Pacific 2025 December 26 OR 19 OR \"2 January\" 1027 OR 1026", "by": "scout-2", "status": "done", "finding": "1028 (9 Jan 2026) covers 19 Dec 2025-8 Jan 2026"},
+  {"category": "news", "query": "Hong Kong CHP avian influenza report December 2026 mainland H9N2", "by": "scout-1", "status": "skipped", "finding": ""},
+  {"category": "base_rate", "query": "WPRO avian influenza weekly update 2025 issues new H9N2 cases frequency", "by": "scout-2", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "WPRO skipped Christmas/New Year issues in 2025 (and apparently 2024, 2023); 1076 likely replaced by a ~3-week combined issue", "date": "2026-01-09", "effect": "H5 option +12 pp, non-H5 option +20 pp vs single-week base", "sources": [2, 3]},
+  {"event": "Issue 1074 reported zero new cases of any subtype; no new H5 news through 14 Dec", "date": "2026-12-11", "effect": "-3 pp on H5 option", "sources": [1, 4]}
+]}
