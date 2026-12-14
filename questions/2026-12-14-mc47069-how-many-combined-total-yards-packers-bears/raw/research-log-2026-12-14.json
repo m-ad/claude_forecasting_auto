@@ -1,0 +1,26 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Packers Bears October 11 2026 box score total yards", "by": "main", "status": "done", "finding": "Oct 11 2026 GB 31-7: GB 428, CHI 246 total yards = 674 combined (TeamRankings, Fox6)"},
+  {"category": "resolution_source", "query": "Bears 39-35 Lions 2026 total yards box score", "by": "main", "status": "done", "finding": "Nov 26 2026 CHI 491, DET 559 = 1050 combined (indoors)"},
+  {"category": "news", "query": "Packers Bills December 13 2026 final score", "by": "main", "status": "done", "finding": "no confirmed result found"},
+  {"category": "news", "query": "Bears Dolphins December 13 2026 final score", "by": "main", "status": "done", "finding": "no confirmed result found"},
+  {"category": "news", "query": "Packers Bills Dec 13 2026 final score total yards", "by": "scout-1", "status": "done", "finding": "nothing for 2026"},
+  {"category": "news", "query": "Bears Dolphins Dec 13 2026 final score recap", "by": "scout-1", "status": "done", "finding": "nothing for 2026"},
+  {"category": "news", "query": "Packers injury report Jordan Love Week 15 2026", "by": "scout-1", "status": "done", "finding": "no 2026 Packers injury news found"},
+  {"category": "news", "query": "Bears injury report Caleb Williams Week 15 2026 Dolphins", "by": "scout-1", "status": "done", "finding": "Williams playing through finger injury; TE Loveland out recent weeks"},
+  {"category": "markets", "query": "Packers Bears Christmas Day 2026 Netflix odds over/under", "by": "main", "status": "done", "finding": "opening total 47.5, Bears -1.5 (DraftKings Aug 11 2026); question text says ~47 now"},
+  {"category": "markets", "query": "Packers Bears Christmas Day 2026 odds spread over/under", "by": "scout-2", "status": "done", "finding": "same 47.5 / Bears -1.5; Fox odds page not yet available"},
+  {"category": "base_rate", "query": "NFL total yards per game standard deviation combined both teams", "by": "main", "status": "done", "finding": "no published SD; 2025 leaders ~390 ypg"},
+  {"category": "base_rate", "query": "Bears Packers January 2025 Soldier Field total yards box score", "by": "main", "status": "done", "finding": "Jan 5 2025: 224+367=591; Jan 10 2026 WC at Soldier Field: 445+421=866"},
+  {"category": "base_rate", "query": "NFL 2026 season average total yards per game per team league average", "by": "scout-2", "status": "done", "finding": "no league mean found; ~330-340/team from memory (unverified)"},
+  {"category": "base_rate", "query": "Bears Packers 2025 game total yards box score Packers Bears total offense", "by": "scout-2", "status": "done", "finding": "Dec 7 2025: 652 combined; Dec 20 2025 (OT, Soldier Field): ~757"},
+  {"category": "disconfirmation", "query": "cold weather effect NFL total yards per game below freezing study", "by": "main", "status": "done", "finding": "Covers 2,834 outdoor games: coldest band ~704 vs 717 at 50-69F; CBS: freezing 657 vs 674 — cold suppresses only ~10-20 yards", "tests": "the ~20-yard downward adjustment from team-average sum (~683) for cold weather and Bears ball-control pace"},
+  {"category": "disconfirmation", "query": "Bears 2026 game log total yards Packers Bears results 2026 season", "by": "scout-3", "status": "done", "finding": "Bears games can run very high (1050 at DET); one page suggests Bears ~405 ypg (low confidence)", "tests": "the ~20-yard downward adjustment for cold/ball-control"},
+  {"category": "disconfirmation", "query": "Packers 31-7 Bears October 2026 total yards box score", "by": "scout-3", "status": "done", "finding": "674 combined despite blowout; no 2026 low-yardage evidence", "tests": "low tail below 545"},
+  {"category": "disconfirmation", "query": "Bears Lions 39-35 total yards 2026 box score", "by": "scout-3", "status": "done", "finding": "1050 combined; right tail fat", "tests": "high tail above 785"},
+  {"category": "upcoming_events", "query": "Packers Bears Christmas Day 2026 Soldier Field weather forecast total yards", "by": "scout-3", "status": "done", "finding": "no forecast available 11 days out"},
+  {"category": "consensus", "query": "Packers Bears Christmas 2026 preview prediction", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Late-December outdoor game at Soldier Field (cold/wind)", "date": "2026-12-25", "effect": "-12 yards on the median", "sources": [4]},
+  {"event": "Recent Bears-Packers meetings averaged ~708 combined yards (591, 652, 757 OT, 866, 674)", "date": "2026-10-11", "effect": "+5 yards on the median, fatter right tail", "sources": [1, 3]}
+]}
