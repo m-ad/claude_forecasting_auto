@@ -1,0 +1,47 @@
+slug: 2026-12-14-mc47095-giannis-antetokounmpo-score-30-more-points-heat
+title: Will Giannis Antetokounmpo score 30 or more points in the Heat–Celtics Christmas Day game on December
+  25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47095/
+post_id: 47095
+question_id: 47346
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T20:16:05Z'
+  closes: '2026-12-14T23:16:05Z'
+  submitted: '2026-12-14T21:11:26+00:00'
+  submitted_forecast:
+    probability_yes: 0.35
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.35
+  iqr:
+  - 0.29
+  - 0.41
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
