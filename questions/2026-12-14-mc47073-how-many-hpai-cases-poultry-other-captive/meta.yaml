@@ -1,0 +1,70 @@
+slug: 2026-12-14-mc47073-how-many-hpai-cases-poultry-other-captive
+title: How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27
+  season by 24 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47073/
+post_id: 47073
+question_id: 47324
+type: discrete
+unit: cases
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-24'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T03:57:57Z'
+  closes: '2026-12-14T06:57:57Z'
+  submitted: '2026-12-14T04:11:44+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.001175887292800459
+    - 0.006224455080039052
+    - 0.01820101877702672
+    - 0.05435866420693151
+    - 0.11815369820144007
+    - 0.20186265335550782
+    - 0.30584306927860394
+    - 0.43317623518881626
+    - 0.5466907686357126
+    - 0.6517637673592156
+    - 0.7352250271722782
+    - 0.7959874110761319
+    - 0.8457634004221625
+    - 0.8845248970145697
+    - 0.9123485855127249
+    - 0.9365581435760972
+    - 0.9575145605205111
+    - 0.9711171166819815
+    - 0.9802593308113383
+    - 0.9866962107454136
+    - 0.9914922225452812
+    - 0.9952929975132069
+    - 0.998490130828884
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 30.0
+  iqr:
+  - 28.0
+  - 32.5
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
