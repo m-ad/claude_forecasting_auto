@@ -1,0 +1,50 @@
+slug: 2026-12-14-mc47097-which-following-who-s-western-pacific-avian
+title: Which of the following will WHO's Western Pacific avian influenza weekly update Number 1076 (expected
+  25 December 2026) report?
+source: metaculus
+url: https://www.metaculus.com/questions/47097/
+post_id: 47097
+question_id: 47348
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-15'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T21:50:45Z'
+  closes: '2026-12-15T00:50:45Z'
+  submitted: '2026-12-14T22:12:14+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported: 0.3
+      No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported: 0.5
+      No new human case of any avian influenza A virus is reported: 0.2
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.5
+  iqr:
+  - 0.42
+  - 0.58
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
