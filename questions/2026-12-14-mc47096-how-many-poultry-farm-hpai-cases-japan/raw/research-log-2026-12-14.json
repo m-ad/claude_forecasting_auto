@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch maff.go.jp r8_hpai_kokunai.html", "by": "main", "status": "done", "finding": "Page updated 2026-12-14; text only shows case 1 (tables are images); no new case visible"},
+  {"category": "resolution_source", "query": "鳥インフルエンザ 疑似患畜 国内8例目 令和8年", "by": "main", "status": "done", "finding": "No 2026-27 case 8 found; hits are 2025 Okayama case 8 (2025-12-20)"},
+  {"category": "news", "query": "鳥インフルエンザ 農場 疑似患畜 12月 2026 今シーズン 例目", "by": "main", "status": "done", "finding": "Latest is case 7 Miyakonojo 2026-12-05 (JAcom, Yahoo/UMK)"},
+  {"category": "resolution_source", "query": "鳥インフル 国内8例目 jacom 2026年12月", "by": "main", "status": "done", "finding": "No 2026 case 8 article"},
+  {"category": "news", "query": "Japan bird flu poultry farm outbreak December 2026", "by": "main", "status": "done", "finding": "Latest English report: 7th nationwide, Miyazaki 2026-12-05"},
+  {"category": "news", "query": "鳥インフルエンザ 発生 12月13日 OR 12月14日 2026 養鶏場", "by": "main", "status": "done", "finding": "No case reported 12-13/12-14; NHK last farm report 12-05"},
+  {"category": "base_rate", "query": "令和6年 2024年12月 鳥インフルエンザ 国内 例目 12月25日", "by": "main", "status": "done", "finding": "2024-25: 15 farm cases by 2024-12-24 (MAFF 241225 doc)"},
+  {"category": "news", "query": "野鳥 高病原性鳥インフルエンザ 確認 2026年12月 環境省", "by": "main", "status": "done", "finding": "Wild birds 46 cases in 1+10 prefs as of 12-04; new Mie (12-09) and Niigata suspect (12-11): virus still spreading"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Japan bird flu poultry 2026", "by": "main", "status": "done", "finding": "None found"},
+  {"category": "base_rate", "query": "令和5年 2023年12月 鳥インフルエンザ 国内 例目 家きん", "by": "main", "status": "done", "finding": "2023-24 slow season: case 4 on 12-03; low December increments"},
+  {"category": "base_rate", "query": "令和7年 2025年12月14日 鳥インフルエンザ 国内 例目 農場", "by": "main", "status": "done", "finding": "2025-26: 6 cases at 12-11, case 7 12-16, 8 12-20, 9 12-24, 10 12-25 -> +4 over Dec 15-25"},
+  {"category": "disconfirmation", "query": "鳥インフルエンザ 簡易検査 陽性 養鶏場 12月 2026 疑い", "by": "main", "status": "done", "finding": "No pending suspect (rapid-test positive) farm after Miyakonojo 12-04", "tests": "assumption that the 9-day lull continues to dampen the rate, i.e. no unreported/pending case already as of 12-14"},
+  {"category": "news", "query": "鳥インフルエンザ 今季 発生 落ち着き 12月 2026 農水省 警戒", "by": "main", "status": "done", "finding": "No new farm case; MAFF still on alert"},
+  {"category": "base_rate", "query": "2024年12月14日 鳥インフルエンザ 国内 例目 家きん 発生", "by": "main", "status": "done", "finding": "2024-25 case 14 Ehime 2024-12-19; ~+2-3 over Dec 15-25"},
+  {"category": "disconfirmation", "query": "bird flu Japan farm cull December 12 2026", "by": "main", "status": "done", "finding": "Nothing after 12-05; Aichi duck-zone restrictions to lift ~12-12", "tests": "no case 8 already announced 12-11..12-14"},
+  {"category": "base_rate", "query": "2022年12月 鳥インフルエンザ 国内 例目 12月25日 家きん", "by": "main", "status": "done", "finding": "2022-23 record season: case 47 on 12-22, 48 on 12-26; ~+6-8 over the window"}
+],
+ "adjustments": [
+  {"event": "No farm case announced 2026-12-06 to 2026-12-14 (9-day lull)", "date": "2026-12-14", "effect": "-0.5 case on median vs. 2025-26 analogue (+4)", "sources": [1, 2, 3]}
+]}
