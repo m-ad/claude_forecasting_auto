@@ -1,0 +1,10 @@
+{"probabilities": {
+  "Gemini 4 Carbon (Google, any reasoning level)": 0.82,
+  "Gemini 4 Argon (Google, any reasoning level)": 0.05,
+  "Gemini 4 Neon (Google, any reasoning level)": 0.02,
+  "Any other Google model": 0.02,
+  "Any Anthropic (Claude) model": 0.03,
+  "Any Meta (Muse) model": 0.02,
+  "Any OpenAI (GPT) model": 0.03,
+  "Any other model not listed above": 0.01
+}}
