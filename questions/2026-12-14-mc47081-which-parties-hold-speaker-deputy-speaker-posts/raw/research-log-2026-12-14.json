@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "新北市議會 議長 選舉 2026 蔣根煌", "by": "main", "status": "done", "finding": "No result yet (election 25 Dec); 2022 Chiang/Chen KMT ticket won; DPP 31 vs KMT 30 seats confirmed by bnext"},
+  {"category": "news", "query": "新北市議會 副議長 民眾黨 陳世軒", "by": "main", "status": "done", "finding": "Nownews 2026-11-30: Chen Shih-hsuan 59,540 votes, will cooperate with mayor-elect Lee but monitor; no deputy-speaker stance"},
+  {"category": "news", "query": "新北 議長 民進黨 張錦豪 張維倩 李余典 黨團", "by": "main", "status": "done", "finding": "DPP HQ requires caucus choices by 16 Dec, supervisors Chang Hung-lu / Shen Fa-hui (udn 9918026)"},
+  {"category": "news", "query": "新北市議會 無黨籍 李翁月娥 蘇泓欽 議長", "by": "main", "status": "done", "finding": "2018: pro-blue independents helped KMT win 39/65; nothing new for 2026"},
+  {"category": "markets", "query": "Polymarket New Taipei council speaker", "by": "main", "status": "done", "finding": "No market found on council speaker; only mayoral markets"},
+  {"category": "news", "query": "新北 議長 藍白合作 副議長 12月 國民黨團 共識", "by": "main", "status": "done", "finding": "Taipei council floats KMT speaker + TPP deputy (藍白配); KMT-TPP March 2026 joint-governance pact covers New Taipei"},
+  {"category": "base_rate", "query": "2022 縣市議會 議長 選舉 跑票 結果", "by": "main", "status": "done", "finding": "2022: KMT 15/22 speakers, DPP 4, independents 3; defections in Keelung, Kaohsiung, Hualien (TVBS, PTS)"},
+  {"category": "disconfirmation", "query": "新北 副議長 讓給 民眾黨 國民黨 陳鴻源 陳儀君", "by": "main", "status": "done", "finding": "Nothing new on ceding deputy; 2022 無盟 wanted deputy but settled for supporting KMT", "tests": "KMT keeps deputy speakership rather than ceding it to TPP/independent"},
+  {"category": "news", "query": "新北市議會 正副議長 無黨團結聯盟 李四川 接觸 12月", "by": "main", "status": "done", "finding": "無盟 New Taipei convener Tsai Chin-hsien backed Lee's registration 2026-09-04 (CNA)"},
+  {"category": "disconfirmation", "query": "民眾黨 正副議長選舉 嚴禁利益交換 黃國昌 新北", "by": "main", "status": "done", "finding": "TPP bans benefit exchanges in speaker votes; defectors expelled (udn 9915706) - may complicate a deputy-for-votes trade", "tests": "assumption that TPP's 3 votes go to the KMT speaker candidate"},
+  {"category": "news", "query": "新北市議會 議長選舉 民進黨 提名 2026 議長 副議長", "by": "scout-2", "status": "done", "finding": "No 2026 nominee news beyond 16 Dec DPP deadline"},
+  {"category": "news", "query": "新北議長 民進黨團 張錦豪 張維倩 李余典 無黨 副議長", "by": "scout-2", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "新北市議長 國民黨 提名 無黨籍 議員 民眾黨 表態 12月25日", "by": "scout-2", "status": "done", "finding": "TPP and 無盟 backed Lee in Sep 2026"},
+  {"category": "disconfirmation", "query": "2022 議長選舉 第一大黨 落選 縣市議會 議長 黨團 倒戈", "by": "scout-2", "status": "done", "finding": "Keelung 2022 DPP won via KMT defector; Kaohsiung KMT deputy quit party day before; plurality party lost only via splits", "tests": "KMT wins speakership despite DPP plurality"},
+  {"category": "news", "query": "新北市議會 正副議長 選舉 國民黨 蔣根煌 副議長 民眾黨", "by": "scout-1", "status": "done", "finding": "DPP supervision team named 2026-12-03 with discipline mandate"},
+  {"category": "news", "query": "新北市議會 副議長 陳世軒 黃國昌 國民黨 讓出", "by": "scout-1", "status": "done", "finding": "nothing specific for New Taipei"},
+  {"category": "news", "query": "新北議長 副議長 民進黨 提名 李翁月娥 蘇泓欽 12月25日", "by": "scout-1", "status": "done", "finding": "nothing new"},
+  {"category": "news", "query": "新北市議會 議長 蔣根煌 陳鴻源 陳儀君 搭檔", "by": "scout-1", "status": "done", "finding": "Only 2018/2022 Chiang-Chen results"}
+],
+ "adjustments": [
+  {"event": "2026-11-28 election: DPP 31 vs KMT 30 seats, KMT loses plurality in New Taipei council", "date": "2026-11-28", "effect": "KMT speakership from ~90% (2018/2022 status quo) to ~75%", "sources": [1, 2]},
+  {"event": "Reports that KMT and DPP both consider ceding the deputy post to TPP/independents to win votes", "date": "2026-12-11", "effect": "KMT-deputy share of KMT-speaker branch from ~85% to ~60%", "sources": [3]},
+  {"event": "TPP and 無盟 publicly backed KMT mayor-elect Lee; KMT-TPP joint-governance pact", "date": "2026-09-04", "effect": "+5 pp KMT speaker vs a pure seat-count view", "sources": [4, 5]}
+]}
