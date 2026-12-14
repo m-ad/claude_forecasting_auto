@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "UKMTO weekly VRA overview Bab el-Mandeb transits December 2026", "by": "main", "status": "done", "finding": "Press coverage of 11 Dec UKMTO overview: transits ~18% below pre-22 Jul levels; no Red Sea attacks since 24 Aug; PDF itself 403 on fetch"},
+  {"category": "resolution_source", "query": "UKMTO \"18% below\" Bab el-Mandeb", "by": "main", "status": "done", "finding": "Anews 11 Dec 2026 confirms ~18% below pre-22 Jul figure"},
+  {"category": "resolution_source", "query": "UKMTO weekly report Hormuz Bab el-Mandeb \"below levels\" November 2026", "by": "main", "status": "done", "finding": "Only Hormuz figures for Nov (65% below); no extra Bab el-Mandeb data"},
+  {"category": "news", "query": "Red Sea shipping Houthi December 2026", "by": "main", "status": "done", "finding": "nothing dated Dec 2026; no new attacks found"},
+  {"category": "news", "query": "Houthi Saudi selective embargo shipping December 2026 Yemen land war", "by": "main", "status": "done", "finding": "Embargo on Saudi-linked ships persists; 29 Nov Houthis threatened Jeddah/Saudi ports (Al Jazeera 5 Dec)"},
+  {"category": "news", "query": "Houthi attack ship Gulf of Aden December 2026", "by": "main", "status": "done", "finding": "nothing relevant dated Dec 2026"},
+  {"category": "news", "query": "Maersk Hapag-Lloyd Gemini return Red Sea Suez service December 2026", "by": "main", "status": "done", "finding": "FreightWaves: Gemini AE1/AE2/AE3 returning to Suez beginning in December (year unconfirmed)"},
+  {"category": "news", "query": "Bab el-Mandeb transits PortWatch December 2026 container lines return Suez", "by": "main", "status": "done", "finding": "Full container Suez return expected Q1 2027 (Seatrade); Oct 426 container transits, +35% m/m"},
+  {"category": "news", "query": "Lloyd's List Red Sea Brief December 2026", "by": "main", "status": "done", "finding": "Latest brief 26 Nov: Houthi threats extended to Saudi Red Sea ports; brief now fortnightly"},
+  {"category": "news", "query": "FDD Red Sea traffic recovering Houthis December 9 2026", "by": "main", "status": "done", "finding": "FDD 9 Dec: Nov Bab el-Mandeb 1,380 transits, third straight monthly rise"},
+  {"category": "markets", "query": "Polymarket Houthi Red Sea attack ship December 2026", "by": "main", "status": "done", "finding": "Only stale Bab el-Mandeb closure prices (18-33%, Jul-Sep); no market on UKMTO figure"},
+  {"category": "markets", "query": "Kalshi Polymarket Red Sea Suez transits market December 2026", "by": "main", "status": "done", "finding": "Kalshi KXBABELMANDEBWEEKLY weekly traffic market exists; no current price retrieved"},
+  {"category": "base_rate", "query": "JMIC advisory Bab el-Mandeb transits per day December 2026", "by": "main", "status": "done", "finding": "Gulf News: ~34/day 1-4 Nov vs ~28/day prior week (JMIC 111) - daily counts swing +/-20% week to week"},
+  {"category": "base_rate", "query": "Bab el-Mandeb traffic Christmas holiday seasonal drop vessels late December", "by": "main", "status": "done", "finding": "BIMCO: January seasonally weaker; no quantified Christmas-week drop"},
+  {"category": "disconfirmation", "query": "Red Sea transits surge recovery near pre-embargo levels December 2026", "by": "main", "status": "done", "finding": "Monthly growth continuing (Oct 1,363, Nov 1,380) but slowing; no evidence of a jump to near pre-22 Jul level", "tests": "the assumption that the UKMTO figure will not recover by 3+ pp (from -18% to -15% or better) in the two editions to 25 Dec"}
+],
+ "adjustments": [
+  {"event": "JMIC Update 121: S&P transits fell to ~27/day on 6-9 Dec from ~32/day on 3-5 Dec", "date": "2026-12-10", "effect": "+4 pp YES (makes a fast rebound in the 18 Dec edition less likely)", "sources": [3]},
+  {"event": "Container lines (Gemini, MSC) restoring Suez services through December", "date": "2026-12-05", "effect": "-4 pp YES (upside pressure on transits)", "sources": [4, 5]}
+]}
