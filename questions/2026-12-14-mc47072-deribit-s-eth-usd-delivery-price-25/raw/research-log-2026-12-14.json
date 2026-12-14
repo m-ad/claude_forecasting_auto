@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch deribit get_delivery_prices eth_usd", "by": "main", "status": "done", "finding": "Delivery prices: 1437.51 (11 Dec), 1459.85 (12 Dec), 1492.61 (13 Dec); 4-6 Dec 1547.55/1408.86/1395.16"},
+  {"category": "resolution_source", "query": "WebFetch deribit get_index_price eth_usd", "by": "main", "status": "done", "finding": "eth_usd index 1472.53 at ~04:10 UTC 14 Dec 2026"},
+  {"category": "resolution_source", "query": "Ethereum price today December 14 2026", "by": "main", "status": "done", "finding": "Fortune: $1,450.43 on 11 Dec 8am ET; $1,473.04 on 10 Dec"},
+  {"category": "markets", "query": "Deribit ETH DVOL implied volatility December 2026", "by": "main", "status": "done", "finding": "DVOL 135 on 4 Dec -> ~75.6 on 9 Dec; ATM IV for 25 Dec expiry 73.9% (CoinStats)"},
+  {"category": "markets", "query": "Polymarket Ethereum price December 2026 above", "by": "main", "status": "done", "finding": "Polymarket 'ETH hits $1,500 by Dec 31' 45% on 1 Dec (stale, already hit); no clean current market for 25 Dec"},
+  {"category": "disconfirmation", "query": "Ethereum rebound rally December 13 2026", "by": "main", "status": "done", "finding": "nothing dated Dec 2026; no evidence of a breakout", "tests": "random-walk median near current spot with no drift (no mean reversion / bounce after 55% drawdown)"},
+  {"category": "news", "query": "ethereum price weekend December 13 2026 crypto", "by": "main", "status": "done", "finding": "CoinStats: ETH rebounded to ~$1,440 after selloff, held better than BTC; resistance $1,463 then $1,500; low $1,247 early Dec"},
+  {"category": "base_rate", "query": "ETH two-week return distribution historical volatility fat tails", "by": "main", "status": "done", "finding": "Fat tails fade with horizon; ~2-week returns still mildly fat-tailed (arXiv 2408.07653); ETH 30d HV ranges 40-150%"},
+  {"category": "news", "query": "Ethereum price December 13 2026", "by": "scout-1", "status": "done", "finding": "ETH $1,450.43 on 11 Dec (Fortune)"},
+  {"category": "news", "query": "ether ETF flows December 2026", "by": "scout-1", "status": "done", "finding": "ETH ETF inflows resumed 9-10 Dec ($6.1M, $19.1M) after 16-session outflow streak"},
+  {"category": "news", "query": "crypto market news bitcoin ether selloff this week December 2026", "by": "scout-1", "status": "done", "finding": "Week to 6 Dec: $9.24B liquidations, crypto mkt -16%; Fear&Greed 3"},
+  {"category": "upcoming_events", "query": "bitcoin quantum fear Fed decision crypto December 2026", "by": "scout-1", "status": "done", "finding": "Fed hiked 25bp on 9 Dec; quantum-fear selloff; BTC ~$48.8k after Fed"},
+  {"category": "markets", "query": "Ethereum price December 2026 Polymarket Kalshi ETH price end of December", "by": "scout-2", "status": "done", "finding": "Kalshi Dec max >$2,000 at 11% (date unclear); year-end brackets stale"},
+  {"category": "markets", "query": "Deribit DVOL ETH implied volatility December 2026", "by": "scout-2", "status": "done", "finding": "Confirms ATM IV 73.9% for 25 Dec expiry, ~9-10 Dec"},
+  {"category": "markets", "query": "ETH options December 25 expiry max pain open interest Deribit", "by": "scout-2", "status": "done", "finding": "~780k ETH OI on 25 Dec; no 2026 max-pain figure found"},
+  {"category": "news", "query": "Ethereum price today ETH December 14 2026", "by": "scout-2", "status": "done", "finding": "nothing later than ~9 Dec"},
+  {"category": "disconfirmation", "query": "Ethereum price rebound analysts December 2026", "by": "scout-3", "status": "done", "finding": "RSI 28.6 oversold; analyst sees bounce toward $1,800 after another leg lower", "tests": "random-walk median near spot (no drift); upside rebound"},
+  {"category": "disconfirmation", "query": "Ethereum price falls below $1,000 risk December 2026", "by": "scout-3", "status": "done", "finding": "Bear targets $1,100/$1,000 on break of $1,250; risk case not base case", "tests": "random-walk median near spot (no drift); downside continuation"}
+],
+ "adjustments": []
+}
