@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "FRED WCICL table data (WebFetch fred.stlouisfed.org/data/WCICL.txt)", "by": "main", "status": "done", "finding": "Wednesday levels Nov-Dec 2019-2026; 2026-12-09 2,520,916M; Dec 9->23-aligned two-week gains 2020 +10.4B, 2021 +10.4B, 2022 +3.3B, 2023 +3.9B, 2024 +8.1B, 2025 +12.9B"},
+  {"category": "resolution_source", "query": "H.4.1 December 10 2026 currency in circulation", "by": "main", "status": "done", "finding": "Dec 3 2026 release: Wed Dec 2 2,518,890M; consistent with question text"},
+  {"category": "resolution_source", "query": "FRED WCICL currency in circulation Wednesday level", "by": "main", "status": "done", "finding": "confirms WCICL = Wednesday level, millions, NSA; snippets stale"},
+  {"category": "base_rate", "query": "currency in circulation Christmas seasonal increase week before Christmas Federal Reserve", "by": "main", "status": "done", "finding": "December peak, surge concentrated in final week before Christmas; bump more muted than historically"},
+  {"category": "base_rate", "query": "H.4.1 December 24 2020 currency in circulation week ended December 23", "by": "main", "status": "done", "finding": "week ended Dec 23 2020 released Dec 28 2020; FRED Wed level 2,077,071M (+10.4B vs Dec 9)"},
+  {"category": "base_rate", "query": "H.4.1 December 21 2022 currency in circulation", "by": "main", "status": "done", "finding": "Dec 21 2022 Wed ~2,299.3-2,299.9B; small December rise that year"},
+  {"category": "news", "query": "currency in circulation December 2026", "by": "main", "status": "done", "finding": "nothing on US; Jamaica only"},
+  {"category": "news", "query": "Fed balance sheet December 2026 reserves currency", "by": "main", "status": "done", "finding": "balance sheet $6.74T Dec 9; reserves ~2.99T; no CIC news"},
+  {"category": "news", "query": "cash demand holiday 2026 banknotes", "by": "main", "status": "done", "finding": "nothing relevant on 2026 US holiday cash demand"},
+  {"category": "news", "query": "Fed rate hike December 2026 cash demand bank deposits", "by": "main", "status": "done", "finding": "Fed hiked 25bp to 4.00-4.25% on Dec 9 2026; higher deposit rates marginally reduce cash demand"},
+  {"category": "markets", "query": "Kalshi Polymarket currency in circulation Fed H.4.1", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "disconfirmation", "query": "currency in circulation growth slowing late 2026 week over week", "by": "main", "status": "done", "finding": "no US weekly evidence; monthly US CIC Oct 2026 +2.87% YoY (gurufocus), so the Nov-Dec acceleration to +3.8% is recent and may be transitory", "tests": "assumption that the 2026 above-normal momentum (~+4B/week vs typical early-Dec pattern) persists partly through Dec 23"},
+  {"category": "disconfirmation", "query": "why currency in circulation jumped November 2026 cash hoarding", "by": "main", "status": "done", "finding": "no US cause found; UK Be Ready hoarding; US described as modest +0.1% week of Nov 18", "tests": "assumption that the 2026 Nov-Dec surge reflects persistent demand rather than a one-off"},
+  {"category": "schedule", "query": "Federal Reserve H.4.1 release dates December 2026 schedule", "by": "main", "status": "done", "finding": "Fed calendar lists H.4.1 Thursdays Dec 3,10,17,24,31"},
+  {"category": "consensus", "query": "Treasury general account reserves forecast December 2026 currency outflow", "by": "main", "status": "done", "finding": "no currency outflow projection found; TGA ~805B Dec 10"},
+  {"category": "other", "query": "Federal Reserve currency in circulation 2026 growth rate surge November", "by": "main", "status": "done", "finding": "monthly CIC Oct 2026 2.486T, +2.87% YoY; Nov 25 2026 week avg 2,503,651 +6,795"}
+],
+ "adjustments": [
+  {"event": "2026 Nov-Dec currency growth running well above the usual seasonal pattern (Dec 2->9 +2.0B vs typical -1 to -4B)", "date": "2026-12-10", "effect": "+15 pp versus the calendar-aligned analog base rate (~25-30%)", "sources": [1, 2]},
+  {"event": "Fed rate hike Dec 9 2026 raises opportunity cost of cash", "date": "2026-12-09", "effect": "-1 pp", "sources": [6]}
+]}

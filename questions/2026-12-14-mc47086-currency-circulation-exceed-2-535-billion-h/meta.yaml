@@ -1,0 +1,46 @@
+slug: 2026-12-14-mc47086-currency-circulation-exceed-2-535-billion-h
+title: Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47086/
+post_id: 47086
+question_id: 47337
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-24'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T12:02:15Z'
+  closes: '2026-12-14T15:02:15Z'
+  submitted: '2026-12-14T12:14:28+00:00'
+  submitted_forecast:
+    probability_yes: 0.4
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.4
+  iqr:
+  - 0.32
+  - 0.48
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
