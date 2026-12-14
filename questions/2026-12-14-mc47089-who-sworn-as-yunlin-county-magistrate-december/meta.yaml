@@ -1,0 +1,50 @@
+slug: 2026-12-14-mc47089-who-sworn-as-yunlin-county-magistrate-december
+title: Who will be sworn in as Yunlin County magistrate on December 25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47089/
+post_id: 47089
+question_id: 47340
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T13:48:14Z'
+  closes: '2026-12-14T16:48:14Z'
+  submitted: '2026-12-14T14:11:26+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Liu Chien-kuo (劉建國): 0.955
+      Chang Chia-chun (張嘉郡): 0.01
+      Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate): 0.01
+      No one is sworn in as Yunlin County magistrate on December 25, 2026: 0.025
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.955
+  iqr:
+  - 0.93
+  - 0.97
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

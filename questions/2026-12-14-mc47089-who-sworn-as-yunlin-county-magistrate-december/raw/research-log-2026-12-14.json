@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "雲林縣長 重新計票 結果 劉建國 張嘉郡", "by": "main", "status": "done", "finding": "Recount of all 638 stations finished 12 Dec; Liu still ahead ~170-175 votes per both camps; court to notify CEC by 14 Dec"},
+  {"category": "resolution_source", "query": "Yunlin recount Liu Chien-kuo confirmed Chang concedes", "by": "main", "status": "done", "finding": "Taipei Times 13 Dec: recount confirms Liu's win; Chang accepts, no lawsuit; formal announcement Mon 14 Dec"},
+  {"category": "news", "query": "雲林地院 驗票 通報中選會 正式票數", "by": "main", "status": "done", "finding": "Court to send letter to CEC Mon 14 Dec; Chang camp counts 394 disputed ballots, gap 157 by their tally - still Liu"},
+  {"category": "news", "query": "劉建國 宣誓就職 12月25日 雲林縣長", "by": "main", "status": "done", "finding": "EBC/Mirror 12 Dec: Liu maintained win, inauguration 25 Dec planned, already naming cabinet"},
+  {"category": "news", "query": "中選會 雲林縣長 當選證書 劉建國 審定", "by": "main", "status": "done", "finding": "CEC postponed certificate 7 Dec; schedule says certificates by 18 Dec; CEC: handover not affected by certificate"},
+  {"category": "markets", "query": "Polymarket Yunlin magistrate", "by": "main", "status": "done", "finding": "Polymarket winner market (pre-recount snapshot) Liu 95%, Chang ~3%; no swearing-in market"},
+  {"category": "base_rate", "query": "重新計票 翻盤 縣長 台灣 歷史 案例", "by": "main", "status": "done", "finding": "Only one overturn in Taiwan history (1992 Hualien legislator, fraud case); 2004, 2006, 2018 recounts all confirmed"},
+  {"category": "disconfirmation", "query": "張嘉郡 選舉無效之訴 雲林", "by": "main", "status": "done", "finding": "Chang announced 12 Dec she will not file election-nullification suit; accepts defeat", "tests": "no legal move blocks Liu's swearing-in on 25 Dec"},
+  {"category": "upcoming_events", "query": "縣市長 宣誓就職 2026年12月25日 交接典禮", "by": "main", "status": "done", "finding": "25 Dec is statutory uniform inauguration day; other counties (Changhua, Hualien) have ceremonies scheduled"},
+  {"category": "news", "query": "雲林縣政府 縣長 交接 就職典禮 12月25日 劉建國 張麗善", "by": "main", "status": "done", "finding": "2022 Yunlin ceremony 25 Dec 8am precedent; no 2026 notice found yet"},
+  {"category": "disconfirmation", "query": "劉建國 就職 延後 雲林", "by": "main", "status": "done", "finding": "Only the certificate was delayed (twice); inauguration date still 25 Dec", "tests": "ceremony goes ahead on 25 Dec"},
+  {"category": "news", "query": "中選會 雲林 重新審定 公告 劉建國 當選", "by": "main", "status": "done", "finding": "CEC re-review within 7 days of court notice (by ~21 Dec); no re-proclamation yet as of 12 Dec reports"},
+  {"category": "markets", "query": "Manifold Yunlin county magistrate 2026", "by": "main", "status": "done", "finding": "No Manifold market found; Focus Taiwan 12 Dec: Yunlin candidate accepts result"},
+  {"category": "base_rate", "query": "2018 台北市長 重新計票 結果 丁守中 柯文哲 差距", "by": "main", "status": "done", "finding": "2018 Taipei recount widened gap 3254->3567; Ko sworn in 25 Dec 2018 despite pending nullification suit"},
+  {"category": "news", "query": "劉建國 副縣長 人選 雲林 小內閣", "by": "main", "status": "done", "finding": "Liu named two cabinet picks 12 Dec, preparing for takeover"}
+],
+ "adjustments": [
+  {"event": "Court recount completed 12 Dec confirming Liu's lead; Chang concedes and rules out nullification suit", "date": "2026-12-12", "effect": "Liu from ~85% (pre-recount) to ~95%", "sources": [1, 2, 3, 4]}
+]}
