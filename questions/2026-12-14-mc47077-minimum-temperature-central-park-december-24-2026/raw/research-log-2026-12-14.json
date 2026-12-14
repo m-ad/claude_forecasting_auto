@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "news", "query": "New York City forecast Christmas Eve 2026 temperatures", "by": "main", "status": "done", "finding": "No 2026-specific point forecast found; only past years' Christmas Eve articles."},
+  {"category": "resolution_source", "query": "CPC 8-14 day outlook December 2026 Northeast temperature", "by": "main", "status": "done", "finding": "Led to CPC PMDMRD text: issued 2026-12-13, 8-14 day (Dec 21-27) >70% confidence above normal across the Northeast incl. NY."},
+  {"category": "markets", "query": "Kalshi NYC temperature December 2026", "by": "main", "status": "done", "finding": "Kalshi runs daily KXLOWTNYC markets but none listed for Dec 24 yet; no price."},
+  {"category": "disconfirmation", "query": "NYC cold air pattern change late December 2026 arctic", "by": "main", "status": "done", "finding": "No 2026 arctic-outbreak forecast found; results from earlier winters.", "tests": "the +4 F warm shift above the 32 F normal minimum (assumes no cold-air intrusion around Dec 24)"},
+  {"category": "resolution_source", "query": "Central Park December 13 2026 temperature weather", "by": "main", "status": "done", "finding": "Climatology Dec 13: normal low 34 F; no 2026 obs in results."},
+  {"category": "other", "query": "fetch tgftp fxus06 PMDMRD", "by": "main", "status": "done", "finding": "CPC 6-10 (Dec 19-23) above normal NY/NJ; 8-14 (Dec 21-27) above normal high confidence."},
+  {"category": "consensus", "query": "NWS New York forecast discussion week of December 21 2026 mild", "by": "main", "status": "done", "finding": "NBC NY (Dec 2-4): warm middle and end to December; Nov 2026 warmest on record in Central Park (53.1 F)."},
+  {"category": "news", "query": "Christmas 2026 weather forecast Northeast warm El Niño", "by": "main", "status": "done", "finding": "Super El Nino; outlets expect mild December, reduced white-Christmas odds for NYC; cold snaps not ruled out."},
+  {"category": "base_rate", "query": "Central Park December 24 minimum temperature history by year", "by": "main", "status": "done", "finding": "NWS OKX climate tables; normal min Dec 24 = 32 F (from question text), record low 6 F (1983)."},
+  {"category": "news", "query": "NYC weather forecast week before Christmas December 2026 rain cold front", "by": "main", "status": "done", "finding": "Nothing 2026-specific; WPC had flagged stormy East Coast stretch week of ~Dec 14-18 (Fox5 Dec 9)."},
+  {"category": "base_rate", "query": "December 2015 Central Park daily temperatures El Niño record warm December minimum", "by": "main", "status": "done", "finding": "2015 strong El Nino: Dec 24 high 72 F, record-warm lows in NYC; shows upside tail ~50+ F."},
+  {"category": "disconfirmation", "query": "polar vortex disruption late December 2026 eastern US cold shot forecast", "by": "main", "status": "done", "finding": "Boston Globe 2026-12-09: polar vortex forecast stronger than average through most of December, cold pools well north/west -> fewer cold snaps.", "tests": "the +4 F warm shift above the 32 F normal minimum"},
+  {"category": "markets", "query": "Polymarket NYC temperature December 2026", "by": "main", "status": "done", "finding": "Only early-December NYC high-temp markets; none for Dec 24 lows. None found."},
+  {"category": "base_rate", "query": "daily temperature standard deviation New York December minimum climatology spread", "by": "main", "status": "done", "finding": "December mean min ~33.9 F; daily SD ~6-8 F (unverified general knowledge)."},
+  {"category": "consensus", "query": "fetch NBC New York super El Nino December article", "by": "main", "status": "done", "finding": "Dec 2/4 2026: 'outlook is for a warm middle and end to the month'."}
+],
+ "adjustments": [
+  {"event": "CPC 8-14 day outlook (issued 2026-12-13) >70% above-normal for Dec 21-27 in Northeast, in strong El Nino with stronger-than-average polar vortex", "date": "2026-12-13", "effect": "+4 F on the median (32 -> 36)", "sources": [2, 3, 4]}
+ ]}

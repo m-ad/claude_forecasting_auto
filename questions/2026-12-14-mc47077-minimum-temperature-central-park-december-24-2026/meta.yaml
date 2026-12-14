@@ -1,0 +1,83 @@
+slug: 2026-12-14-mc47077-minimum-temperature-central-park-december-24-2026
+title: What will the minimum temperature at Central Park be on December 24, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47077/
+post_id: 47077
+question_id: 47328
+type: discrete
+unit: °F
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T05:17:53Z'
+  closes: '2026-12-14T08:17:53Z'
+  submitted: '2026-12-14T05:40:44+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0021071921754638205
+    - 0.004263479020995286
+    - 0.006733071061821735
+    - 0.009639915726045886
+    - 0.013156995584385354
+    - 0.017525727261856982
+    - 0.023083034799956634
+    - 0.030299133577306136
+    - 0.03983026201877668
+    - 0.05259227462393744
+    - 0.06888411945105527
+    - 0.0848441713612094
+    - 0.10215435247032996
+    - 0.12312868928735428
+    - 0.1473089036964383
+    - 0.1748594289692423
+    - 0.20623746969088824
+    - 0.24190023044649805
+    - 0.28405927429439704
+    - 0.3406642656202872
+    - 0.406174001494859
+    - 0.47295584373352817
+    - 0.535620041389445
+    - 0.6007661166799017
+    - 0.6649844575953583
+    - 0.7227086578858151
+    - 0.7700709328727645
+    - 0.8130541681227536
+    - 0.8512599050588937
+    - 0.8827419037980914
+    - 0.9059297211506275
+    - 0.9232855982610865
+    - 0.9387429941565175
+    - 0.9549205989802891
+    - 0.96768261158545
+    - 0.9772137400269206
+    - 0.98442983880427
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 36.0
+  iqr:
+  - 32.0
+  - 40.0
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
