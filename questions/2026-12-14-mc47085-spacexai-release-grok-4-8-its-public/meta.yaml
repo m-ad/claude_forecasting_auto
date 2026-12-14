@@ -1,0 +1,46 @@
+slug: 2026-12-14-mc47085-spacexai-release-grok-4-8-its-public
+title: Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47085/
+post_id: 47085
+question_id: 47336
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T11:55:19Z'
+  closes: '2026-12-14T14:55:19Z'
+  submitted: '2026-12-14T12:11:46+00:00'
+  submitted_forecast:
+    probability_yes: 0.23
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.23
+  iqr:
+  - 0.16
+  - 0.31
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
