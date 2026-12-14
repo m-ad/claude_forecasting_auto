@@ -1,0 +1,54 @@
+slug: 2026-12-14-mc47087-which-price-range-ice-eua-december-2027
+title: In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47087/
+post_id: 47087
+question_id: 47338
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-24'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T12:04:42Z'
+  closes: '2026-12-14T15:04:42Z'
+  submitted: '2026-12-14T12:14:55+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Less than €80.00: 0.22
+      €80.00 to less than €82.00: 0.15
+      €82.00 to less than €84.00: 0.18
+      €84.00 to less than €86.00: 0.16
+      €86.00 to less than €88.00: 0.115
+      €88.00 to less than €90.00: 0.07
+      €90.00 to less than €92.00: 0.04
+      €92.00 or more: 0.065
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.22
+  iqr:
+  - 0.17
+  - 0.27
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
