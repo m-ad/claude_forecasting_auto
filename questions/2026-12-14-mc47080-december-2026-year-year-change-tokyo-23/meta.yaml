@@ -1,0 +1,79 @@
+slug: 2026-12-14-mc47080-december-2026-year-year-change-tokyo-23
+title: What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food
+  ('core'), as first published on 25 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47080/
+post_id: 47080
+question_id: 47331
+type: discrete
+unit: '%'
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-24'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T07:01:22Z'
+  closes: '2026-12-14T10:01:22Z'
+  submitted: '2026-12-14T07:12:35+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.001
+    - 0.0026099809749227636
+    - 0.004220483543861821
+    - 0.005832403952337202
+    - 0.007448178448259839
+    - 0.00907442944005565
+    - 0.010729158500209439
+    - 0.012461298976090315
+    - 0.01440386549665744
+    - 0.0169184293107297
+    - 0.020987842973664746
+    - 0.0292837767267458
+    - 0.049068583238487756
+    - 0.0920026958524073
+    - 0.14530943345481634
+    - 0.2124406992135501
+    - 0.36720928513988726
+    - 0.6360111984039722
+    - 0.7907797843303109
+    - 0.857911050089045
+    - 0.9112177876914542
+    - 0.9541519003053736
+    - 0.9739367068171157
+    - 0.982232640570197
+    - 0.986302054233132
+    - 0.9888166180472043
+    - 0.9907591845677715
+    - 0.9924913250436525
+    - 0.9941460541038062
+    - 0.9957723050956019
+    - 0.9973880795915245
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 3.1
+  iqr:
+  - 3.0
+  - 3.2
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
