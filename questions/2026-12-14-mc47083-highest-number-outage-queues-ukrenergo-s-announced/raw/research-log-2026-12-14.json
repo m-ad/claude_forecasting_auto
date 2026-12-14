@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "fetch t.me/s/Ukrenergo latest posts (10-14 Dec 2026)", "by": "main", "status": "done", "finding": "Upper ends: 10 Dec 3.5, 11 Dec 3.5, 12 Dec 3, 13 Dec 3, 14 Dec 3.5 (posts 5729-5740); attacks continuing as of 14 Dec 09:37"},
+  {"category": "resolution_source", "query": "Укренерго графіки 15 грудня черг", "by": "main", "status": "done", "finding": "only 2025 results; nothing for 15 Dec 2026 yet"},
+  {"category": "resolution_source", "query": "Укренерго 15 грудня 2026 графіки черг", "by": "main", "status": "skipped", "finding": "covered by previous query"},
+  {"category": "news", "query": "Ukraine power outages December 2026 Ukrenergo schedules", "by": "main", "status": "done", "finding": "UNN/ua.news: 9-11 Dec 2026 round-the-clock schedules 0.5-3.5 queues"},
+  {"category": "news", "query": "Укренерго графіки погодинних відключень черги грудень 2026", "by": "scout-1", "status": "done", "finding": "Glavred 9 Dec 2026: 0.5-3.5 queues for 10 Dec; strike on Dnipro 8 Dec"},
+  {"category": "news", "query": "Ukraine energy strike December 2026 power outages Ukrenergo", "by": "scout-1", "status": "done", "finding": "Oct 2026 massive strikes; winter scenario 'slightly worse than forecast, not critical'"},
+  {"category": "markets", "query": "Polymarket OR Manifold Ukraine blackout December 2026", "by": "main", "status": "done", "finding": "no blackout market; Manifold energy-strike truce by end-2026 ~11%; Polymarket ceasefire by 31 Dec ~13%"},
+  {"category": "base_rate", "query": "Укренерго графіки 25 грудня 2025 черг", "by": "scout-2", "status": "done", "finding": "no queue range found for 25 Dec 2025; Ukrenergo stopped naming queue counts mid-Dec 2025"},
+  {"category": "base_rate", "query": "Укренерго графіки 26 грудня 2025 черги", "by": "main", "status": "done", "finding": "Obozrevatel: from 12 Dec 2025 Ukrenergo stopped naming queue counts; massive strike on 25 Dec (2024)"},
+  {"category": "base_rate", "query": "Укренерго максимум черг 2026 \"до 4\" черг графіки відключень рекорд", "by": "scout-2", "status": "done", "finding": "no national max found; regional schedules up to 6 queues 1 Jan 2026"},
+  {"category": "base_rate", "query": "Укренерго графіки погодинних відключень січень 2026 від до черг", "by": "scout-2", "status": "done", "finding": "nationwide schedules on most Jan 2026 days; no national ranges stated"},
+  {"category": "base_rate", "query": "Укренерго \"черг\" відключення 31 грудня 2025 1 січня 2026 графіки", "by": "scout-2", "status": "done", "finding": "31 Dec 2025 Ukrenergo gave no volume; 1 Jan 2026 regional 2-6 queues"},
+  {"category": "upcoming_events", "query": "погода морози кінець грудня 2026 Україна прогноз Діденко", "by": "scout-1", "status": "done", "finding": "Dec 2026 alternating thaw/short frosts; 2nd half colder in east (0..+5 day, -1..-5 night); winter 1-2C above normal"},
+  {"category": "consensus", "query": "Ukrenergo outages holidays New Year Christmas 2026 forecast", "by": "scout-1", "status": "done", "finding": "no 2026 holiday statement; 2025 precedent: Christmas-period strikes, outages continued"},
+  {"category": "consensus", "query": "Укренерго прогноз відключення світла новорічні свята 2026", "by": "main", "status": "done", "finding": "only Dec 2025 items: ex-minister doubted holiday relief; deficit even without strikes"},
+  {"category": "disconfirmation", "query": "Укренерго 4 черги графіки погодинних відключень", "by": "main", "status": "done", "finding": "only 2024 examples of 4 queues; no Dec 2026 4-queue announcement found", "tests": "assumption that the upper end stays in the 3-3.5 band (no escalation to 4+ by 25 Dec)"},
+  {"category": "disconfirmation", "query": "Укренерго \"до 4 черг\" 2026", "by": "main", "status": "done", "finding": "Shmyhal 13 Feb 2026: without attacks, 3-3.5 queues through Feb; Nov 2026 up to 2.5, mid-Oct 2026 up to 2", "tests": "assumption that the upper end stays in the 3-3.5 band"},
+  {"category": "disconfirmation", "query": "Укренерго завтра графіки не застосовуватимуться грудень 2025 січень 2026", "by": "scout-2", "status": "done", "finding": "no-schedule days were rare in Dec-Feb; first schedule-free day ~mid-March 2026", "tests": "assumption that schedules will still be applied on 25 Dec"},
+  {"category": "other", "query": "nuclear units repair Ukraine December 2026 capacity", "by": "scout-1", "status": "skipped", "finding": "not found"}
+],
+ "adjustments": [
+  {"event": "max-of-posts rule plus escalating strike campaign (Dec 2026) and Christmas-period strike precedent", "date": "2026-12-14", "effect": "+0.5 tail mass shifted to 4-4.5 (p90 to 4.05)", "sources": [1, 2, 4]},
+  {"event": "25 Dec is a public holiday (lower demand) and recent weekend dip to 3", "date": "2026-12-12", "effect": "~25% mass kept at 3 or below", "sources": [1]}
+]}
