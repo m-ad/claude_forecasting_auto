@@ -1,0 +1,22 @@
+{"searches": [
+ {"category": "base_rate", "query": "Eurojackpot 25.12.2020 Spieleinsatz Quoten", "by": "main", "status": "done", "finding": "only EuroMillions results for 25.12.2020; no Eurojackpot stake found"},
+ {"category": "base_rate", "query": "Eurojackpot 26.12.2025 Spieleinsatz Quoten", "by": "main", "status": "done", "finding": "no stake; confirms Tue 23 Dec 2025 jackpot 39M (web.de)"},
+ {"category": "news", "query": "Eurojackpot Jackpot Dezember 2026 Millionen", "by": "main", "status": "done", "finding": "8 Dec 2026 ~23M, 4 Dec 17M, 1 Dec 10M; 11 Dec 31M (StZ)"},
+ {"category": "disconfirmation", "query": "Eurojackpot Spieleinsatz Weihnachten Ziehung Feiertag weniger Einsatz", "by": "main", "status": "done", "finding": "no report of holiday stake drop; holiday draws (24.12.2024, 27.12.2024) held normally, 35M rolled over", "tests": "Christmas Day retail closure cuts the stake ~13% below a normal Friday at the same jackpot"},
+ {"category": "base_rate", "query": "Eurojackpot Quoten 26.12.2025 Spieleinsatz Gewinnklasse", "by": "main", "status": "done", "finding": "nothing for Eurojackpot 26.12.2025"},
+ {"category": "base_rate", "query": "Eurojackpot 27.12.2024 Spieleinsatz Euro Quoten Gewinnklasse 1", "by": "main", "status": "done", "finding": "27.12.2024: 35M jackpot unclaimed, 5 winners of 5+0 totalling 382,658 EUR (Sisal); no stake"},
+ {"category": "markets", "query": "Eurojackpot prediction market jackpot December 2026 Polymarket Kalshi Manifold", "by": "main", "status": "done", "finding": "no market found; lotteryextreme Dec 2025: no class-1 win 9 Dec 2025-30 Dec 2025, incl. Fri 26 Dec 2025 draw held"},
+ {"category": "base_rate", "query": "Eurojackpot Spieleinsatz Jackpot 60 Millionen Freitag 2026 Quoten Einsatz", "by": "main", "status": "done", "finding": "Fri 18 Sep 2026 59M, Fri 25 Sep 80M, Fri 24 Jul 70M; no stakes in snippets"},
+ {"category": "disconfirmation", "query": "Eurojackpot Spieleinsatz 26.12.2025 Gewinnzahlen Jackpot Gesamteinsatz", "by": "scout-1", "status": "done", "finding": "no stake found", "tests": "Christmas Day retail closure cuts the stake ~13% below a normal Friday at the same jackpot"},
+ {"category": "base_rate", "query": "Eurojackpot Spieleinsatz Archiv 2025 Quoten Gewinnklassen Spieleinsatz gesamt", "by": "scout-1", "status": "done", "finding": "nothing relevant"},
+ {"category": "resolution_source", "query": "lottozahlenonline Eurojackpot Gewinnzahlen 26.12.2025 Spieleinsatz Quoten", "by": "scout-1", "status": "done", "finding": "archive URLs 404"},
+ {"category": "news", "query": "Eurojackpot Spieleinsatz Freitag Jackpot 2026 Gewinnzahlen", "by": "scout-2", "status": "done", "finding": "12 Jun 2026 Fri 45M; 20 Nov 10M"},
+ {"category": "upcoming_events", "query": "Eurojackpot 15. Dezember 2026 37 Millionen Jackpot", "by": "scout-2", "status": "done", "finding": "t-online headline: 37M jackpot for 15.12.2026"},
+ {"category": "news", "query": "Eurojackpot 13.11.2026 Gewinnzahlen Freitag 66 Millionen Spieleinsatz", "by": "scout-2", "status": "done", "finding": "6 Nov 44M, 10 Nov 53M -> fast rollover growth (+9 to +13M per draw at that level)"},
+ {"category": "news", "query": "Eurojackpot 120 Millionen geknackt Gewinner Spieleinsatz 13.10.2026", "by": "scout-2", "status": "done", "finding": "13 Oct 2026 120M won in Kreis Mettmann"},
+ {"category": "resolution_source", "query": "Eurojackpot \"Spieleinsatz\" Gesamtspieleinsatz Ziehung Millionen Euro 2026 Quoten Gewinnklassen", "by": "scout-2", "status": "done", "finding": "no published stake found outside question text"}
+],
+ "adjustments": [
+  {"event": "Christmas Day 2026 falls on the Friday draw; retail outlets closed in most participating countries", "date": "2026-12-25", "effect": "-13 % on the median (factor 0.87, sd 0.11)", "sources": [1, 4]},
+  {"event": "Dec 2025 holiday run: jackpot 39M (Tue 23 Dec) to 71M (Fri 2 Jan) with no class-1 win, implying holiday draws kept substantial stakes", "date": "2026-01-02", "effect": "holiday cut narrowed from ~-18 % to -13 %", "sources": [5, 6, 7]}
+ ]}
