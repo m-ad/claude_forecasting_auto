@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "S&P 500 close December 11 2026", "by": "main", "status": "done", "finding": "Close 7,066.17 on 2026-12-11 (+0.28%); 2026-12-10 close 7,046.57 (-2.91%); week -3.2%"},
+  {"category": "news", "query": "stock futures Sunday December 13 2026", "by": "main", "status": "done", "finding": "S&P futures +0.4% to +0.6% Sunday evening 2026-12-13; stopgap bill averted shutdown"},
+  {"category": "markets", "query": "Kalshi S&P 500 December 24 2026", "by": "main", "status": "done", "finding": "No Dec-24 contract found; year-end Kalshi pages stale (median ~7,120 for Dec 31, ~23 days old)"},
+  {"category": "disconfirmation", "query": "stock market selloff December 2026 AI financing Fed hike", "by": "main", "status": "done", "finding": "Selloff driven by Fed hike to 4.00-4.25% plus AI-financing fears (Nscale pause); ~80% Jan hike priced; BofA sees more hikes", "tests": "the assumption that the index drifts flat-to-up from ~7,066 with ~1.4% daily vol (no continuing sell-off momentum after the Fed hike)"},
+  {"category": "base_rate", "query": "S&P 500 December seasonality second half of December historical returns", "by": "main", "status": "done", "finding": "Second half of December positive ~78-80% of years since 1950, avg +1.2-1.7%; 2018 the big exception"},
+  {"category": "other", "query": "VIX December 11 2026 close", "by": "main", "status": "done", "finding": "VIX 23.25 on 2026-12-11, down from 26.23"},
+  {"category": "markets", "query": "Polymarket S&P 500 December 2026", "by": "main", "status": "done", "finding": "Only stale/expired SPY daily markets; nothing usable for Dec 24"},
+  {"category": "other", "query": "S&P 500 200-day moving average December 2026 technical support", "by": "main", "status": "done", "finding": "Index below 200-DMA (~7,300-7,375); BTIG flagged 7,000-7,100 support zone"},
+  {"category": "upcoming_events", "query": "PPI December 15 2026 expectations stocks week ahead", "by": "main", "status": "done", "finding": "Nov PPI Tue Dec 15 (consensus -0.2% m/m); Oracle Mon AMC; Micron Thu; triple witching Fri Dec 18"},
+  {"category": "upcoming_events", "query": "quadruple witching December 18 2026 options expiration", "by": "main", "status": "done", "finding": "Quad witching Fri 2026-12-18; Anthropic joins Nasdaq-100 effective Dec 21"},
+  {"category": "disconfirmation", "query": "strategist bearish S&P 500 further downside December 2026 correction", "by": "main", "status": "done", "finding": "BTIG Krinsky: could break below 7,000, retest 6,600; breadth not washed out", "tests": "the assumption that the index drifts flat-to-up from ~7,066 (no continuing sell-off momentum)"},
+  {"category": "news", "query": "Wall Street week ahead December 14 2026", "by": "main", "status": "done", "finding": "Cautious tone; Micron the AI test; Lutnick export-control testimony Thu"},
+  {"category": "base_rate", "query": "Santa Claus rally odds 2026 after Fed hike", "by": "main", "status": "done", "finding": "Santa window ~+1.3% avg, positive ~3/4 years; December hike years weaker (small sample)"},
+  {"category": "news", "query": "S&P 500 futures Monday December 14 2026 Asia trading", "by": "main", "status": "done", "finding": "Asia session ES +0.48% to +0.72%; Nikkei +2%, Kospi +1.8% on 2026-12-14"},
+  {"category": "base_rate", "query": "S&P 500 two weeks after Fed rate hike selloff historical 1994 2018 December", "by": "main", "status": "done", "finding": "When Fed hiked during correction, lower a week later 7 of 8 (median -0.91%; low-quality source); 2018 fell 7.7% Dec 18-24"},
+  {"category": "markets", "query": "SPX options implied move December 24 expiration 2026", "by": "main", "status": "done", "finding": "OptionCharts as of 2026-12-10: Dec 24 SPX expected move +/-3.15% (IV 20.3%)"},
+  {"category": "upcoming_events", "query": "Oracle earnings December 14 2026 preview AI capex", "by": "main", "status": "done", "finding": "Oracle reports Mon Dec 14 AMC; options imply ~15% stock move, largest since 2011 - AI-financing headline risk"}
+],
+ "adjustments": [
+  {"event": "S&P 500 futures up ~0.5% in Sunday/Asia trading 2026-12-13/14", "date": "2026-12-14", "effect": "+5 pp (effective start ~7,100, cushion ~1.4% instead of 0.9%)", "sources": [2, 3]},
+  {"event": "Second-half-December seasonality (positive ~78% of years)", "date": "2026-12-14", "effect": "+2 pp (drift ~+0.3% over window)", "sources": [5]},
+  {"event": "Hawkish Fed hike plus AI-financing stress, index below 200-DMA, breadth not washed out", "date": "2026-12-10", "effect": "-4 pp (fatter left tail / momentum)", "sources": [4, 6]}
+]}
