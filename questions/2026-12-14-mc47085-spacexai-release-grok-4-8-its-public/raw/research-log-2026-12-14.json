@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "fetch docs.grok.com/developers/release-notes (redirect from docs.x.ai)", "by": "main", "status": "done", "finding": "No Grok 4.8 entry; newest entries November 2026 (grok-build-0.1 EOL Nov 19)"},
+  {"category": "resolution_source", "query": "fetch docs.grok.com/developers/models", "by": "main", "status": "done", "finding": "Newest text model grok-4.7; no grok-4.8 (2026-12-14)"},
+  {"category": "news", "query": "Grok 4.8 release", "by": "main", "status": "done", "finding": "Not released; Dec 3 guide says docs list 4.7 only; Dec 9 teaser unconfirmed"},
+  {"category": "news", "query": "Grok 4.8 API December 2026", "by": "main", "status": "done", "finding": "No grok-4.8 API ID; Musk Nov 10 said Bot users first, no API timeline"},
+  {"category": "news", "query": "Musk Grok 4.8 launch date", "by": "main", "status": "done", "finding": "No official date; Nov 17 'week or two' lapsed; Nov 19 several beta variants"},
+  {"category": "markets", "query": "Polymarket Grok 4.8 released by", "by": "main", "status": "done", "finding": "Decrypt market: Dec 15 7%, Dec 22 37%, Dec 31 50% (any public release)"},
+  {"category": "news", "query": "Grok 4.8 news this week", "by": "main", "status": "done", "finding": "Bighatgroup Dec 13 weekly: limited testing, no API ID/price/date"},
+  {"category": "markets", "query": "Kalshi Grok 4.8 release", "by": "main", "status": "done", "finding": "No Kalshi 4.8 market; Public.com before Dec 25 54% (thin, inconsistent)"},
+  {"category": "disconfirmation", "query": "Grok 4.8 Christmas launch", "by": "main", "status": "done", "finding": "No confirmed Christmas launch; only the 'merry christmas' teaser caption", "tests": "nothing ships to the API in the 11-day window despite the 'merry christmas' teaser"},
+  {"category": "base_rate", "query": "Grok 4.8 delayed Musk December", "by": "main", "status": "done", "finding": "Training slipped repeatedly (C++ rewrite); 57 days to RL; Musk admits lagging Opus 5.5"},
+  {"category": "base_rate", "query": "Grok 4.7 API release same day September 21 2026", "by": "main", "status": "done", "finding": "Grok 4.7 hit API same day as launch; 4.7 Fast never on public API; 4.7 also missed early-Sept targets"},
+  {"category": "resolution_source", "query": "\"grok-4.8\" API model", "by": "main", "status": "done", "finding": "No grok-4.8 ID in aggregators as of Nov 27"},
+  {"category": "news", "query": "SpaceXAI x.ai news December 2026", "by": "main", "status": "done", "finding": "Nothing relevant"},
+  {"category": "markets", "query": "Manifold Grok 4.8 release date market", "by": "main", "status": "done", "finding": "Stale Manifold snapshots; 85% 'before Dec 2026' already wrong"},
+  {"category": "other", "query": "fetch public.com and bighatgroup pages", "by": "main", "status": "done", "finding": "Public.com buckets non-monotone, ~$1.2k volume; Bighat Dec 13: preview access is not GA"},
+  {"category": "news", "query": "testingcatalog Grok 4.8", "by": "main", "status": "skipped", "finding": "covered by other searches"}
+],
+ "adjustments": [
+  {"event": "Thin release-date markets price any public release by Dec 22-25 at ~37-54%", "date": "2026-12-14", "effect": "+3 pp", "sources": [7, 8]},
+  {"event": "Dec 13 roundup: still limited testing, no API ID/price", "date": "2026-12-13", "effect": "-1 pp", "sources": [5]}
+]}
