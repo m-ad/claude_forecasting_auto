@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "FRED WDTGAL Wednesday TGA levels Nov-Jan 2022-2026 (WebFetch fredgraph.csv)", "by": "main", "status": "done", "finding": "Dec 9 2026 = 823,025; Dec 2 = 944,665; past Decembers: 2025 Dec10 806/Dec17 861/Dec24 802/Dec31 873; 2024 Dec11 711/Dec18 804/Dec25 735; 2023 Dec13 631/Dec20 733/Dec27 713; 2022 Dec14 342/Dec21 435/Dec28 410"},
+  {"category": "resolution_source", "query": "Treasury General Account balance December 11 2026", "by": "main", "status": "done", "finding": "nothing for December; latest found Nov 19 ~892bn"},
+  {"category": "resolution_source", "query": "Daily Treasury Statement December 10 2026 operating cash balance", "by": "main", "status": "done", "finding": "not indexed; DTS 20261211 PDF fetch returned 503"},
+  {"category": "base_rate", "query": "TGA December 2025 H.4.1 December 17 2025 Treasury general account", "by": "main", "status": "done", "finding": "Dec 10 2025 805.8, Dec 31 2025 837.3/872.9; week avg Dec 17 2025 833"},
+  {"category": "base_rate", "query": "Treasury cash balance December 2025 daily path tax date December 15 2025 TGA", "by": "main", "status": "done", "finding": "year-end 2025 872.9 vs 850 assumption; Jan 2 2026 781"},
+  {"category": "base_rate", "query": "December 15 corporate tax receipts Treasury cash balance jump", "by": "main", "status": "done", "finding": "mid-Dec corporate estimated taxes boost TGA; no 2026 data yet"},
+  {"category": "news", "query": "Treasury cash balance mid-December tax date reserves repo December 2026", "by": "main", "status": "done", "finding": "Treasury assumes 850bn end-Dec; Fed RMPs ongoing"},
+  {"category": "news", "query": "TGA drawdown December 2026 reserves bill paydown", "by": "main", "status": "done", "finding": "Treasury refunding: cut short bill sizes in December around mid-Dec tax receipts, raise in January"},
+  {"category": "news", "query": "\"Treasury General Account\" December 2026 funding pressure repo SOFR year-end", "by": "main", "status": "done", "finding": "SRF draw $65bn Nov 27-30 with TGA ~1,032bn Nov 30"},
+  {"category": "upcoming_events", "query": "Treasury bill auction sizes December 2026 net paydown", "by": "main", "status": "done", "finding": "4-wk cut 115->100, 8-wk 110->95 for Dec 3 auctions (secondary source)"},
+  {"category": "markets", "query": "Kalshi Treasury general account balance market", "by": "main", "status": "done", "finding": "Kalshi KXTGAW weekly; Public.com Dec 11 2026 contract: >800 ~73-86%, >825 ~16-32% => Dec 11 ~815"},
+  {"category": "markets", "query": "Kalshi US Treasury cash balance December 18 2026", "by": "main", "status": "done", "finding": "no Dec 18/23 market found"},
+  {"category": "consensus", "query": "New York Fed reserves forecast Treasury cash balance end of December 2026", "by": "main", "status": "done", "finding": "no NY Fed number; Treasury 850bn end-Dec"},
+  {"category": "schedule", "query": "H.4.1 December 24 2026 release schedule Federal Reserve", "by": "main", "status": "done", "finding": "H.4.1 on Dec 3,10,17,24,31 4:30pm"},
+  {"category": "disconfirmation", "query": "TGA unexpectedly rises late December Treasury cash balance above estimate", "by": "main", "status": "done", "finding": "end-Dec 2025 came in 873 vs 850 assumed; Dec 24 2025 itself was 802", "tests": "that Dec 23 sits near/below the 850 end-Dec target (median 835) rather than at a post-tax-date high near 880-900"},
+  {"category": "disconfirmation", "query": "TGA 2026 year-end projection analysts expect Treasury cash balance below $800 billion December", "by": "main", "status": "done", "finding": "no analyst projections below 800 found", "tests": "downside: Dec 23 well below 800 after bill-cut paydowns"}
+],
+ "scouts": "none spawned: short clock and the answer rests on one series (FRED WDTGAL) plus Treasury guidance",
+ "adjustments": [
+  {"event": "Seasonal pattern: TGA change from 2nd Wednesday of Dec to the Wednesday ~Dec 20-24 (2022-2025: +24, +65..+102, +24, -4)", "date": "2025-12-24", "effect": "+12 on median vs Dec 9 value (823 -> 835)", "sources": [1]},
+  {"event": "Treasury guidance of $850bn end-December balance, with Dec 31 typically above the pre-Christmas Wednesday", "date": "2026-11-02", "effect": "anchors median below 850", "sources": [2]}
+]}
