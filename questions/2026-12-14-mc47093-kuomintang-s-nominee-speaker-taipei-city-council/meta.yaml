@@ -1,0 +1,47 @@
+slug: 2026-12-14-mc47093-kuomintang-s-nominee-speaker-taipei-city-council
+title: Will the Kuomintang's nominee for Speaker of the Taipei City Council receive at least 32 votes
+  in the first round of voting on December 25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47093/
+post_id: 47093
+question_id: 47344
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T20:01:59Z'
+  closes: '2026-12-14T23:01:59Z'
+  submitted: '2026-12-14T20:12:55+00:00'
+  submitted_forecast:
+    probability_yes: 0.63
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.63
+  iqr:
+  - 0.52
+  - 0.72
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

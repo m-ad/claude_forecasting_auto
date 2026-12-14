@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "台北市議會 議長 民眾黨 陳炳甫", "by": "main", "status": "done", "finding": "12-12/13: Chen Ping-fu to register 15 Dec; seeks TPP 6 + allies 3; Ko: Chen qualified, talk to Huang/Chou/6 councillors; TPP votes as bloc after meeting"},
+  {"category": "news", "query": "民眾黨 議長 副議長 藍白合作 各縣市議會 2026年12月", "by": "main", "status": "done", "finding": "Huang (12-09) wants blue-white cooperation renegotiated; rumour TPP's Huang Ching-ying wants Taipei deputy speaker"},
+  {"category": "news", "query": "黃瀞瑩 副議長 台北市議會 國民黨 葉林傳", "by": "main", "status": "done", "finding": "KMT pairing Chen + Yeh Lin-chuan (KMT) as deputy; green-white (Liu + Huang Ching-ying) scenario floated by KMT's Chung Hsiao-ping"},
+  {"category": "news", "query": "北市議長 民眾黨團 決定 支持 12月14日", "by": "main", "status": "done", "finding": "No TPP decision yet; Huang: no dialogue with KMT since election; DPP's Lin Liang-chun courting TPP"},
+  {"category": "base_rate", "query": "2022 台北市議會 議長選舉 戴錫欽 38票 民眾黨 投票", "by": "main", "status": "done", "finding": "2022: Tai 38 (KMT 31 + New Party + 2 indep + all 4 TPP) vs DPP 21; TPP split on deputy"},
+  {"category": "news", "query": "黃國昌 議長選舉藍白合 鄭麗文 國民黨中央", "by": "main", "status": "done", "finding": "12-12: Huang says KMT HQ absent; Taichung grievances first; KMT asks for patience"},
+  {"category": "markets", "query": "Polymarket OR Manifold Taipei council speaker election 2026", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "disconfirmation", "query": "北市議長 綠白合 劉耀仁 民眾黨 苗博雅 徐立信", "by": "main", "status": "done", "finding": "DPP keeps door open to TPP; green-white is rumour only; Hsu Li-hsin vote 'key'", "tests": "TPP (blue-white cooperation) backs KMT speaker nominee with at least one vote in round 1"},
+  {"category": "disconfirmation", "query": "民眾黨 自推 議長 候選人 第一輪 議會 2022 2026", "by": "main", "status": "done", "finding": "Only precedent of TPP self-nominating round 1 is 2024 Legislative Yuan (Huang Shan-shan); Taichung TPP 'no obligation to support KMT'", "tests": "TPP votes for KMT nominee in round 1 rather than fielding its own"},
+  {"category": "news", "query": "徐立信 議長 投票 民眾黨 跟隨 2026", "by": "main", "status": "done", "finding": "nothing relevant on vote intention"},
+  {"category": "news", "query": "台北市議會 議長 民眾黨 陳炳甫 劉耀仁", "by": "scout-1", "status": "done", "finding": "no TPP decision reported"},
+  {"category": "news", "query": "北市議長選舉 民眾黨團 藍白合 議長 12月", "by": "scout-1", "status": "done", "finding": "11-30 LTN: blue speaker/white deputy rumour; TPP decides in caucus"},
+  {"category": "consensus", "query": "黃國昌 議長選舉 民眾黨 議員 支持 國民黨 提名 議長 副議長", "by": "scout-1", "status": "done", "finding": "12-02 Chou Yu-hsiu: no interest exchange, defectors expelled, bloc voting"},
+  {"category": "news", "query": "北市議長 黃瀞瑩 民眾黨團 議長 表態 國民黨團 陳炳甫 初選", "by": "scout-1", "status": "done", "finding": "several TPP councillors want deputy post; no consensus"},
+  {"category": "disconfirmation", "query": "台北市議長 國民黨團 推派 民眾黨 副議長 黃瀞瑩 綠白合 劉耀仁 12月25日", "by": "scout-1", "status": "done", "finding": "no DPP-TPP deal reported", "tests": "TPP backs KMT nominee in round 1"},
+  {"category": "upcoming_events", "query": "國民黨 台北市議長 初選 12月18日", "by": "main", "status": "skipped", "finding": "covered by first search: registration 15-16 Dec, primary 18 Dec"}
+],
+ "adjustments": [
+  {"event": "Huang Kuo-chang declares 2026 blue-white cooperation over / must be renegotiated; no KMT-TPP dialogue yet; TPP undecided and courted by DPP", "date": "2026-12-12", "effect": "-12 pp", "sources": [3, 4, 5]}
+]}
