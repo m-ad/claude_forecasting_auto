@@ -1,0 +1,64 @@
+slug: 2026-12-14-mc47096-how-many-poultry-farm-hpai-cases-japan
+title: How many poultry-farm HPAI cases will Japan have reported in the 2026–27 season by 25 December
+  2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47096/
+post_id: 47096
+question_id: 47347
+type: discrete
+unit: cases
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T20:37:24Z'
+  closes: '2026-12-14T23:37:24Z'
+  submitted: '2026-12-14T21:12:05+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.10707931253415877
+    - 0.2559194234178194
+    - 0.46181419595791945
+    - 0.6514543525956862
+    - 0.7769562831642514
+    - 0.8565288211775713
+    - 0.9016090772450137
+    - 0.9355863551008008
+    - 0.9583944922338845
+    - 0.9711536126689875
+    - 0.9789933207928455
+    - 0.9844247716498117
+    - 0.9886772802477036
+    - 0.9923526474955664
+    - 0.9957454800091373
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 9.6
+  iqr:
+  - 8.4
+  - 11.0
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
