@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "CKZ27 EUA December 2027 settlement price", "by": "main", "status": "done", "finding": "ICE Dec27 last 84.90 on 11 Dec 2026; question text gives settlement 84.98 on 11 Dec"},
+  {"category": "resolution_source", "query": "tradingeconomics EU carbon permits December 2026", "by": "main", "status": "done", "finding": "EEX spot auctions 83.92 (3 Dec), 83.37 (8 Dec); TE page fetched: benchmark 80.45-80.52 on 14 Dec, -2.6% d/d"},
+  {"category": "news", "query": "EU carbon price news December 2026", "by": "main", "status": "done", "finding": "benchmark closed 82.65 on Fri 11 Dec; Council ETS talks collapsed early 12 Dec"},
+  {"category": "news", "query": "Environment Council general approach ETS MSR 700 million carbon market reaction", "by": "main", "status": "done", "finding": "MSR 700m threshold deal from Oct 2026 already endorsed by EP; muted market effect"},
+  {"category": "markets", "query": "EUA options implied volatility carbon 2026", "by": "main", "status": "done", "finding": "Barchart CKZ26 IV ~25% (9 Dec, possibly stale); long-run ATM IV ~50%; realised ~45%"},
+  {"category": "disconfirmation", "query": "EU carbon price falls slump December 2026", "by": "main", "status": "done", "finding": "no Dec slump before 14 Dec; Nov drop -6.4% to ~82 on 18 Nov; 84.01 on 4 Dec", "tests": "random walk centred near the latest CKZ27 settlement (~85) with no drift"},
+  {"category": "consensus", "query": "EUA price forecast 2027 analysts BNEF Veyt", "by": "main", "status": "done", "finding": "early-2026 Reuters poll 2027 avg 107; stale, not used beyond showing structural upside view"},
+  {"category": "news", "query": "EU environment ministers ETS reform talks collapse carbon price December 12 2026", "by": "main", "status": "done", "finding": "Italy/Poland blocking minority; file passes to Lithuanian presidency 2027; EP vote postponed"},
+  {"category": "news", "query": "EU carbon price Monday 14 December 2026 ETS reform failure", "by": "main", "status": "done", "finding": "Confindustria backs blockade and wants price cap (13 Dec); no live price in results"},
+  {"category": "news", "query": "TTF gas price December 2026 week", "by": "main", "status": "done", "finding": "TTF front month ~73.5 EUR/MWh 12 Dec, two-month low, fourth weekly decline; storage 59% on 9 Dec"},
+  {"category": "base_rate", "query": "EUA price Christmas holiday thin liquidity late December historical move", "by": "main", "status": "done", "finding": "Dec 2024 thin-market rally; Dec 2025 auctions paused from 15 Dec, volumes -35%; no systematic study"},
+  {"category": "markets", "query": "investment funds net long EUA position December 2026", "by": "main", "status": "done", "finding": "funds net long ~23m EUAs late Nov, down from 126m in Jan: light positioning"},
+  {"category": "disconfirmation", "query": "EU carbon prices rebound rally December 2026", "by": "main", "status": "done", "finding": "rebound to 83.75 on 23 Nov on cold weather; no Dec rally found", "tests": "no upside drift above ~88 by 24 Dec"},
+  {"category": "base_rate", "query": "EUA carbon price volatility historical daily", "by": "main", "status": "skipped", "finding": "covered by IV search"},
+  {"category": "upcoming_events", "query": "EUA auction calendar December 2026 holiday", "by": "main", "status": "skipped", "finding": "news says last primary auction of quarter on 14 Dec"},
+  {"category": "base_rate", "query": "CKZ27 52-week range and November path (question text)", "by": "main", "status": "done", "finding": "52w range 65.28-96.35; 94.22 on 13 Nov to 83.09 on 20 Nov: ~11% in 5 sessions"},
+  {"category": "schedule", "query": "ICE Endex circular E26/021 24 December early settlement (question text)", "by": "main", "status": "done", "finding": "24 Dec normal trading day, settlement window 13:50-14:00 CET"}
+],
+ "adjustments": [
+  {"event": "EU Council ETS reform talks collapse; benchmark falls ~2.6% to ~80.5 on 14 Dec", "date": "2026-12-14", "effect": "centre from 85.0 to 83.5", "sources": [2, 3, 4]}
+ ]}
