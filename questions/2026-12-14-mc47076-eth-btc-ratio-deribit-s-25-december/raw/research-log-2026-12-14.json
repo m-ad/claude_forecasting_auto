@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch Deribit get_index_price eth_btc + get_delivery_prices eth_usd/btc_usd (60 days)", "by": "main", "status": "done", "finding": "eth_btc index 0.031125 at ~05:10Z 14 Dec 2026; delivery ratio 0.03073 on 12 and 13 Dec; 59d daily log sd 1.6%, last 20d 2.3%"},
+  {"category": "news", "query": "ethereum price news December 13 2026", "by": "main", "status": "done", "finding": "nothing dated December; latest Fortune tracker Oct 30 ETH $2,233"},
+  {"category": "news", "query": "bitcoin price news December 14 2026", "by": "main", "status": "done", "finding": "nothing dated mid-December; BTC ~$58.5k on 25 Nov"},
+  {"category": "base_rate", "query": "ETH/BTC ratio volatility historical daily standard deviation", "by": "main", "status": "done", "finding": "no ratio sd published; ETH vs BTC USD vol ~59% vs 42% (CME 2023); computed own from Deribit"},
+  {"category": "markets", "query": "Polymarket ethereum price December 31 2026", "by": "main", "status": "done", "finding": "ETH dip to $1,500 by Dec 31 odds 45% on 1 Dec; no ETH/BTC ratio market"},
+  {"category": "news", "query": "ETH BTC ratio ether outperforms bitcoin December 2026", "by": "main", "status": "done", "finding": "ratio ~0.0281 start of Dec, jumped ~6.7% to ~0.030 on 3-4 Dec; analysts call it cyclical"},
+  {"category": "disconfirmation", "query": "ethereum underperforms bitcoin ETH ETF outflows December 2026", "by": "main", "status": "done", "finding": "ETH ETFs record 10-week outflow streak (~$3.4bn) through 4 Dec; supports downside drift but already priced in ratio", "tests": "random-walk median at current ratio (no drift / no mean reversion after the ~11% ETH bounce since mid-Nov)"},
+  {"category": "news", "query": "Talos state of the market December 2026 crypto selloff", "by": "main", "status": "done", "finding": "Talos via ffnews: $2bn liquidations, quant selling; The Block: quantum-fear selloff 2-5 Dec, F&G 6"},
+  {"category": "disconfirmation", "query": "ETH/BTC ratio after crypto crash mean reversion history", "by": "main", "status": "done", "finding": "mixed: 2021/2023 ETH/BTC rose during crashes, late-2025 fell; no rigorous evidence of drift", "tests": "no drift after crash bounce"},
+  {"category": "news", "query": "crypto market news December 12 2026 bitcoin ether rebound", "by": "main", "status": "done", "finding": "nothing dated 12 Dec; Dec 1 BTC $60,185 ETH $1,676"},
+  {"category": "news", "query": "Ethereum news December 2026", "by": "scout-1", "status": "done", "finding": "Glamsterdam to Hoodi testnet 15 Dec; Hegota scope 17 Dec; ETH ETF outflows 1-8 Dec ~$278M"},
+  {"category": "other", "query": "ETH/BTC ratio December 2026", "by": "scout-1", "status": "done", "finding": "0.0284 close 8 Nov; ~0.03 touch early Dec"},
+  {"category": "markets", "query": "Polymarket ethereum price end of December 2026", "by": "scout-1", "status": "done", "finding": "ETH new ATH by 31 Dec ~4%; Kalshi <$1000 EOY 9%"},
+  {"category": "markets", "query": "Deribit ETH options 25 December 2026 expiry implied volatility", "by": "scout-1", "status": "done", "finding": "ETH 25 Dec ATM IV ~74% on 9 Dec; DVOL 135->76 4-9 Dec"},
+  {"category": "disconfirmation", "query": "ETH/BTC ratio December 2026", "by": "scout-2", "status": "done", "finding": "ratio range 0.028-0.032 since Nov; 6.7% one-day move on 3 Dec", "tests": "tails within ~±12% at p5/p95"},
+  {"category": "disconfirmation", "query": "Ethereum ETF outflows liquidations crypto crash December 2026", "by": "scout-2", "status": "done", "finding": "$957M ETH ETF outflows 16 Nov-4 Dec; $604M ETH liquidations 5 Dec", "tests": "no drift"},
+  {"category": "base_rate", "query": "bitcoin dominance ether underperform December 2026", "by": "scout-2", "status": "done", "finding": "ETH down ~20% vs BTC in 2026; higher-beta ETH underperforms in drawdowns"},
+  {"category": "upcoming_events", "query": "Ethereum upgrade catalyst staking unlock ETH price outlook", "by": "scout-2", "status": "done", "finding": "no ETH-specific mainnet catalyst 14-25 Dec found"}
+],
+ "adjustments": [
+  {"event": "ETH higher beta to BTC in a fragile post-crash market (ETH ETF outflow streak)", "date": "2026-12-04", "effect": "-0.3 % on the median (0.0311 -> 0.0310) and slightly heavier left tail", "sources": [3, 5]}
+]}
