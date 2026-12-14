@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Brent crude settles December 11 2026", "by": "main", "status": "done", "finding": "Feb-27 Brent settled $84.77 on 11 Dec (-$5.41, -6.0%), lowest since August; prior settle $90.18 (10 Dec)"},
+  {"category": "news", "query": "oil prices Monday December 14 2026 Brent", "by": "main", "status": "done", "finding": "Brent ~$84.0-85.7 in Asian/European trade 14 Dec, +0.8-1.2% rebound"},
+  {"category": "news", "query": "Houthi attacks Saudi Arabia oil December 13 2026", "by": "main", "status": "done", "finding": "Houthis claim strikes on East-West pipeline pumping station and Jeddah port (12-13 Dec, unverified); Brent to $85.71"},
+  {"category": "markets", "query": "Kalshi OR Polymarket Brent crude price end of December 2026", "by": "main", "status": "done", "finding": "Kalshi Dec-14 daily Brent median ~$82.8; Dec-31 market median ~$92 likely stale; no Polymarket market"},
+  {"category": "base_rate", "query": "Brent implied volatility OVX December 2026", "by": "main", "status": "done", "finding": "OVX 36.7 (10 Dec), 42.9 (2 Dec); peaked 118 in March 2026"},
+  {"category": "base_rate", "query": "Brent crude 10-day price change historical volatility distribution", "by": "main", "status": "done", "finding": "Brent realized vol 10-day 32.6%, 30-day 54.8%, 1-year 72.7% (aggregator pages)"},
+  {"category": "news", "query": "Iran war ceasefire talks oil risk premium December 2026", "by": "main", "status": "done", "finding": "House vote 213-208 to curb Iran war + Netanyahu ouster drove 11 Dec drop; no ceasefire; Hormuz traffic slowed after weekend attacks"},
+  {"category": "disconfirmation", "query": "Brent rebound above $90 analysts December 2026 Hormuz tanker attacks", "by": "main", "status": "done", "finding": "Brent was >$90 as recently as 9-10 Dec on Hormuz mine/tanker attacks; supply growth caps rallies", "tests": "the median stays at the current ~$85 level (no drift back toward the $90+ early-December range or the $95 EIA/MS forecasts)"},
+  {"category": "resolution_source", "query": "Barchart CBG27 Brent February 2027 settlement", "by": "main", "status": "done", "finding": "Oilprice lists CBG27 at 84.77 -5.41; Barchart snippet stale; expiry 30 Dec 2026"},
+  {"category": "consensus", "query": "EIA STEO December 2026 Brent forecast", "by": "main", "status": "done", "finding": "EIA Dec STEO (8 Dec): Brent ~$95 Dec-2026 avg, $85 2027 avg, stock builds 3.4 mb/d 1H27"},
+  {"category": "base_rate", "query": "Brent price Christmas week historical moves December 24", "by": "main", "status": "done", "finding": "Christmas Eve sessions 2024 +1.2%, 2025 -0.2%; thin trade; December direction ~coin flip (16 up/17 down)"},
+  {"category": "consensus", "query": "oil market outlook week ahead December 15 2026", "by": "main", "status": "done", "finding": "blogs: range-bound, WTI weekly range $72-93; Hormuz upside risk; low authority"},
+  {"category": "disconfirmation", "query": "Brent falls further below $80 forecast oversupply 2027 glut December 2026", "by": "main", "status": "done", "finding": "JPM high-$70s 1H27, ING $77 2027, Rystad/BofA $80 2027; no report of sub-$80 trading yet", "tests": "downside limited to ordinary volatility; no structural slide below $80 before 24 Dec"},
+  {"category": "upcoming_events", "query": "Fed meeting December 2026 date oil dollar", "by": "main", "status": "done", "finding": "FOMC was 8-9 Dec; next Jan 26-27 2027; no Fed meeting in window"},
+  {"category": "markets", "query": "Brent options skew put call December 2026 traders", "by": "main", "status": "done", "finding": "recent months: put-skewed Brent options (heavy put buying); no Dec-2026 specific figures"}
+],
+ "adjustments": [
+  {"event": "Houthi claimed strikes on Saudi East-West pipeline / Jeddah (12-13 Dec) plus continuing Hormuz attacks", "date": "2026-12-13", "effect": "upper tail widened (p95 to ~$98) rather than median shift", "sources": [3, 4]}
+ ]}
