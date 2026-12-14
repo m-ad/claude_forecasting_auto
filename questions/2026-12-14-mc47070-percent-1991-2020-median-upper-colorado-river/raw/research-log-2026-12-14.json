@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch NRCS UpdateReport Upper Colorado River Basin 2026-12-13", "by": "main", "status": "done", "finding": "NRCS report Sunday 2026-12-13: Colorado River Basin Above Lake Powell SWE index 95%, precip 161%; Yampa/White 65, Headwaters 64, Upper Green 92, Gunnison 100, San Juan 142 [1]"},
+  {"category": "resolution_source", "query": "Colorado River Basin above Lake Powell snowpack percent median December 2026", "by": "main", "status": "done", "finding": "trackers: 98% Dec 11, 94% Dec 4, CW3E 89% Dec 2 [2][4]"},
+  {"category": "resolution_source", "query": "Colorado snowpack December 13 2026 percent of median statewide", "by": "main", "status": "done", "finding": "Colorado statewide 87% of median through Dec 11 (BoulderCast); lakepowellwaterlevel 95% Dec 13, 103% Dec 7 [2]"},
+  {"category": "news", "query": "OpenSnow Colorado daily snow December 2026", "by": "scout-1", "status": "done", "finding": "OpenSnow Dec 13: light refresh north Sun night, refresh Tue night Dec 15-16 favouring north/west, moderate storm ~Dec 22 [3]"},
+  {"category": "news", "query": "Colorado mountains snow forecast this week storm December 2026", "by": "scout-1", "status": "done", "finding": "nothing current"},
+  {"category": "consensus", "query": "CPC 8-14 day outlook precipitation December 2026", "by": "scout-1", "status": "done", "finding": "CPC Dec 9 leans wet West Coast to Continental Divide Dec 17-23 (secondhand, Watchers) [6]"},
+  {"category": "news", "query": "Utah Uinta snow forecast December 2026", "by": "scout-1", "status": "done", "finding": "only Dec 2025 pages"},
+  {"category": "news", "query": "Colorado snowpack December 2026", "by": "scout-3", "status": "done", "finding": "only 2025-26 items"},
+  {"category": "disconfirmation", "query": "Colorado snowstorm forecast before Christmas 2026 mountains", "by": "scout-3", "status": "done", "finding": "no multi-foot storm cycle forecast found", "tests": "assumption that the index ends near/slightly below the current 95% (dry-day decay roughly offset by Dec 14-16 northern storms and a moderate Dec 22 storm)"},
+  {"category": "disconfirmation", "query": "Utah snowpack December 2026 dry spell ridge", "by": "scout-3", "status": "done", "finding": "KUER Dec 11: southern Utah ~2x normal, pattern expected to persist; no dry ridge forecast [7]", "tests": "assumption that the index ends near/slightly below 95%; checked for a prolonged dry ridge"},
+  {"category": "markets", "query": "Kalshi Polymarket Colorado snowpack December 2026", "by": "main", "status": "done", "finding": "no snowpack market; Kalshi Denver Dec snowfall only"},
+  {"category": "consensus", "query": "Colorado River Winter Outlook 2026-27 El Nino snowpack", "by": "main", "status": "done", "finding": "strong El Nino; CW3E NDJ leans wet 0-+20% UCRB; southern basins favoured [4]"},
+  {"category": "disconfirmation", "query": "Colorado big snowstorm forecast December 18-23 2026 mountains", "by": "main", "status": "done", "finding": "NWS Dec 13-16: up to 12 in Rabbit Ears, 8 in Steamboat/Granby, 6 in RMNP/tunnel, 2-3 in Vail/Aspen; nothing for Dec 18-23 [5]", "tests": "assumption the index ends near/slightly below 95% (no big pre-Christmas storm cycle)"},
+  {"category": "base_rate", "query": "CW3E Upper Colorado River Basin update December 2026", "by": "main", "status": "done", "finding": "CW3E Dec 2: 89%; subseasonal models below-normal AR transport weeks 2-3 of December [4]"},
+  {"category": "base_rate", "query": "Upper Colorado snowpack percent of median Christmas 2025 NRCS", "by": "main", "status": "done", "finding": "no clean historical value; NRCS index moved 105 (Dec 5) -> 98 (Dec 11) -> 95 (Dec 13): ~1.3-1.7 pts/day decline in dry spells"},
+  {"category": "base_rate", "query": "Upper Colorado River Basin snowpack percent of median December 25 Christmas Lake Powell", "by": "scout-2", "status": "done", "finding": "NRCS Dec 25 index: 63 (2025), 72 (2023), 80 (2024, row unverified); 2025 mid-Dec ~61 -> 63; Jan 1 2026 77 showing late-Dec swings of 10+ pts; mid-Dec NRCS fetches timed out"}
+],
+ "adjustments": [
+  {"event": "NWS/OpenSnow forecast of Dec 13-16 northern storms (up to 8-12 in) hitting the lowest-percent sub-basins", "date": "2026-12-13", "effect": "+3 on the median vs a dry-decay path", "sources": [3, 5]},
+  {"event": "OpenSnow: only a moderate storm ~Dec 22, little signal Dec 17-21; CW3E below-normal AR transport weeks 2-3", "date": "2026-12-13", "effect": "-2 on the median vs persistence at 95", "sources": [3, 4]}
+]}
