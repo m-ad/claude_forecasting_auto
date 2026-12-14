@@ -1,0 +1,55 @@
+slug: 2026-12-14-mc47075-which-model-ranked-1-overall-category-lmarena
+title: 'Which model will be ranked #1 in the Overall category of LMArena''s Text Arena leaderboard as
+  of December 26, 2026?'
+source: metaculus
+url: https://www.metaculus.com/questions/47075/
+post_id: 47075
+question_id: 47326
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-14'
+  opened: '2026-12-14'
+  closes: '2026-12-14'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-14'
+  opened: '2026-12-14T04:27:59Z'
+  closes: '2026-12-14T07:27:59Z'
+  submitted: '2026-12-14T05:12:36+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Gemini 4 Carbon (Google, any reasoning level): 0.82
+      Gemini 4 Argon (Google, any reasoning level): 0.05
+      Gemini 4 Neon (Google, any reasoning level): 0.02
+      Any other Google model: 0.02
+      Any Anthropic (Claude) model: 0.03
+      Any Meta (Muse) model: 0.02
+      Any OpenAI (GPT) model: 0.03
+      Any other model not listed above: 0.01
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-14'
+  median: 0.82
+  iqr:
+  - 0.75
+  - 0.88
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-14'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

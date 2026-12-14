@@ -1,0 +1,30 @@
+{"searches": [
+  {"category": "resolution_source", "query": "HF datasets-server filter text_style_control latest overall rank<=5", "by": "main", "status": "done", "finding": "2026-11-22 publication: Carbon (High) 1526.54 [1516.9,1536.2] 4255 votes #1; Argon 1519.81 #2; Neon 1512.23 #3; Muse Wonder 1511.90 #4; Opus 5.5 1507.03 #5"},
+  {"category": "resolution_source", "query": "HF datasets-server filter text_style_control full overall rank=1 by date", "by": "main", "status": "done", "finding": "Carbon #1 in every publication since 2026-10-28 (8 pubs, rating 1525.9-1527.5); Argon #1 Sep 30-Oct 22; Opus 5.5 Sep 25; Fable 5 Aug-Sep 13"},
+  {"category": "resolution_source", "query": "LMArena text leaderboard December 2026", "by": "main", "status": "done", "finding": "trackers: Carbon #1 on text, 1527 (style ctrl) / 1539 (raw), board still dated Nov 22"},
+  {"category": "resolution_source", "query": "arena.ai/leaderboard/chat/text (fetch)", "by": "main", "status": "done", "finding": "board dated Nov 22, 2026; GPT-6.3 Astra not listed"},
+  {"category": "schedule", "query": "arena.ai text leaderboard update December 12 2026", "by": "main", "status": "done", "finding": "no Dec Text Arena update; changelog Dec entries only Code/Agent/image boards"},
+  {"category": "schedule", "query": "arena.ai leaderboard-changelog (fetch)", "by": "main", "status": "done", "finding": "last Text Arena addition Nov 22 (Inkling 2 Mini); GPT-6.3 Astra added to WebDev Dec 11"},
+  {"category": "news", "query": "Gemini 4 Carbon arena leaderboard", "by": "main", "status": "done", "finding": "Carbon debuted #1 Text Arena (1528) per Arena X post; stable since"},
+  {"category": "news", "query": "OpenAI new model release December 2026", "by": "main", "status": "done", "finding": "GPT-6.3 Astra released Dec 11, 2026"},
+  {"category": "news", "query": "Anthropic Claude new model release December 2026", "by": "main", "status": "done", "finding": "no new Claude in Dec as of Dec 11; rumors of Opus/Sonnet 5.6"},
+  {"category": "news", "query": "Google Gemini new model release December 2026", "by": "main", "status": "done", "finding": "only Live/Nano Banana 3/Transcribe in Dec; no new Gemini text model"},
+  {"category": "news", "query": "Muse Ember text arena rank Meta", "by": "main", "status": "done", "finding": "Muse Ember 1.1 small model, #30 Agent index; no text score"},
+  {"category": "news", "query": "GPT-6.3 Astra arena text leaderboard score", "by": "main", "status": "done", "finding": "#1 WebDev 1829, #2 Agent index 1385; no Text Arena score yet"},
+  {"category": "news", "query": "GPT-6.3 Astra \"Chat Index\" arena #5", "by": "main", "status": "done", "finding": "Arena posts: GPT-6.3 Astra #5 on Chat Index (1285)"},
+  {"category": "markets", "query": "Polymarket which company best AI model end of December 2026", "by": "main", "status": "done", "finding": "Polymarket year-end (raw text board) Google 86-89%, Anthropic 7-10%, OpenAI 2-5%"},
+  {"category": "markets", "query": "Polymarket top AI model December 2026 Gemini 4 Carbon Argon odds", "by": "main", "status": "done", "finding": "Polymarket 'best AI model on Dec 21': Carbon 86-87%, Argon ~9%, Neon ~5% (volume $462)"},
+  {"category": "markets", "query": "Kalshi best AI end of 2026 Arena Google odds December", "by": "main", "status": "done", "finding": "Kalshi year-end: Gemini 84-85%, Claude 9-12%, ChatGPT 3-5%"},
+  {"category": "base_rate", "query": "GPT-6.2 Astra text arena rank lukewarm", "by": "main", "status": "done", "finding": "OpenAI Astra models debut weak on text: GPT-6 Astra #24/1475, GPT-6.2 Astra ~#52-57/1467"},
+  {"category": "base_rate", "query": "LMArena text leaderboard number one change frequency", "by": "main", "status": "skipped", "finding": "covered by full-split rank-1 history (4 leaders Aug-Nov, changes only on new-model debuts)"},
+  {"category": "disconfirmation", "query": "Gemini 4 Carbon preliminary text arena votes rating drop", "by": "main", "status": "done", "finding": "no evidence of Carbon rating drop/removal; ratings 1526-1528 stable", "tests": "assumption that Carbon's #1 is stable: no new model tops it and a republication does not re-rank it below Argon/Neon"},
+  {"category": "disconfirmation", "query": "Muse Wonder LMArena text rank", "by": "main", "status": "skipped", "finding": "Muse Wonder 1511.9 in dataset, 15 pts below Carbon"},
+  {"category": "disconfirmation", "query": "GPT-6.3 Astra LMArena Text Arena score", "by": "scout-1", "status": "done", "finding": "no Text Arena score for GPT-6.3 Astra; only WebDev Dec 11", "tests": "assumption that no new model tops Carbon on Text before Dec 26"},
+  {"category": "markets", "query": "Kalshi best AI model end of 2026 Arena leaderboard odds December", "by": "scout-1", "status": "done", "finding": "Deadspin Dec 9: Kalshi Gemini 85c, Claude 10c, ChatGPT 4c, >$23M volume"},
+  {"category": "markets", "query": "Polymarket which company has best AI model end of December 2026", "by": "scout-1", "status": "done", "finding": "Polymarket Nov 22 snapshot Google 86.5%, Anthropic 9.5%, OpenAI 1.7%"},
+  {"category": "disconfirmation", "query": "arena.ai text leaderboard new #1 December 2026", "by": "scout-1", "status": "done", "finding": "no new Text #1 reported in Dec; Text additions Oct 2, Oct 22, Oct 28, Nov 9, Nov 19, Nov 22, none since", "tests": "assumption that Carbon's #1 is not overturned by a December republication"}
+],
+ "adjustments": [
+  {"event": "GPT-6.3 Astra released 2026-12-11, #1 WebDev, not yet on Text Arena", "date": "2026-12-11", "effect": "-3 pp from Carbon to OpenAI", "sources": [5, 6]},
+  {"event": "No Text Arena publication since 2026-11-22 (status quo board favours Carbon)", "date": "2026-12-11", "effect": "+5 pp to Carbon", "sources": [1, 3, 4]}
+]}
