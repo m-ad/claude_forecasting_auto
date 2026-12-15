@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Broncos Jets final score December 13 2026", "by": "main", "status": "done", "finding": "Broncos won 24-22 at NYJ on last-second FG (2026-12-13); now 10-3; 17 straight one-score wins"},
+  {"category": "resolution_source", "query": "Bills Packers final score Week 15 2026", "by": "main", "status": "done", "finding": "nothing relevant (old games)"},
+  {"category": "markets", "query": "Bills vs Broncos Christmas odds spread moneyline", "by": "main", "status": "done", "finding": "Fox/DK preseason: Bills -1.5, ML -125/+105 then -130/+110, total 46.5"},
+  {"category": "markets", "query": "Kalshi Bills Broncos December 25 2026", "by": "main", "status": "done", "finding": "Kalshi matchup page exists, no price in snippet; Dimers stale (May) 57% BUF"},
+  {"category": "markets", "query": "WebFetch kalshi.com/matchups/nfl/bills-vs-broncos", "by": "main", "status": "done", "finding": "fetch failed (429)"},
+  {"category": "resolution_source", "query": "Bills Packers December 13 2026 Josh Allen result", "by": "main", "status": "done", "finding": "nothing relevant; game at Lambeau Dec 13 SNF"},
+  {"category": "news", "query": "Broncos injury report Jets game December 2026 injuries", "by": "main", "status": "done", "finding": "Only Uwazurike questionable for Week 14; Broncos healthy"},
+  {"category": "markets", "query": "Bills Broncos Christmas line moves week 15 odds DraftKings", "by": "main", "status": "done", "finding": "Christmas line Bills -1.5; one outlier page Bills -5.5 (Sept, unreliable)"},
+  {"category": "markets", "query": "WebFetch foxsports Week 16 BUF-DEN odds tab", "by": "main", "status": "done", "finding": "Bills -1.0 (-116)/Broncos +1.0 (-106), ML -116/-106, total 47.5; records Bills 11-2, Broncos 10-3 (accessed 2026-12-15)"},
+  {"category": "news", "query": "Bills beat Packers OR Packers beat Bills Sunday December 13 recap", "by": "main", "status": "done", "finding": "no recap; Fox records imply Bills won (11-2)"},
+  {"category": "base_rate", "query": "NFL home underdog +1 point spread win probability historical", "by": "main", "status": "done", "finding": "HFA now ~1.5 pts (Covers); no specific +1 figure; closing lines well calibrated"},
+  {"category": "news", "query": "Bills injury report week 14 2026 Packers", "by": "main", "status": "done", "finding": "Greg Rousseau (knee) out for Week 14; otherwise healthy"},
+  {"category": "consensus", "query": "Broncos Bills Christmas preview prediction AFC No. 1 seed", "by": "main", "status": "done", "finding": "AP: Denver controls path to No. 1 seed if wins out; no current pick"},
+  {"category": "news", "query": "Bills 11-2 Packers win Lambeau Josh Allen", "by": "main", "status": "done", "finding": "nothing relevant"},
+  {"category": "disconfirmation", "query": "Broncos one-score games luck regression 2026", "by": "main", "status": "done", "finding": "Denver NFL-record one-score streak with -699 yard differential through 9 games (CBS): underlying strength weaker than record", "tests": "that the market's near-coin-flip (~49% Denver) fully prices Denver; i.e. no further discount for Denver's luck-driven record"},
+  {"category": "markets", "query": "Polymarket Bills Broncos Christmas", "by": "main", "status": "done", "finding": "Squawka lists Dec 25 market, $0 traded; no Polymarket price"}
+],
+ "adjustments": [
+  {"event": "Denver's record rests on one-score luck and a negative yardage differential", "date": "2026-11-15", "effect": "-1 pp", "sources": [4]}
+ ]}
