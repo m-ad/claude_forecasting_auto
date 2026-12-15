@@ -1,0 +1,69 @@
+slug: 2026-12-15-mc47108-how-many-sheveluch-volcanic-ash-advisories-tokyo
+title: How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24
+  December and 23:59 UTC on 25 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47108/
+post_id: 47108
+question_id: 47359
+type: discrete
+unit: advisories
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T05:56:13Z'
+  closes: '2026-12-15T08:56:13Z'
+  submitted: '2026-12-15T06:12:19+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.2603371906509996
+    - 0.38367803388105765
+    - 0.48382358264448616
+    - 0.5966898614738616
+    - 0.6965227172738926
+    - 0.7692252229800061
+    - 0.829062762621374
+    - 0.8718096152456245
+    - 0.8980442676697941
+    - 0.9189246327422516
+    - 0.9400013522607875
+    - 0.9549585170182919
+    - 0.9654805375928452
+    - 0.9731312219086864
+    - 0.9789229876481514
+    - 0.9835112794778255
+    - 0.9873204358090686
+    - 0.9906251756174634
+    - 0.9936033534491102
+    - 0.9963701132961608
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 2.4
+  iqr:
+  - 0.3
+  - 4.8
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
