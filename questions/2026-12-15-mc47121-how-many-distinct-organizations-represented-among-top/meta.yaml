@@ -1,0 +1,53 @@
+slug: 2026-12-15-mc47121-how-many-distinct-organizations-represented-among-top
+title: How many distinct organizations will be represented among the top 5 models in OpenRouter's daily
+  token rankings for December 25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47121/
+post_id: 47121
+question_id: 47372
+type: discrete
+unit: orgs
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-16'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T21:19:16Z'
+  closes: '2026-12-16T00:19:16Z'
+  submitted: '2026-12-15T22:11:56+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.010009639189274064
+    - 0.021440221720625555
+    - 0.1568226555368154
+    - 0.7976966347824309
+    - 1.0
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 4.0
+  iqr:
+  - 3.75
+  - 4.4
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
