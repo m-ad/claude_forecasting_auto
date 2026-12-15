@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Telangana Nipah cases bulletin", "by": "main", "status": "done", "finding": "Dec 13 DPH bulletin: no fresh cases, 382 tested to date; earlier counts 6 (Dec 9-11)"},
+  {"category": "news", "query": "Jagtial Nipah new case", "by": "main", "status": "done", "finding": "Dec 13: no fresh cases or deaths; 75 tested negative"},
+  {"category": "news", "query": "Nipah Karimnagar latest December 14", "by": "main", "status": "done", "finding": "nothing dated Dec 14; Karimnagar 2 confirmed deaths Dec 9"},
+  {"category": "news", "query": "Telangana Nipah toddy ban lifted", "by": "main", "status": "done", "finding": "restrictions still in Jagtial/Karimnagar; minister says resume soon"},
+  {"category": "resolution_source", "query": "Telangana Nipah seventh case confirmed", "by": "main", "status": "done", "finding": "Dec 12 bulletin: 7th case, woman in institutional quarantine in Karimnagar since Dec 8; 307 tested, 7 positive"},
+  {"category": "news", "query": "Nipah Telangana December 15 2026", "by": "main", "status": "done", "finding": "nothing dated Dec 14-15; High Court asked state report by Dec 18"},
+  {"category": "resolution_source", "query": "Telangana Nipah bulletin Monday no fresh cases", "by": "main", "status": "done", "finding": "Dec 13 Telangana Today: 382 tested, 375 negative, 7 positive"},
+  {"category": "disconfirmation", "query": "Nipah Telangana tally eight", "by": "main", "status": "done", "finding": "no report of an 8th case", "tests": "assumption that the count stays at 7 (no new case reported by Dec 26)"},
+  {"category": "markets", "query": "Nipah Telangana Polymarket OR Manifold OR Kalshi", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "base_rate", "query": "Kerala Nipah 2023 Kozhikode cluster total cases secondary transmission timeline", "by": "main", "status": "done", "finding": "2023 Kozhikode: 6 confirmed 12-15 Sep, none after; 1288 contacts"},
+  {"category": "disconfirmation", "query": "Nipah Telangana new suspected case sample sent NIV Pune", "by": "main", "status": "done", "finding": "no new pending suspect reported after Dec 12", "tests": "assumption that no further positive is in the pipeline"},
+  {"category": "base_rate", "query": "Nipah Siliguri 2001 West Bengal outbreak cases nosocomial", "by": "main", "status": "done", "finding": "Siliguri 2001: 66 cases, nosocomial spread over ~1 month - the large-outbreak tail"},
+  {"category": "news", "query": "Telangana Nipah quarantine contacts tested negative December 14", "by": "main", "status": "done", "finding": "contacts quarantined 21 days; no Dec 14 report"},
+  {"category": "disconfirmation", "query": "Telangana Nipah Karimnagar woman positive quarantine second generation transmission", "by": "main", "status": "done", "finding": "7th case found in quarantine - secondary transmission; her contacts quarantined", "tests": "assumption that transmission chains have ended"},
+  {"category": "news", "query": "Nipah Telangana fresh positive case Hyderabad hospital December 2026", "by": "main", "status": "done", "finding": "nothing after Dec 13"}
+],
+ "adjustments": [
+  {"event": "Seventh case (quarantined Karimnagar woman) confirmed in Dec 12 bulletin", "date": "2026-12-12", "effect": "baseline moves from 6 to 7", "sources": [1, 2]},
+  {"event": "Secondary transmission shown; ~580 contacts in quarantine/isolation and 11 days left inside incubation window", "date": "2026-12-12", "effect": "P(>=8) ~38% vs ~25% for a pure spillover cluster", "sources": [1, 3]}
+]}

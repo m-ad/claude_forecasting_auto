@@ -1,0 +1,55 @@
+slug: 2026-12-15-mc47115-how-many-cumulative-laboratory-confirmed-nipah-cases
+title: How many cumulative laboratory-confirmed Nipah cases will Telangana have reported as of December
+  26, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47115/
+post_id: 47115
+question_id: 47366
+type: discrete
+unit: cases
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T11:26:54Z'
+  closes: '2026-12-15T14:26:54Z'
+  submitted: '2026-12-15T12:11:59+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.001
+    - 0.02784706149831245
+    - 0.5608974904003191
+    - 0.7770386183737404
+    - 0.8772206953324685
+    - 0.9297776866660022
+    - 0.9695077477790633
+    - 0.9902656645834245
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 7.3
+  iqr:
+  - 6.89
+  - 8.19
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
