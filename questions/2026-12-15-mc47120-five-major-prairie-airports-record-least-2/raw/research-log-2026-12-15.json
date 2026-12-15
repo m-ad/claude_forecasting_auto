@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "news", "query": "Prairies Christmas 2026 forecast snow Winnipeg Calgary Edmonton", "by": "main", "status": "done", "finding": "No 2026 Christmas forecast found; only Dec 2025 articles and an Oct 2026 Edmonton snow piece"},
+  {"category": "news", "query": "white Christmas odds 2026 Canada Prairies Weather Network", "by": "main", "status": "done", "finding": "No TWN 2026 outlook; Old Farmer's Almanac (climatological maps) only"},
+  {"category": "news", "query": "Winnipeg weather forecast December 2026 snow storm", "by": "main", "status": "done", "finding": "Nothing relevant for Dec 2026"},
+  {"category": "upcoming_events", "query": "Environment Canada December 2026 outlook Prairies mild Christmas week", "by": "main", "status": "done", "finding": "Undated AgCanada column mentions ridge before Christmas; cannot date it to 2026"},
+  {"category": "markets", "query": "Kalshi OR Polymarket white Christmas 2026 snow", "by": "main", "status": "done", "finding": "Kalshi Christmas-snow markets 2026: Minneapolis 45%, Milwaukee 39%, NYC 21% (any new snowfall); no Canadian market"},
+  {"category": "news", "query": "Prairies weather week before Christmas December 2026 Arctic air snow Saskatchewan", "by": "main", "status": "done", "finding": "Nothing dated 2026"},
+  {"category": "upcoming_events", "query": "CPC 8-14 day outlook December 22-28 2026 northern Plains precipitation", "by": "main", "status": "done", "finding": "Current product not in index"},
+  {"category": "news", "query": "Calgary Edmonton weather forecast mid December 2026 chinook mild", "by": "main", "status": "done", "finding": "Nothing dated 2026"},
+  {"category": "base_rate", "query": "Winnipeg snowfall Christmas Day history how often snow falls December 25", "by": "main", "status": "done", "finding": "ECCC historical Christmas table: measurable snow on Christmas Day (1955-2007) Calgary 4%, Edmonton 20%, Saskatoon 22%, Regina 38%, Winnipeg 11%"},
+  {"category": "resolution_source", "query": "\"December 2026\" Prairies snowfall warning Manitoba Saskatchewan storm", "by": "main", "status": "done", "finding": "No Dec 2026 warnings indexed; undated AFE outlook: late Dec highs -8 to -12 C, Sask/Man in transition zone"},
+  {"category": "news", "query": "Weather Network Christmas 2026 forecast Canada white Christmas outlook storm track", "by": "main", "status": "done", "finding": "severe-weather.eu: storm crossing US just before holidays; no Prairie specifics"},
+  {"category": "base_rate", "query": "La Nina winter 2026-27 Prairies December snowfall outlook", "by": "main", "status": "done", "finding": "Very strong El Nino 2026-27 (CPC advisory Aug 13 2026); TWN: fewer Prairie storms than usual; CanSIPS near/below-average precip"},
+  {"category": "other", "query": "Alberta Clipper late December 2026 forecast Regina Saskatoon snow", "by": "main", "status": "done", "finding": "Nothing for 2026; Dec 2022 clipper gave 9-11 cm at Saskatoon/Regina Dec 24-25 (shows it happens)"},
+  {"category": "markets", "query": "Kalshi Minneapolis snow Christmas 2026 odds", "by": "main", "status": "done", "finding": "Confirms Minneapolis 45%, Milwaukee 39%; broad snow definition (any measurable)"},
+  {"category": "disconfirmation", "query": "Kalshi Minneapolis snow Christmas 2026 odds", "by": "main", "status": "done", "tests": "that a mild, dry very-strong-El-Nino December cuts the climatological union probability (~26%) rather than an active storm track near Christmas raising it", "finding": "Minneapolis 45% for any snowfall implies near-normal-to-active pattern for northern Plains near Christmas; at a 2 cm threshold equivalent maybe ~15-20% at one site, consistent with no strong cut"}
+],
+ "adjustments": [
+  {"event": "Very strong El Nino winter and mild, dry Prairie December to date", "date": "2026-12-11", "effect": "-4 pp", "sources": [3, 4]}
+ ]}
