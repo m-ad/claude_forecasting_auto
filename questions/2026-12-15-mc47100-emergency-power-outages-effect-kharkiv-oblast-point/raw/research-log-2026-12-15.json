@@ -1,0 +1,29 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Укренерго аварійні відключення Харківська область грудень 2026", "by": "main", "status": "done", "finding": "Glavred 9 Dec 2026: emergency outages in Kharkiv oblast evening of 9 Dec; 30 Nov 2026 emergency outages in six oblasts"},
+  {"category": "resolution_source", "query": "WebFetch t.me/s/kharkivenergy", "by": "main", "status": "done", "finding": "Five 'ЗАСТОСОВАНО ГРАФІКИ АВАРІЙНИХ ВІДКЛЮЧЕНЬ' posts (~7-11 Dec); 13, 14, 15 Dec posts announce only ГПВ 00-24"},
+  {"category": "resolution_source", "query": "WebFetch t.me/s/Ukrenergo", "by": "main", "status": "done", "finding": "11 Dec 08:19 emergency outages Kharkiv+Dnipropetrovsk; 11 Dec evening through 14 Dec evening posts list no emergency outages; 1-3.5 queues hourly"},
+  {"category": "news", "query": "emergency power outages Kharkiv region December 14 2026", "by": "main", "status": "done", "finding": "nothing for 14 Dec 2026; older 2025/Feb 2026 Kharkiv emergency episodes"},
+  {"category": "news", "query": "аварійні відключення світла 14 грудня Харківщина", "by": "main", "status": "done", "finding": "5 and 10 Dec 2026 emergency outages in Kharkiv; 10 Dec 'until further notice' due to equipment damage and low voltage"},
+  {"category": "news", "query": "Ukrenergo emergency outages regions December 13 2026", "by": "main", "status": "done", "finding": "no 13 Dec 2026 report; 10 Dec emergency in Dnipro, Kharkiv, Zaporizhzhia"},
+  {"category": "news", "query": "Харківобленерго аварійні графіки 12 грудня 2026", "by": "main", "status": "done", "finding": "nothing for 12 Dec 2026; 11 Dec objectiv emergency outages started"},
+  {"category": "markets", "query": "Polymarket Ukraine power outage Kharkiv December 2026", "by": "main", "status": "done", "finding": "no Kharkiv outage market; energy-ceasefire-by-Dec-31-2026 market listing shows 69% figure (unclear side, unverified)"},
+  {"category": "base_rate", "query": "аварійні відключення Харківщина 25 грудня 2025 Різдво", "by": "main", "status": "done", "finding": "24 Dec 2025 Kharkivoblenergo announced emergency outages after explosions; 25 Dec 2025 Christmas-night strike left Kharkiv consumers without power; hourly schedules in all regions"},
+  {"category": "resolution_source", "query": "аварійні відключення Харківська область грудня 2026", "by": "scout-1", "status": "done", "finding": "emergency Kharkiv 5-11 Dec 2026 almost daily"},
+  {"category": "news", "query": "Ukrenergo emergency outages regions December 2026 Kharkiv", "by": "scout-1", "status": "done", "finding": "ua.news 8 and 10 Dec emergency outages after strikes"},
+  {"category": "news", "query": "Укренерго аварійні відключення 13 грудня 14 грудня Харківщина", "by": "scout-1", "status": "done", "finding": "14 Dec Ukrenergo: Kharkiv consumers without power from attacks, no emergency regime"},
+  {"category": "news", "query": "Харківщина аварійні відключення грудень 2026", "by": "scout-2", "status": "done", "finding": "emergency on 23 Nov, 5, 7, 11 Dec 2026"},
+  {"category": "base_rate", "query": "Укренерго 25 грудня 2025 графіки відключень Харківська область", "by": "scout-2", "status": "done", "finding": "25 Dec 2025: Kharkiv consumers de-energised by attacks, hourly schedules in all regions; emergency on 25 Dec 2025 not confirmed"},
+  {"category": "upcoming_events", "query": "Ukraine weather forecast frost late December 2026 Kharkiv", "by": "scout-2", "status": "done", "finding": "no forecast found; Dec normals +1/-5 C"},
+  {"category": "base_rate", "query": "Харківобленерго аварійні відключення 1 січня 2026", "by": "scout-2", "status": "done", "finding": "emergency outages in Kharkiv 8, 12, 15, 23 Jan 2026 - recurrent in last winter"},
+  {"category": "base_rate", "query": "Ukrenergo holiday restrictions relaxed Christmas 2025", "by": "scout-2", "status": "skipped", "finding": ""},
+  {"category": "news", "query": "Харківщина графіки відключень аварійні відключення грудень 2026", "by": "scout-3", "status": "done", "finding": "11 Dec Kharkivoblenergo emergency schedules oblast-wide"},
+  {"category": "news", "query": "Ukrenergo energy situation outages December 2026", "by": "scout-3", "status": "done", "finding": "up to 3.5 queues 9-11 Dec"},
+  {"category": "upcoming_events", "query": "energy ceasefire Ukraine Russia December 2026", "by": "scout-3", "status": "done", "finding": "no truce agreed; EU summit 17-18 Dec to press for one"},
+  {"category": "disconfirmation", "query": "Kharkiv oblast only scheduled outages no emergency December 2026", "by": "scout-3", "status": "done", "finding": "7 Dec report: scheduled-only restrictions resume after grid stabilises; Telegram shows 12-15 Dec without emergency regime", "tests": "assumption that emergency outages in Kharkiv Oblast are near-daily in December 2026 and persist through Dec 25 despite holiday demand drop"},
+  {"category": "disconfirmation", "query": "Укренерго без аварійних відключень графіки Харківщина", "by": "main", "status": "skipped", "finding": "", "tests": "same"},
+  {"category": "consensus", "query": "Ukrenergo forecast energy situation improvement December 2026", "by": "scout-3", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Emergency regime lifted in Kharkiv after 11 Dec; 12-15 Dec only hourly schedules (Ukrenergo and Kharkivoblenergo Telegram)", "date": "2026-12-14", "effect": "-12 pp vs Dec-to-date day frequency (~60%)", "sources": [1, 2]},
+  {"event": "Christmas holiday demand drop vs history of Russian strikes around Christmas (24-25 Dec 2025 Kharkiv emergency/de-energisation)", "date": "2025-12-25", "effect": "0 pp (offsetting)", "sources": [5, 6]}
+]}

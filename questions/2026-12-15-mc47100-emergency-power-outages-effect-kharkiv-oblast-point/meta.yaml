@@ -1,0 +1,47 @@
+slug: 2026-12-15-mc47100-emergency-power-outages-effect-kharkiv-oblast-point
+title: Will emergency (аварійні) power outages be in effect in Kharkiv Oblast at any point on December
+  25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47100/
+post_id: 47100
+question_id: 47351
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T01:23:37Z'
+  closes: '2026-12-15T04:23:37Z'
+  submitted: '2026-12-15T02:12:19+00:00'
+  submitted_forecast:
+    probability_yes: 0.45
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.45
+  iqr:
+  - 0.35
+  - 0.55
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
