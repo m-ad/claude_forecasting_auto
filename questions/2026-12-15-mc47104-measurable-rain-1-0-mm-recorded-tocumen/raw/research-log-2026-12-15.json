@@ -1,0 +1,29 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch imhpa.gob.pa datos-diarios estacion=1 mes=12 ano=2026", "by": "main", "status": "done", "finding": "Dec 1-13 2026: >=1mm on 1,5,6,7,10,11 (6/13 days); 12-13 Dec 0.0; total 65.1 mm"},
+  {"category": "news", "query": "IMHPA pronóstico lluvias Panamá diciembre 2026", "by": "main", "status": "done", "finding": "daily forecasts 3-12 Dec: isolated rain/showers; El Niño outlook dry Pacific Dec-Mar"},
+  {"category": "news", "query": "inicio temporada seca Panamá 2026 IMHPA", "by": "main", "status": "done", "finding": "Oct 2026: dry season could start mid-Nov; later IMHPA: usual dates, up to 1 week early"},
+  {"category": "news", "query": "clima Panamá 14 diciembre 2026 IMHPA", "by": "main", "status": "done", "finding": "no 14 Dec forecast; Caribbean wave watch to 14 Dec; 12 Dec possible showers"},
+  {"category": "markets", "query": "Polymarket Kalshi Panama rain December 2026", "by": "main", "status": "done", "finding": "none found; Polymarket has Panama City temperature markets only"},
+  {"category": "base_rate", "query": "Tocumen precipitation days December average climate", "by": "main", "status": "done", "finding": "weatherapi ~12 rain days/136 mm; weather-atlas 27.4 days (implausible)"},
+  {"category": "base_rate", "query": "Panamá lluvias navidad 24 diciembre Ciudad de Panamá aguaceros", "by": "main", "status": "done", "finding": "2024 IMHPA forecast rain 24 Dec (but IMHPA recorded 0.0 at Tocumen); past Christmas rain stories"},
+  {"category": "consensus", "query": "IMHPA foro climático fin temporada lluviosa Panamá Metro 15-25 diciembre", "by": "main", "status": "done", "finding": "2025 exit window 25 Dec-10 Jan; 2026 table not in snippet"},
+  {"category": "base_rate", "query": "weatherspark Tocumen chance of wet day late December", "by": "main", "status": "done", "finding": "no wet-day chart in snippets"},
+  {"category": "upcoming_events", "query": "MJO forecast late December 2026 Central America rainfall", "by": "main", "status": "done", "finding": "nothing current"},
+  {"category": "base_rate", "query": "El Niño fuerte diciembre lluvia Ciudad de Panamá 2015 1997 Tocumen", "by": "main", "status": "done", "finding": "IMHPA 2015: in El Niño rain days decline toward December; Pacific drier"},
+  {"category": "base_rate", "query": "WebFetch IMHPA datos-diarios Dec 2023/2024/2025", "by": "scout-1", "status": "done", "finding": "24 Dec = 0.0 in 2023, 2024, 2025; days 20-31 >=1mm: 4, 8, 0 (pooled ~33%); IMHPA mean day-24 0.9 mm"},
+  {"category": "base_rate", "query": "Tocumen Panama December climate rain days average precipitation December weatherspark", "by": "scout-1", "status": "done", "finding": "12 rain days, 136 mm (weatherapi)"},
+  {"category": "news", "query": "Panama City weather forecast December 24 2026 Tocumen", "by": "scout-2", "status": "done", "finding": "meteoblue 14-day: 24 Dec 7 h sunshine, 21-22 Dec 9 h; no precip prob"},
+  {"category": "news", "query": "IMHPA pronóstico lluvias Panamá diciembre 2026 aviso", "by": "scout-2", "status": "done", "finding": "no advisory for 13-24 Dec found"},
+  {"category": "upcoming_events", "query": "Panamá clima Navidad 24 diciembre 2026 IMHPA época seca El Niño lluvias pronóstico semana", "by": "scout-2", "status": "done", "finding": "nothing specific for 24 Dec 2026"},
+  {"category": "news", "query": "Panamá lluvias diciembre 2026 pronóstico Navidad IMHPA", "by": "scout-3", "status": "done", "finding": "early Dec wet; no Christmas forecast"},
+  {"category": "disconfirmation", "query": "Panamá frente frío lluvias finales de diciembre Pacífico Ciudad de Panamá", "by": "scout-3", "status": "done", "finding": "Sinaproc Christmas cold-front rain warnings in past years (undated); mostly Caribbean", "tests": "the assumption that the dry season / El Niño drying makes 24 Dec rain less likely than the late-Dec climatological ~30%"},
+  {"category": "disconfirmation", "query": "Panamá El Niño 2026 diciembre época seca inicio IMHPA", "by": "scout-3", "status": "done", "finding": "IMHPA: end of rainy season within usual dates in Dec; drying sharper after Dec", "tests": "the assumption that El Niño drying cuts 24 Dec rain odds"},
+  {"category": "base_rate", "query": "Panama City rain Christmas Eve December 24 weather Tocumen", "by": "scout-3", "status": "done", "finding": "24 Dec 2025 METAR mostly clear"},
+  {"category": "consensus", "query": "ECMWF extended forecast Central America late December 2026", "by": "scout-2", "status": "skipped", "finding": ""},
+  {"category": "disconfirmation", "query": "Panama rain Christmas Eve history Tocumen wet", "by": "scout-3", "status": "skipped", "finding": "", "tests": "dry-season assumption"}
+],
+ "adjustments": [
+  {"event": "Very strong El Niño 2026 with IMHPA dry-season outlook for the Pacific slope (Dec 2026-Mar 2027)", "date": "2026-12-02", "effect": "-4 pp", "sources": [3, 4]},
+  {"event": "Wet first half of December 2026 at Tocumen (6 of 13 days >=1 mm, 65 mm)", "date": "2026-12-13", "effect": "+3 pp", "sources": [1]},
+  {"event": "Meteoblue 14-day outlook showing sunny days 21-24 Dec", "date": "2026-12-15", "effect": "-2 pp", "sources": [6]}
+]}
