@@ -1,0 +1,28 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch IEM CF6 table KMSO 2026", "by": "main", "status": "done", "finding": "fetch timed out; fell back to the CLI archive"},
+  {"category": "resolution_source", "query": "WebFetch IEM CLIMSO latest daily climate report", "by": "main", "status": "done", "finding": "CLI Dec 14 2026: snow depth T, MTD snowfall 2.0 in, high 35 low 26, MTD precip 0.25 in (normal 0.48)"},
+  {"category": "news", "query": "WebFetch NWS MSO AFD Dec 14 1:19 PM", "by": "scout-1", "status": "done", "finding": "cold front Dec 15, another Dec 17, ensembles show a significant mountain snow round Dec 19-20"},
+  {"category": "news", "query": "WebFetch NWS point forecast Missoula/Bell Field", "by": "scout-1", "status": "done", "finding": "Dec 18-20 rain and snow, highs 38-39; Sun night low 19; Mon Dec 21 chance of snow, high 24"},
+  {"category": "news", "query": "Missoula white Christmas forecast 2026", "by": "scout-1", "status": "done", "finding": "KPAX: valleys generally 55-65%; nothing current"},
+  {"category": "news", "query": "Missoula snow on the ground December 2026 weather", "by": "scout-1", "status": "done", "finding": "no observed depth found"},
+  {"category": "news", "query": "Missoula snow forecast Christmas week NWS Missoula", "by": "scout-2", "status": "done", "finding": "nothing current"},
+  {"category": "consensus", "query": "CPC 8-14 day outlook late December 2026 Northern Rockies white Christmas", "by": "scout-2", "status": "done", "finding": "CPC Dec 14: 6-10 day W MT temp N, precip A; 8-14 day (Dec 22-28) temp A, precip N"},
+  {"category": "base_rate", "query": "Missoula white Christmas history snow on ground Christmas Day", "by": "scout-2", "status": "done", "finding": "missed 2023, 2024, 2025 (longest streak since 1955); record depth 21 in 1996"},
+  {"category": "news", "query": "WebFetch NWS zone forecast MTZ005", "by": "scout-2", "status": "done", "finding": "Fri-Sun Dec 18-20 rain and snow 70-90%, highs near 40; Mon Dec 21 highs low-mid 20s"},
+  {"category": "consensus", "query": "Missoula white Christmas chances 2026", "by": "main", "status": "done", "finding": "4070weather: Missoula 77% (Dec 10), usual 62%; weathertally historic 56.2%"},
+  {"category": "markets", "query": "Kalshi white Christmas 2026 market snow", "by": "main", "status": "done", "finding": "Kalshi Christmas snowfall markets for 11 cities, none for Missoula; Rolling Out Dec 13: strong El Nino cuts odds"},
+  {"category": "news", "query": "western Montana weather pattern Christmas week 2026 ridge warm", "by": "main", "status": "done", "finding": "high pressure rebuilds mid-week, inversions; nothing for Christmas week"},
+  {"category": "base_rate", "query": "NOAA white Christmas probability map Missoula 1991-2020 normals", "by": "main", "status": "done", "finding": "station figure 56.2% (1991-2020 normals)"},
+  {"category": "news", "query": "Missoula valley snow December 21 2026 cold front", "by": "main", "status": "done", "finding": "Dec 11 and Dec 14-15 advisories 1-4 in for the valley, yet depth back to T by Dec 14"},
+  {"category": "other", "query": "Montana snowpack December 14 2026 atmospheric river rain", "by": "main", "status": "done", "finding": "nothing dated Dec 2026"},
+  {"category": "consensus", "query": "WebFetch 4070weather white-christmas", "by": "main", "status": "done", "finding": "Missoula 73% (updated Dec 13), usual 62%; opaque method, likely stale vs the Dec 14 T depth"},
+  {"category": "disconfirmation", "query": "Missoula inversion snow cover December valley melt rain 2026 forecast Erin Yost", "by": "main", "status": "done", "finding": "nothing that says valley snow will build; point forecast Dec 18 rain and snow, high near 40", "tests": "the assumption that bare ground on Dec 14 plus a mild CPC week-2 pull P(YES) well below the 56-63% climatology"},
+  {"category": "base_rate", "query": "Missoula snow depth Christmas Day by year 2019 2020 2021 2022 2023 2024 2025", "by": "main", "status": "done", "finding": "no yearly table; precip.ai about 0.3 in on ground this week"},
+  {"category": "disconfirmation", "query": "CPC week 2 outlook December 22-28 2026 Northern Rockies temperature", "by": "main", "status": "done", "finding": "CPC Dec 12: downstream ridging over the N Rockies, above-normal temps, below-normal precip odds", "tests": "the assumption that the Dec 22-25 period is mild"},
+  {"category": "markets", "query": "Polymarket white Christmas 2026", "by": "main", "status": "done", "finding": "no 2026 market found"}
+],
+ "adjustments": [
+  {"event": "Snow depth only a trace on Dec 14 despite two valley-snow events", "date": "2026-12-14", "effect": "-18 pp", "sources": [1, 2]},
+  {"event": "NWS Dec 18-20 rain/snow mix near 40F, then a cold Dec 21 with snow chance", "date": "2026-12-14", "effect": "+5 pp", "sources": [3, 4]},
+  {"event": "CPC 8-14 day: above-normal temps for W Montana Dec 22-28, strong El Nino", "date": "2026-12-14", "effect": "-8 pp", "sources": [5, 6]}
+]}
