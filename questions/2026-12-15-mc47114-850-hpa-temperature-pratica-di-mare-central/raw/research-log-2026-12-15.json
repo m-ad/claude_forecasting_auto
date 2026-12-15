@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Open-Meteo ensemble API ECMWF IFS 0.25 temperature_850hPa 41.65N 12.43E 2026-12-25 (WebFetch)", "by": "main", "status": "done", "finding": "12Z 25 Dec: control +1.2 C; 7 of 51 members below 0 C (-3.6,-0.8,-0.4,-0.2,-0.2,-0.1,-0.1); 8 more between 0 and +0.8; mean ~+2.7, max +10.1"},
+  {"category": "resolution_source", "query": "Open-Meteo ensemble GFS / ICON temperature_850hPa 25 Dec (WebFetch)", "by": "main", "status": "done", "finding": "null values, not available"},
+  {"category": "resolution_source", "query": "Open-Meteo deterministic GFS/ECMWF/GEM temperature_850hPa 24-26 Dec (WebFetch)", "by": "main", "status": "done", "finding": "GFS +3.3 C, ECMWF +1.2 C at 12Z 25 Dec; GEM +4.6 C at 00Z 25 Dec"},
+  {"category": "news", "query": "meteo Natale 2026 tendenza freddo o mite", "by": "main", "status": "done", "finding": "ECMWF weekly 21-28 Dec +1 to +3 C above normal over most of Italy; low chance of lowland snow"},
+  {"category": "news", "query": "850 hPa Natale 2026 isoterma previsioni", "by": "main", "status": "done", "finding": "no Christmas 850 hPa values; Virgilio 12 Dec: mild Christmas, no great cold scenario"},
+  {"category": "markets", "query": "Polymarket OR Kalshi Rome temperature December 25 2026", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "base_rate", "query": "Pratica di Mare 16245 sounding 850 hPa December climatology", "by": "main", "status": "done", "finding": "no published station climatology found; use question text range (0 to +5 C most common)"},
+  {"category": "consensus", "query": "ECMWF extended range forecast Europe Christmas 2026 anomaly", "by": "main", "status": "done", "finding": "AIFS-SUBS mild Christmas week for most of Europe; snow odds <10% in the south"},
+  {"category": "news", "query": "meteo Roma 25 dicembre 2026 previsioni", "by": "main", "status": "done", "finding": "iLMeteo long range Rome 25 Dec 5-13 C; mild"},
+  {"category": "news", "query": "centrometeoitaliano tendenza Natale 15 dicembre 2026", "by": "main", "status": "done", "finding": "15 Dec: most likely relatively mild, unsettled westerly circulation; ECMWF 14 Dec weekly +1-3 C"},
+  {"category": "disconfirmation", "query": "Natale 2026 freddo Balcani saccatura Italia neve Appennino 24 dicembre", "by": "main", "status": "done", "finding": "Corriere Etneo 15 Dec: some models bring eastern/northern cold currents 24-25 Dec with hill snow on Apennines; Giuliacci (Il Gazzettino, ~9 Dec) claimed sub-zero temps in Rome; alternative anticyclone", "tests": "assumption that a mild regime (850 hPa > 0 C) dominates 25 Dec, i.e. the ~14% ECMWF member fraction is not too low"},
+  {"category": "other", "query": "ECMWF ensemble 10-day forecast spread reliability 850 hPa temperature underdispersion", "by": "main", "status": "done", "finding": "ECMWF ENS T850 spread-error match good, slight residual underdispersion at long leads -> widen toward climatology"},
+  {"category": "news", "query": "meteo Natale 2026 previsioni tendenza freddo neve", "by": "scout-2", "status": "done", "finding": "Centro Meteo Italiano 12 Dec: zonal circulation, 'relativa mitezza' either way"},
+  {"category": "disconfirmation", "query": "tendenza meteo Natale 2026 anticiclone mite Roma", "by": "scout-2", "status": "done", "finding": "Meteored 10 Dec: ECMWF regimes for 25 Dec: NAO+ 29%, NAO-/blocking 15%, wavier/northerly 49% but cold likely to central-eastern Europe", "tests": "mild-Christmas reading"},
+  {"category": "disconfirmation", "query": "irruzione artica Italia Natale 2026 neve bassa quota", "by": "scout-2", "status": "done", "finding": "Arctic waves earlier in December (12-13 Dec); quotidiano.net mentions new cold impulse from Christmas Eve (undated, unverified)", "tests": "mild-Christmas reading"},
+  {"category": "news", "query": "previsioni meteo Natale 2026 tendenza anticiclone o freddo Roma", "by": "scout-1", "status": "done", "finding": "Centro Meteo Italiano 13 Dec: temps likely above seasonal averages Christmas week, unsettled"},
+  {"category": "news", "query": "tendenza meteo Natale 2026 isoterma 850 hPa Italia centrale", "by": "scout-1", "status": "done", "finding": "no 850 hPa values for 24-26 Dec found"},
+  {"category": "news", "query": "meteo Natale 2026 ilmeteo.it tendenza 25 dicembre", "by": "scout-1", "status": "done", "finding": "Meteored regime split; Centre-South exposed to rain"},
+  {"category": "markets", "query": "Polymarket Kalshi Rome temperature Christmas 2026", "by": "main", "status": "skipped", "finding": "covered by the run above"}
+],
+ "adjustments": [
+  {"event": "ECMWF ENS 15 Dec run: 7/51 members below 0 C at 12Z 25 Dec, mean ~+2.7 C", "date": "2026-12-15", "effect": "-10 pp vs ~25% climatological prior (to ~15%)", "sources": [1]},
+  {"event": "Residual ensemble underdispersion at day 10 and some outlets flagging eastern cold 24-25 Dec", "date": "2026-12-15", "effect": "+2 pp (to 17%)", "sources": [5, 7]}
+]}
