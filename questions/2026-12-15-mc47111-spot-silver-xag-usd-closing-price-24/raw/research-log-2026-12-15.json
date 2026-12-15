@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "XAG/USD silver price today December 15 2026", "by": "main", "status": "done", "finding": "Spot ~$42.0-42.9 on 15 Dec 2026 (FXStreet/TMGM $42.73, +2%)"},
+  {"category": "resolution_source", "query": "WebFetch investing.com XAG USD historical data", "by": "main", "status": "done", "finding": "Dec 15 42.7345 (+1.89%), Dec 14 41.9433 (-4.56%), Dec 11 43.82, Dec 10 43.15, Dec 9 47.02; daily moves 0.3-8%"},
+  {"category": "news", "query": "silver falls dollar 21-month high Fed tightening December 2026", "by": "main", "status": "done", "finding": "DXY 21-month high 105.87 on 14 Dec; Fed hiked to 4.00-4.25%, dots show two more 2027 hikes; support cited $40, bears $35-37.5"},
+  {"category": "markets", "query": "Polymarket OR Kalshi silver price December 2026", "by": "main", "status": "done", "finding": "Kalshi Dec-31 monthly: ~62% above $43.99 (undated snapshot, likely pre-10 Dec); no Polymarket"},
+  {"category": "markets", "query": "silver implied volatility CVOL December 2026", "by": "main", "status": "done", "finding": "CME Silver CVOL ~54.3 on 14 Dec 2026 (55.0 on 10 Dec)"},
+  {"category": "disconfirmation", "query": "silver rebound short covering speculators net short December 2026", "by": "main", "status": "done", "finding": "Managed money net short 3,400 contracts (8 Dec), small vs OI; limited squeeze fuel", "tests": "random-walk median at the current spot with no drift"},
+  {"category": "other", "query": "gold price December 15 2026", "by": "main", "status": "done", "finding": "Gold ~$3,675-3,696 on 15 Dec; gold/silver ratio ~86"},
+  {"category": "upcoming_events", "query": "US PPI release December 15 2026 expectations", "by": "main", "status": "done", "finding": "Nov PPI 15 Dec 08:30 ET, headline -0.2% m/m consensus; retail sales 16 Dec"},
+  {"category": "base_rate", "query": "silver historical volatility 2026 daily moves record", "by": "main", "status": "done", "finding": "1-month vol averaged ~57% in 2026; Nov HV 51%; 11+ daily moves >=5% in 2026"},
+  {"category": "schedule", "query": "silver Christmas Eve trading holiday hours 2026 early close", "by": "main", "status": "done", "finding": "COMEX early close 12:45 CT 24 Dec; spot CFDs close early, thin; trading does occur on 24 Dec"},
+  {"category": "consensus", "query": "silver forecast analysts year-end 2026", "by": "scout-2", "status": "done", "finding": "Only stale LBMA/bank forecasts ($42-165 range); spot $42.89 at 05:09 EST 15 Dec"},
+  {"category": "disconfirmation", "query": "silver crash continue below 40 December 2026", "by": "scout-2", "status": "done", "finding": "Lowest close $40.92 on 24 Nov; no December close below $40 found", "tests": "random-walk median at the current spot with no drift"},
+  {"category": "disconfirmation", "query": "silver squeeze rally above 50 December 2026", "by": "scout-2", "status": "done", "finding": "No current squeeze evidence; above $50 needs +17% in 7 sessions", "tests": "random-walk median at the current spot with no drift"},
+  {"category": "news", "query": "silver price news December 14 2026", "by": "scout-1", "status": "done", "finding": "14 Dec silver below $42.50 on dollar near 21-month high, oil up on Middle East tensions"},
+  {"category": "news", "query": "precious metals outlook week ahead December 2026", "by": "scout-1", "status": "done", "finding": "ECB, BoE, BoJ meetings week of 14 Dec expected to hike"},
+  {"category": "upcoming_events", "query": "US economic calendar December 2026 PCE GDP", "by": "scout-1", "status": "done", "finding": "Retail sales 16 Dec; Q3 GDP third estimate + Nov PCE 23 Dec 08:30 ET"},
+  {"category": "news", "query": "silver price Fed decision gold silver December 12 2026", "by": "scout-1", "status": "done", "finding": "Kitco 9 Dec: Fed +25bp unanimous, silver ~$46.85 +4.2%, DXY ~105.12"}
+],
+ "adjustments": []}
