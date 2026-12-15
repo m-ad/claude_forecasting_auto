@@ -1,0 +1,47 @@
+slug: 2026-12-15-mc47105-least-one-person-reported-killed-injured-saudi
+title: Will at least one person be reported killed or injured in Saudi Arabia by a Houthi aerial attack
+  on 24–25 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47105/
+post_id: 47105
+question_id: 47356
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T04:10:12Z'
+  closes: '2026-12-15T07:10:12Z'
+  submitted: '2026-12-15T05:12:08+00:00'
+  submitted_forecast:
+    probability_yes: 0.32
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.32
+  iqr:
+  - 0.24
+  - 0.41
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
