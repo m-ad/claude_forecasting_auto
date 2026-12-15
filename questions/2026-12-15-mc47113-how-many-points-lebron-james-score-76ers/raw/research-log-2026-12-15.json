@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "LeBron James 76ers stats 2026-27 game log", "by": "main", "status": "done", "finding": "Confirms James on 76ers 2026-27; no complete game log found; out Dec 2 vs DEN (back)"},
+  {"category": "resolution_source", "query": "76ers Lakers Christmas Day 2026 LeBron return", "by": "main", "status": "done", "finding": "Game confirmed 5pm ET Dec 25 at Crypto.com Arena, LeBron's first return to LA"},
+  {"category": "news", "query": "LeBron James injury back sciatica 76ers December 2026", "by": "main", "status": "done", "finding": "Only 2025 sciatica coverage; he has a history of sciatica (2023, 2025)"},
+  {"category": "markets", "query": "LeBron James points prop Christmas 76ers Lakers", "by": "main", "status": "done", "finding": "No 2026 Christmas prop found; only historic lines (22.5, 29.5 for Lakers years)"},
+  {"category": "base_rate", "query": "LeBron James Christmas Day scoring history by year", "by": "main", "status": "done", "finding": "507 pts in 19 games entering 2025; 525 in 20 now => 18 pts Christmas 2025"},
+  {"category": "news", "query": "LeBron James 76ers December 12 2026 points", "by": "main", "status": "done", "finding": "Dec 10 vs DET: 12 pts; next game Dec 12 vs ORL"},
+  {"category": "news", "query": "Sixers LeBron James status rest Christmas Lakers 2026", "by": "main", "status": "done", "finding": "Rest pattern: sat Oct 24, Nov 12, Nov 16, Nov 28 (B2B), Dec 2; no Christmas status yet"},
+  {"category": "markets", "query": "Kalshi LeBron James points", "by": "main", "status": "done", "finding": "Kalshi ladder for 76ers debut (Oct 20 2026): 10+ 86c, 15+ 56c, 20+ 29c, 25+ 11c; no Christmas market found"},
+  {"category": "base_rate", "query": "LeBron James 2025-26 season averages points per game final", "by": "main", "status": "done", "finding": "~20.9 ppg in 2025-26 at age 41 (StatMuse)"},
+  {"category": "disconfirmation", "query": "LeBron James 30 points 76ers 2026 season high", "by": "main", "status": "done", "finding": "No 30-pt game found; 25 was season high as of Nov 25, 28 on Dec 4 per question text", "tests": "that the upside tail above 30 is thin (~5%), i.e. no large revenge-game spike above his ~18 ppg average"},
+  {"category": "news", "query": "Sixers Magic December 12 2026 LeBron James", "by": "main", "status": "done", "finding": "Dec 12 ORL 118-100 PHI: James 16 pts; Sixers 18-8, third straight loss; Brown and Wade out (hamstring)"},
+  {"category": "news", "query": "Bronny James Lakers LeBron face father Christmas 2026", "by": "main", "status": "done", "finding": "Bronny says he is excited to play against him on Christmas; hype game"},
+  {"category": "disconfirmation", "query": "NBA star first game back against former team scoring revenge game LeBron return Cleveland 2010 points", "by": "main", "status": "done", "finding": "LeBron scored 38 in 2010 Cleveland return and 38 in 2023 Lakers visit to CLE: he has gone big in returns, at age 25/38", "tests": "that a revenge/return game adds only ~+1.5 pts to his ~18 ppg baseline"},
+  {"category": "other", "query": "Embiid Maxey injury update December 2026 Sixers", "by": "main", "status": "done", "finding": "Embiid plantar fascia management (Dec 3); Brown/Wade hamstrings; more usage for LeBron if absent"},
+  {"category": "base_rate", "query": "LeBron James Christmas 2025 Rockets points 18", "by": "main", "status": "done", "finding": "18 pts, -33 in 119-96 loss to HOU, Christmas 2025"},
+  {"category": "news", "query": "76ers at Magic December 14 2026 LeBron James", "by": "main", "status": "done", "finding": "Dec 14 at ORL game result not found"},
+  {"category": "upcoming_events", "query": "76ers Rockets December 23 2026", "by": "main", "status": "skipped", "finding": "time"}
+],
+ "adjustments": [
+  {"event": "Marquee Christmas return to LA vs former team and son (motivation; history of big return games, 38 in 2010 and 2023 in Cleveland)", "date": "2026-12-25", "effect": "+1.5 on the conditional median and fatter right tail (p95 31)", "sources": [3, 6, 7]},
+  {"event": "Recurring back/sciatica management (5 DNPs in 24 games, mostly back-to-backs)", "date": "2026-12-02", "effect": "~6% mass at 0 (DNP), p5 to 1", "sources": [4, 5]}
+]}
