@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "news", "query": "Houthi attack Saudi Arabia injured December 2026", "by": "main", "status": "done", "finding": "Injury incidents Dec 3 (4 hurt Riyadh), Dec 8 (4 hurt Khamis Mushait), Dec 9 (13 hurt Kingdom Tower); nothing later"},
+  {"category": "upcoming_events", "query": "Houthi Saudi ceasefire Oman December 2026", "by": "main", "status": "done", "finding": "7-point Houthi proposal 29 Nov; Riyadh has not engaged; insists on UN roadmap; no truce as of ~11 Dec"},
+  {"category": "resolution_source", "query": "Saudi Civil Defence Riyadh debris intercepted missile injured", "by": "main", "status": "done", "finding": "Civil Defence routinely reports debris injuries (Oct 13-14, Oct 29-30, Dec 3); interception debris is a frequent injury channel"},
+  {"category": "markets", "query": "Polymarket Houthi Saudi ceasefire 2026", "by": "main", "status": "done", "finding": "Polymarket Saudi-Houthi ceasefire market priced low (~5-10%, stale snippets); no casualty market"},
+  {"category": "news", "query": "Houthi Saudi Arabia attack December 13 2026", "by": "main", "status": "done", "finding": "Nothing new beyond Dec 9"},
+  {"category": "news", "query": "Houthis Riyadh missile December 14", "by": "main", "status": "done", "finding": "Nothing dated Dec 14 found; Dec 8-9 interceptions over Riyadh"},
+  {"category": "consensus", "query": "Saudi Houthi truce talks Riyadh responds proposal", "by": "main", "status": "done", "finding": "Analysts doubt proposal leads anywhere; no Saudi response"},
+  {"category": "resolution_source", "query": "Turki Al-Maliki coalition intercepted drones injured", "by": "main", "status": "done", "finding": "Many interceptions with no casualties (e.g. Nov 25 Eastern Province)"},
+  {"category": "base_rate", "query": "2026 Houthi attacks on Saudi Arabia casualties timeline November", "by": "main", "status": "done", "finding": "Daily attacks since Nov 7 but November mostly damage-only (Nov 8 Aramco no injuries, Nov 19 damage, Nov 25 none); 26 killed since Sept as of Nov 22"},
+  {"category": "news", "query": "Houthis Saudi Arabia news Yemen", "by": "main", "status": "done", "finding": "Dec 12: coalition intercepted several ballistic missiles/drones at Riyadh, no casualties reported; Dec 13: Houthis claimed 5 attacks (pipeline, Jeddah port, KAFD Riyadh); no Saudi casualty report"},
+  {"category": "base_rate", "query": "Saudi airstrikes Sanaa Houthi retaliation Jazan Najran injured", "by": "main", "status": "done", "finding": "Sept 8 (73 hurt), Sept 13 (2-13 hurt Jazan), Oct 6 (3 hurt airports) -- injury events recur every few days in active phases"},
+  {"category": "disconfirmation", "query": "Saudi civil defense injured shrapnel Houthi drone December 12 OR December 13 OR December 14 2026", "by": "main", "status": "done", "finding": "No injury report for Dec 10-14 found: injury days are not continuous; 5 quiet days in a row despite daily attacks", "tests": "the assumption that injury-producing strikes continue at ~3 per 10 days (the question's own rate) into 24-25 Dec"},
+  {"category": "disconfirmation", "query": "Houthi escalation Saudi Arabia Christmas threat Saree warns new phase December 2026", "by": "main", "status": "done", "finding": "Dec 5 threats on Riyadh landmarks/Aramco; Dec 11 Jeddah port 'legitimate target'; escalation rhetoric, no de-escalation sign", "tests": "that a ceasefire/de-escalation before 24 Dec is unlikely (~8%)"},
+  {"category": "base_rate", "query": "Saudi Arabia Houthi injured November 2026 Jazan Abha Civil Defence", "by": "main", "status": "done", "finding": "No November injury reports surfaced; Sept/Oct had frequent injury events"},
+  {"category": "markets", "query": "Polymarket \"Houthi\" Saudi December 2026 market", "by": "main", "status": "done", "finding": "No December Houthi-Saudi strike/casualty market found"},
+  {"category": "news", "query": "WebFetch aljazeera 2026/12/14 hospital struck in Taiz", "by": "main", "status": "done", "finding": "Dec 13 Houthi claimed 5 attacks; drone downed near Riyadh; no Saudi casualty statement; no truce talk"},
+  {"category": "news", "query": "WebFetch yahoo/France24 Dec 12 Houthis claim new strikes", "by": "main", "status": "done", "finding": "Dec 12 interceptions over Riyadh and west, no casualties in Saudi"}
+],
+ "adjustments": [
+  {"event": "No Saudi-reported injuries Dec 10-14 despite daily attacks", "date": "2026-12-14", "effect": "-5 pp (per-day injury rate from ~0.3 to ~0.2)", "sources": [5, 6]},
+  {"event": "Pending Houthi ceasefire proposal via Oman, unanswered by Riyadh", "date": "2026-11-29", "effect": "-3 pp (≈8% chance of halt before 24 Dec)", "sources": [3, 7]}
+]}
