@@ -1,0 +1,165 @@
+{
+ "searches": [
+  {
+   "category": "resolution_source",
+   "query": "WebFetch Deribit public/get_delivery_prices btc_usd count=10",
+   "by": "main",
+   "status": "done",
+   "finding": "Daily delivery prices: 14 Dec 47,344.76; 13 Dec 48,575.61; 12 Dec 47,510.43; 11 Dec 46,464.58; 6 Dec 43,860.82; 5 Dec 44,857.87"
+  },
+  {
+   "category": "resolution_source",
+   "query": "WebFetch Deribit public/get_index_price btc_usd",
+   "by": "main",
+   "status": "done",
+   "finding": "BTC_USD index 44,656.91 at ~05:10 UTC 15 Dec 2026"
+  },
+  {
+   "category": "markets",
+   "query": "WebFetch Deribit ticker BTC-25DEC26 futures",
+   "by": "main",
+   "status": "done",
+   "finding": "BTC-25DEC26 mark 44,635.82, last 44,642.5, index 44,664.03 (05:10 UTC 15 Dec) - futures ~0.05% below index"
+  },
+  {
+   "category": "markets",
+   "query": "WebFetch Deribit get_volatility_index_data BTC DVOL hourly",
+   "by": "main",
+   "status": "done",
+   "finding": "DVOL 70.49 close at 05:00 UTC 15 Dec 2026 (69.6-70.6 range in last 3h)"
+  },
+  {
+   "category": "news",
+   "query": "bitcoin price December 14 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "Dec 14: BTC fell ~2.4% to ~$46.4k, day range 45.1k-47.8k; below all major daily MAs; extreme fear"
+  },
+  {
+   "category": "news",
+   "query": "bitcoin falls December 15 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "BTC sank to ~$45-45.5k Mon evening ET on more Fed-hike pricing and AI/equity jitters; down ~24% in December; F&G 6"
+  },
+  {
+   "category": "markets",
+   "query": "Polymarket bitcoin price December 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "Polymarket dip-to-45k by Dec 31 at ~72% (third-party report, Dec 14); daily brackets centred 46-48k on Dec 12-13"
+  },
+  {
+   "category": "markets",
+   "query": "Kalshi bitcoin price end of year 2026 odds",
+   "by": "main",
+   "status": "done",
+   "finding": "Kalshi EOY median ~$48.0k, IQR 43.5k-52.8k on Dec 13 when spot ~48.0k (IQR ~ +/-9.5% for 18 days); ~27% below 40k"
+  },
+  {
+   "category": "markets",
+   "query": "Deribit DVOL bitcoin implied volatility December 2026 expiry skew",
+   "by": "main",
+   "status": "done",
+   "finding": "DVOL peaked 139 on Dec 4-5; strong put skew (25-delta-ish put IV 118 vs call 86 on Dec 6); Christmas expiry ~44% of OI"
+  },
+  {
+   "category": "news",
+   "query": "bitcoin quantum Cloudflare Prince latest response developers",
+   "by": "main",
+   "status": "done",
+   "finding": "Dec 13: Prince more optimistic, says devs 'mostly yes' heeding; 9 devs pledged PQ signature proposals by end-Jan 2027 - story fading"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "bitcoin rebound short squeeze December 2026 bottom",
+   "by": "main",
+   "status": "done",
+   "finding": "Dec 5 low 40.8k -> 51.1k Dec 9 (+25% in 4 days) on short squeeze; shows +15% moves in 10 days are plausible; no confirmed bottom",
+   "tests": "the median stays at current spot (random walk) rather than mean-reverting upward after extreme fear"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "max pain options expiry price pinning bitcoin evidence study",
+   "by": "main",
+   "status": "done",
+   "finding": "Pinning evidence weak; June 2026 expiry settled far below $72k max pain; no drift toward $64k assumed",
+   "tests": "max pain at $64k does not pull settlement up"
+  },
+  {
+   "category": "news",
+   "query": "bitcoin ETF outflows December 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "US spot BTC ETFs -$1.8B week to Dec 4, -$7.8B over 6 weeks"
+  },
+  {
+   "category": "base_rate",
+   "query": "bitcoin returns after extreme fear greed index historical",
+   "by": "main",
+   "status": "done",
+   "finding": "After extreme fear: 30d median +1.9%, 90d median -3.7%/-4.4%; edge small and not significant -> no drift"
+  },
+  {
+   "category": "news",
+   "query": "bitcoin funding rates open interest liquidations December 14 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "Dec 14: futures OI ~$35.3B, funding mildly positive (0.006%/8h), Binance OI lowest since Sep 2024 - leverage flushed"
+  },
+  {
+   "category": "base_rate",
+   "query": "bitcoin realized volatility 10-day 2026 historical drawdown",
+   "by": "main",
+   "status": "done",
+   "finding": "No current 10d RV figure; 2026 annualised RV 40-47% before December; December realised far higher (14% day on Dec 3)"
+  },
+  {
+   "category": "upcoming_events",
+   "query": "crypto week ahead December 15 2026 PPI ECB BOJ",
+   "by": "main",
+   "status": "done",
+   "finding": "US PPI Dec 15; ECB/BoE hikes Dec 17; BoJ hike to 1.50% Dec 18; holiday liquidity into Dec 25"
+  },
+  {
+   "category": "news",
+   "query": "Bitcoin price news today",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "nothing newer than Nov 25"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "Bitcoin options Deribit December 25 expiry max pain skew",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "$40k put IV 105.6% vs $54k call 89.2%; P/C 0.76; settlement is 07:30-08:00 UTC TWAP",
+   "tests": "the median stays at current spot (random walk); tails symmetric in log space"
+  },
+  {
+   "category": "consensus",
+   "query": "Bitcoin FOMC December 2026 crypto market outlook analysts",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "21Shares (Dec 9): break of 48k targets ~38.8k; 52-55k recovery range on soft data"
+  },
+  {
+   "category": "news",
+   "query": "bitcoin ETF outflows liquidations December 14 2026",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "nothing dated December 2026"
+  }
+ ],
+ "adjustments": [
+  {
+   "event": "Heavy put skew / recent crash regime implies fatter left tail than lognormal at DVOL",
+   "date": "2026-12-06",
+   "effect": "p5 to 34,500 and p10 to 37,000 (vs ~36,000/37,800 lognormal); sigma raised from 0.117 to ~0.13",
+   "sources": [
+    3,
+    6
+   ]
+  }
+ ]
+}
