@@ -1,0 +1,26 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Yahya Saree Riyadh December 2026", "by": "main", "status": "done", "finding": "Saree threats on Kingdom Centre (Dec 8) and financial district (Dec 11); claimed 5 ops incl. KAFD Riyadh Dec 12-13"},
+  {"category": "resolution_source", "query": "Al-Masirah armed forces statement Riyadh operations", "by": "main", "status": "done", "finding": "Al-Masirah statements naming Riyadh targets Sep 19, Nov 8 and others; claims routinely name Riyadh sites"},
+  {"category": "resolution_source", "query": "Saree claims ballistic missile Riyadh King Khalid airport", "by": "main", "status": "done", "finding": "KKIA claimed Oct 8, Oct 26, Nov 4, Nov 15; ~20 attacks on KKIA since October"},
+  {"category": "news", "query": "Houthi Saudi Arabia attack Riyadh news", "by": "main", "status": "done", "finding": "Coalition intercepted drone near Al Faisaliah Tower Dec 14 and ballistic missile at Riyadh Dec 15"},
+  {"category": "news", "query": "Houthis claim attack Riyadh December 13 2026 financial district gas facility", "by": "main", "status": "done", "finding": "Dec 12-13 claim: Gasco Riyadh gas facility, KAFD, Jeddah port, East-West pipeline"},
+  {"category": "news", "query": "Houthis claim Riyadh strike December 2026 Saree statement drones", "by": "main", "status": "done", "finding": "Dec 6 Faisaliah Tower strike claimed by Saree; 5th office high-rise attack in Riyadh since Nov"},
+  {"category": "news", "query": "Houthis claim December 14 Riyadh Faisaliah drone claim", "by": "main", "status": "done", "finding": "No Houthi claim found yet for Dec 14 interception; Kingdom Tower Dec 8 claimed per Al Arabiya"},
+  {"category": "markets", "query": "Polymarket Saudi Houthi ceasefire 2026", "by": "main", "status": "done", "finding": "Polymarket Saudi-Houthi ceasefire agreement by Dec 31 ~6% (tracker); effective-ceasefire market ~10-18% by Dec 31"},
+  {"category": "base_rate", "query": "Houthi Saudi war 2026 timeline Riyadh attacks since September", "by": "main", "status": "done", "finding": "Campaign on Riyadh since Sep 2026; Oct airport attacks; Nov 19, Dec 3 tower hits"},
+  {"category": "disconfirmation", "query": "Houthi Saudi ceasefire Oman talks December 14 2026", "by": "main", "status": "done", "finding": "No December progress reported; Saudi has not answered the 7-point plan", "tests": "the assumption that the ~every-2-3-days Riyadh claim cadence continues through 24-25 Dec rather than a truce taking hold"},
+  {"category": "disconfirmation", "query": "Saudi Arabia responds Houthi initiative truce Yemen December 2026", "by": "main", "status": "done", "finding": "No Saudi or Omani public response found in December", "tests": "continued-cadence assumption (no truce before Dec 24)"},
+  {"category": "news", "query": "Houthi claim attack Riyadh Saudi Arabia December 2026", "by": "scout-1", "status": "done", "finding": "Timeline: Dec 3 tower debris, Dec 6 Faisaliah claimed, Dec 9 Kingdom Tower 13 injured, Dec 12 interceptions"},
+  {"category": "news", "query": "Yahya Saree Riyadh missile drone Saudi intercepted", "by": "scout-1", "status": "done", "finding": "Saudi interceptions over Riyadh Dec 3, 6, 9, 12; claims naming Riyadh rarer than interceptions"},
+  {"category": "news", "query": "Saudi air defense intercept Riyadh Houthi news", "by": "scout-1", "status": "done", "finding": "Dec 12 two BMs and two drones intercepted toward Riyadh and west"},
+  {"category": "news", "query": "Houthi Saudi Arabia Riyadh attack December 2026", "by": "scout-2", "status": "done", "finding": "Attacks escalating; Abdul Malik al-Houthi 'airport for airport, port for port'"},
+  {"category": "disconfirmation", "query": "Houthi seven-point initiative Oman Saudi response", "by": "scout-2", "status": "done", "finding": "No Saudi reply; coalition struck Ras Isa during offer", "tests": "continued-cadence assumption"},
+  {"category": "disconfirmation", "query": "Grundberg Security Council Yemen December 2026 Saudi Houthi de-escalation", "by": "scout-2", "status": "done", "finding": "Nothing new from December beyond 'gap remains significant'", "tests": "continued-cadence assumption"},
+  {"category": "markets", "query": "Polymarket Saudi Arabia Houthi ceasefire", "by": "scout-2", "status": "done", "finding": "Fetched: Dec 31 agreement contract 5.6% (page updated Dec 14), $481k volume"},
+  {"category": "other", "query": "scout-2: UN envoy Grundberg Yemen December 2026", "by": "scout-2", "status": "skipped", "finding": "merged into above"},
+  {"category": "base_rate", "query": "scout-1: list of Houthi claimed attacks Riyadh dates", "by": "scout-1", "status": "skipped", "finding": "covered by timeline searches"}
+],
+ "adjustments": [
+  {"event": "Escalating Riyadh campaign Dec 3-15 with claim naming Riyadh roughly every 2-3 days", "date": "2026-12-15", "effect": "base Poisson ~0.38 claim-days/day -> ~53% for a 2-day window, +5 pp for escalation trend and lenient LLM resolution", "sources": [1, 2, 3, 4]},
+  {"event": "No Saudi response to truce initiative; Polymarket ceasefire by Dec 31 ~6%", "date": "2026-12-14", "effect": "-3 pp truce discount", "sources": [5, 6]}
+]}
