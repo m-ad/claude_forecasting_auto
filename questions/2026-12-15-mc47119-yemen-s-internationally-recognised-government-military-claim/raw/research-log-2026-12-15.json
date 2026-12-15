@@ -1,0 +1,28 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Yemen government armed forces Nuzaili air strikes Houthi", "by": "main", "status": "done", "finding": "Campaign since Jul-Sep 2026; one update: 854 strikes incl. 33 airstrikes; late-Nov 726 attacks/24h"},
+  {"category": "resolution_source", "query": "Arab News Dawn of Yemen operation air strikes 24 hours", "by": "main", "status": "done", "finding": "Nothing directly on Arab News; AJ 28 Nov 726 attacks in 24h"},
+  {"category": "resolution_source", "query": "Yemen military reports air strikes against Houthi targets in 24 hours December 2026", "by": "main", "status": "done", "finding": "AJ 10 Dec: 133 air strikes on Sanaa in 24h per gov military statement citing military sources; Houthi Saree 68"},
+  {"category": "base_rate", "query": "Yemeni army 133 air strikes Sanaa Houthi", "by": "main", "status": "done", "finding": "133 figure confirmed in AJ 10 Dec; AJ 9 Dec piece attributes 133 to Houthi media (conflicting attribution); August '133' was operations not air strikes"},
+  {"category": "resolution_source", "query": "arabnews Yemen military strikes Houthi airstrikes artillery drone 24 hours", "by": "main", "status": "done", "finding": "Arab News 7 Dec: 507 strikes incl. 32 airstrikes, 393 artillery, 58 drone, 24 rocket"},
+  {"category": "news", "query": "Houthi Saudi escalation Riyadh Kingdom Tower strikes Sanaa latest", "by": "main", "status": "done", "finding": "Escalation since July; coalition 'targeted operation'; nothing after 11 Dec found"},
+  {"category": "news", "query": "Yemeni army spokesman \"airstrikes\" Houthi December 12 OR December 13 OR December 14 2026", "by": "main", "status": "done", "finding": "No 12-14 Dec reports; Sabq 726 ops with 23 airstrikes; 9 Dec 16 air strikes Taiz"},
+  {"category": "base_rate", "query": "Yemeni Air Force intensifies strikes Houthis killing 215 leaders", "by": "main", "status": "done", "finding": "Sabq/Al Ekhbariya casualty claim, no air-strike count; page 403"},
+  {"category": "markets", "query": "Polymarket Kalshi Houthi Saudi ceasefire December 2026", "by": "main", "status": "done", "finding": "Polymarket Saudi-Houthi ceasefire agreement market exists; no direct market on strike counts"},
+  {"category": "news", "query": "Yemen army Dawn of Yemen strikes Houthis December 15 2026", "by": "main", "status": "done", "finding": "Nothing dated 15 Dec; Oct air-strike counts ~20 in Taiz/Bayda"},
+  {"category": "disconfirmation", "query": "Yemeni government military \"air strikes\" Houthi 70 OR 80 OR 90 OR 100 in 24 hours Sanaa Saada", "by": "main", "status": "done", "finding": "No other >=60 government air-strike claim found besides 133 Sanaa (9-10 Dec)", "tests": "assumption that government air-strike counts >=60 are rare (only one instance) so YES needs a spike in the 2-day window"},
+  {"category": "base_rate", "query": "fetch okaz.com.sa/politics/na/2276025", "by": "main", "status": "done", "finding": "17 Nov 2026: 660 ops, 24 warplane strikes"},
+  {"category": "news", "query": "Houthi Saudi coalition airstrikes Yemen December 2026", "by": "scout-2", "status": "done", "finding": "11 Dec Saada detention-site strike, 55 killed per Houthi media"},
+  {"category": "news", "query": "Yemen ceasefire Oman mediation Houthis Saudi Arabia talks", "by": "scout-2", "status": "done", "finding": "30 Nov Houthi peace proposal to Oman; no deal"},
+  {"category": "news", "query": "Houthi Riyadh Kingdom Tower attack", "by": "scout-2", "status": "done", "finding": "9 Dec, 13 injured; near-daily Houthi attacks on KSA"},
+  {"category": "markets", "query": "Polymarket Kalshi Houthi Saudi Arabia ceasefire Yemen market", "by": "scout-2", "status": "done", "finding": "Polymarket ceasefire agreement by 31 Dec 5.8% (15 Dec), vol $781k"},
+  {"category": "resolution_source", "query": "Yemen government forces al-Nuzaili air strikes Dawn of Yemen operation", "by": "scout-1", "status": "done", "finding": "no 12-15 Dec statements found"},
+  {"category": "resolution_source", "query": "النزيلي الضربات الجوية فجر اليمن", "by": "scout-1", "status": "done", "finding": "air-strike counts 13-51 historically"},
+  {"category": "news", "query": "Yemeni forces strikes Houthi 24 hours December 14 2026 airstrikes spokesman", "by": "scout-1", "status": "done", "finding": "nothing dated 13-15 Dec"},
+  {"category": "resolution_source", "query": "النزيلي غارة جوية الحوثيين خلال 24 ساعة ديسمبر", "by": "scout-1", "status": "done", "finding": "37 warplane strikes in 723-op report; 29 air strikes in another"},
+  {"category": "news", "query": "Yemeni army strikes Houthi positions December 13/14/15 2026 Nuzaili warplanes", "by": "scout-1", "status": "done", "finding": "nothing new"},
+  {"category": "resolution_source", "query": "الجيش اليمني فجر اليمن عملية استهداف طيران حربي مدفعية طائرات مسيرة النزيلي اليوم", "by": "scout-1", "status": "done", "finding": "totals 97-1,732/day; air strikes ~13-51"}
+],
+ "adjustments": [
+  {"event": "Escalation after 9 Dec Riyadh Kingdom Tower attack: air-strike component rose to 51 on 11 Dec and a 133 Sanaa-specific claim on 9-10 Dec", "date": "2026-12-11", "effect": "+5 pp", "sources": [1, 2]},
+  {"event": "Ceasefire unlikely before window (Polymarket 5.8% by 31 Dec)", "date": "2026-12-15", "effect": "0 pp (keeps campaign running; no downward adjustment)", "sources": [8]}
+ ]}
