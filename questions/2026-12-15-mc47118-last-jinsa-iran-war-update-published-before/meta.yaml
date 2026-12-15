@@ -1,0 +1,47 @@
+slug: 2026-12-15-mc47118-last-jinsa-iran-war-update-published-before
+title: Will the last JINSA Iran War Update published on or before 25 December 2026 report at least 800
+  Iranian missiles and drones launched since 7 July 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47118/
+post_id: 47118
+question_id: 47369
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T14:36:53Z'
+  closes: '2026-12-15T17:36:53Z'
+  submitted: '2026-12-15T15:12:51+00:00'
+  submitted_forecast:
+    probability_yes: 0.4
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.4
+  iqr:
+  - 0.3
+  - 0.5
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

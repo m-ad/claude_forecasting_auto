@@ -1,0 +1,21 @@
+{"searches": [
+  {"category": "resolution_source", "query": "JINSA Iran War Update December 2026", "by": "main", "status": "done", "finding": "Latest update 12.14.26 PDF; read it: at least 762 (10 on Dec 13-14) as of Dec 14 10:30 ET"},
+  {"category": "resolution_source", "query": "JINSA Iran War Update 12.14.26", "by": "main", "status": "skipped", "finding": "covered by previous search + jinsa.org fetch"},
+  {"category": "news", "query": "Iran missiles drones US bases attack December 13 2026", "by": "main", "status": "done", "finding": "IRGC missile/drone strike on Ali Al Salem, Kuwait, Dec 14, retaliation for Hengam strike"},
+  {"category": "news", "query": "Iran US ceasefire talks Pakistan Qatar mediators December 14 2026", "by": "main", "status": "done", "finding": "Back-channel messages continue; no ceasefire or talks date"},
+  {"category": "markets", "query": "Polymarket US Iran ceasefire by December 31 2026", "by": "main", "status": "done", "finding": "Polymarket 'effective ceasefire begins by Dec 31' ~93% (14-day no US strikes); indirect"},
+  {"category": "news", "query": "Iran IRGC strike December 15 2026", "by": "main", "status": "done", "finding": "Kuwait strike Dec 14; IRGC mine/tanker claims; nothing new for Dec 15"},
+  {"category": "disconfirmation", "query": "Iran war lull de-escalation December 2026 fewer attacks", "by": "main", "status": "done", "finding": "No lull; continued tanker/mine incidents mid-Dec, de-escalation talk only", "tests": "the assumption that the pace falls below the ~4.2/day needed (my median increment ~25-35, below 38)"},
+  {"category": "upcoming_events", "query": "Israel Eisenkot Iran attack plan Mar-a-Lago meeting December 2026", "by": "main", "status": "done", "finding": "Meeting expected week of Dec 21; Trump could resume strikes in January"},
+  {"category": "schedule", "query": "JINSA Iran War Update December 2025 Christmas publication schedule", "by": "main", "status": "done", "finding": "No JINSA holiday notice found; CTP-ISW skipped Dec 25 2025"},
+  {"category": "base_rate", "query": "Iran War Update JINSA October 2026 \"missiles and drones launched since July 7\"", "by": "main", "status": "done", "finding": "366 at Jul 27, 392 Jul 29, 613 Nov 4, 624 Nov 13, 692 Nov 30, 718 Dec 4 -> long-run ~2.5/day"},
+  {"category": "markets", "query": "Kalshi Iran US military strike December 2026 market", "by": "main", "status": "done", "finding": "Kalshi lists no strike markets"},
+  {"category": "news", "query": "Iran 72-hour pause attacks ships Strait of Hormuz proposal December 2026", "by": "main", "status": "done", "finding": "IRGC rejected US 72-hour pause/medicine offer (~Dec 12)"},
+  {"category": "upcoming_events", "query": "Trump \"go offensive\" Iran NDAA veto December 13 2026 strikes resume January", "by": "main", "status": "done", "finding": "Dec 13 conditional veto threat, 'may go offensive'; no strike announced"},
+  {"category": "news", "query": "Houthi Iran drone attacks Saudi Arabia Gulf December 14 2026", "by": "main", "status": "done", "finding": "Houthi drones/missile at Riyadh Dec 14-15 (not Iranian launches); tankers hit in Hormuz"},
+  {"category": "news", "query": "CENTCOM intercepts Iranian drones missiles December 15 2026", "by": "main", "status": "done", "finding": "Nothing dated Dec 15; mid-Nov Bahrain attack ended a 2-month lull"},
+  {"category": "base_rate", "query": "Iran fires missiles US base Iraq Bahrain Qatar December 2026", "by": "main", "status": "done", "finding": "PBS Nov 18: Iran resumed Gulf-base attacks after ~2 months without; regime-switching pace"}
+],
+ "adjustments": [
+  {"event": "Active retaliation regime: IRGC strike on Kuwait base Dec 14 and recent 4.4-5/day pace", "date": "2026-12-14", "effect": "+6 pp over model 34% (to 40%)", "sources": [1, 4, 5]}
+]}
