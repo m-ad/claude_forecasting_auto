@@ -1,0 +1,47 @@
+slug: 2026-12-15-mc47119-yemen-s-internationally-recognised-government-military-claim
+title: Will Yemen's internationally recognised government military claim 60 or more air strikes against
+  Houthi targets in a single statement on 24 or 25 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47119/
+post_id: 47119
+question_id: 47370
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T18:53:36Z'
+  closes: '2026-12-15T21:53:36Z'
+  submitted: '2026-12-15T19:12:06+00:00'
+  submitted_forecast:
+    probability_yes: 0.12
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.12
+  iqr:
+  - 0.07
+  - 0.19
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
