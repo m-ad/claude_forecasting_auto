@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "sacnilk Dune Part Three box office collection", "by": "main", "status": "done", "finding": "Sacnilk film page has no collections yet (film opens 18 Dec)"},
+  {"category": "news", "query": "Dune Part Three advance booking India", "by": "main", "status": "done", "finding": "Films Discourse 25 Nov: Rs4.92 cr gross, 74k tickets; Sacnilk premiere ~Rs2.3 cr"},
+  {"category": "news", "query": "Dune Part Three India opening day prediction crore", "by": "main", "status": "done", "finding": "no credible opening-day prediction; previews >2x Part Two's Rs0.84 cr"},
+  {"category": "markets", "query": "Dune Part Three box office prediction Polymarket Kalshi opening weekend", "by": "main", "status": "done", "finding": "Polymarket US OW 110-130m leading bracket; no India market"},
+  {"category": "base_rate", "query": "Dune Part Two India box office day wise sacnilk second Thursday", "by": "main", "status": "done", "finding": "Part Two D1 2.75, D7 1.15 net (ratio 0.42)"},
+  {"category": "base_rate", "query": "Oppenheimer India box office day 7 Thursday net sacnilk", "by": "main", "status": "done", "finding": "Oppenheimer D1 14.5, D7 5.30 net (0.37)"},
+  {"category": "news", "query": "Dune 3 previews collection India December 16 Films Discourse", "by": "main", "status": "done", "finding": "no actual preview collections yet; date confusion 16 vs 17 Dec"},
+  {"category": "news", "query": "dune part three vs avengers doomsday vs king trade experts (varietyindia fetch)", "by": "main", "status": "done", "finding": "trade: King will occupy screen space; premium screens tight"},
+  {"category": "disconfirmation", "query": "King Shah Rukh Khan December 24 screen count Avengers Doomsday Dune screens PVR", "by": "main", "status": "done", "finding": "King seeks more screens than Avengers+Dune+Jumanji combined; no counts; Dune IMAX window ~3 weeks per Business Today", "tests": "assumption that Dune's Day 7 falls to only ~0.30 of Day 1 (below the 0.34-0.42 Hollywood norm) because King takes conventional screens"},
+  {"category": "resolution_source", "query": "Dune Part Three India Sacnilk advance booking IMAX screens", "by": "scout-1", "status": "done", "finding": "Sacnilk 15 Dec 6am: total Rs13.09 cr gross; Fri D1 Rs3.67 cr gross; IMAX ~70% of gross"},
+  {"category": "news", "query": "Dune Part Three India advance booking opening day box office prediction", "by": "scout-1", "status": "done", "finding": "no Koimoi/Pinkvilla opening-day prediction found"},
+  {"category": "upcoming_events", "query": "King Shah Rukh Khan 24 December screens Dune Part Three IMAX India", "by": "scout-1", "status": "done", "finding": "King distributor seeks max screens; IMAX window length conflicting (1 vs 3 weeks)"},
+  {"category": "base_rate", "query": "Dune Part Two India box office day wise collection day 1 day 7 net sacnilk", "by": "scout-2", "status": "done", "finding": "D1-D7: 2.75,3.80,4.05,1.35,1.45,1.30,1.15"},
+  {"category": "base_rate", "query": "Oppenheimer India box office day 7 thursday net collection day 1", "by": "scout-2", "status": "done", "finding": "14.5 -> 5.30"},
+  {"category": "base_rate", "query": "Avatar Way of Water India box office day 7 net collection day 1 first week", "by": "scout-2", "status": "done", "finding": "40.3 -> 13.8 (0.34)"},
+  {"category": "base_rate", "query": "F1 The Movie India box office day wise net collection day 7 thursday sacnilk", "by": "scout-2", "status": "done", "finding": "F1 D7 3.55, flat weekdays"},
+  {"category": "news", "query": "Avengers Doomsday India box office day 1 net collection", "by": "scout-2", "status": "done", "finding": "Doomsday D1 advance ~50.9 net; Pinkvilla projects 95-105 net opening"}
+],
+ "adjustments": [
+  {"event": "Dune 3 India pre-sales running ~2-3x Dune 2 (Fri D1 Rs3.67 cr gross advance 3 days out)", "date": "2026-12-15", "effect": "D1 net estimate ~6.5 cr vs Part Two 2.75; scales D7 baseline to ~2.4 cr", "sources": [1, 2, 3]},
+  {"event": "King (SRK) opens 24 Dec on maximum screens, alongside Avengers: Doomsday holdover", "date": "2026-12-24", "effect": "D7/D1 ratio cut from ~0.37 to ~0.29; median to 1.9 cr", "sources": [5, 6]}
+]}
