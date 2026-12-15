@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "NWS point forecast Greater Binghamton Airport (WebFetch forecast.weather.gov MapClick)", "by": "main", "status": "done", "finding": "Issued 2026-12-14: rain Tue 15 (high 58F), ~2 in snow Wed 16, dry 35-37F Thu-Sat 17-19"},
+  {"category": "resolution_source", "query": "NWS BGM Area Forecast Discussion (WebFetch)", "by": "main", "status": "done", "finding": "1-4 in possible Wed; trough Fri-Sat with snow showers; 'gradual moderating trend' early next week (Dec 21+)"},
+  {"category": "resolution_source", "query": "Binghamton snow forecast December 2026", "by": "main", "status": "done", "finding": "no current snow outlook beyond NWS; old storm articles"},
+  {"category": "consensus", "query": "CPC 6-10/8-14 day prognostic discussion (WebFetch fxus06)", "by": "main", "status": "done", "finding": "Issued 2026-12-14: above-normal temps NY Dec 20-24 (>70% Northeast) and Dec 22-28; above-median precip"},
+  {"category": "news", "query": "white Christmas 2026 forecast Northeast upstate New York", "by": "main", "status": "done", "finding": "nothing dated 2026 specific to CNY"},
+  {"category": "consensus", "query": "CPC 8-14 day outlook Christmas 2026 Northeast cold", "by": "main", "status": "done", "finding": "only stale pages; fetched CPC directly instead"},
+  {"category": "news", "query": "Christmas week 2026 forecast pattern Northeast warm or cold", "by": "main", "status": "done", "finding": "theweather.com: warmer than usual for North into Christmas week; Farmers' Almanac cold (low weight)"},
+  {"category": "markets", "query": "Kalshi white Christmas 2026 market", "by": "main", "status": "done", "finding": "Kalshi Christmas snowfall markets: NYC 21%; no Binghamton or snow-depth market"},
+  {"category": "base_rate", "query": "Binghamton white Christmas history warm December snow depth years", "by": "main", "status": "done", "finding": "NWS BGM: 67% of Christmases 1951-2023 >=1 in depth (question text); NRCC: declining trend"},
+  {"category": "news", "query": "December 2026 warm Northeast El Nino Christmas snow chances central New York", "by": "main", "status": "done", "finding": "Super El Nino; lake-effect cities had no snow by Dec 2; CNY Central below-normal snow winter"},
+  {"category": "disconfirmation", "query": "cold air pattern change late December 2026 Northeast models snow before Christmas", "by": "main", "status": "done", "finding": "no 2026 evidence of a cold pattern change before Christmas", "tests": "assumption that the warm, snowless pattern persists through Dec 25, which cuts the forecast from the 67% climatology"},
+  {"category": "news", "query": "Fox Weather super El Nino white Christmas 2026 (WebFetch)", "by": "main", "status": "done", "finding": "2026-12-02: December mild coast-to-coast; ECMWF hinted arctic air/coastal storms near Christmas"},
+  {"category": "consensus", "query": "AccuWeather 2026 white Christmas forecast map interior Northeast", "by": "main", "status": "done", "finding": "AccuWeather analogs 1997, 2015, 2023 (all warm/green East Christmases); FOX 12-11 best odds in West"},
+  {"category": "resolution_source", "query": "Binghamton December 2026 record warm snowless", "by": "main", "status": "done", "finding": "nothing new beyond question text (5th warmest Dec-to-date through Dec 10)"},
+  {"category": "base_rate", "query": "strong El Nino December white Christmas Binghamton 1997 2015 2023 snow depth", "by": "main", "status": "done", "finding": "NRCC 2015: Syracuse/Buffalo 33% less likely white Christmas in strong El Nino"},
+  {"category": "markets", "query": "Polymarket white Christmas 2026 snow", "by": "main", "status": "done", "finding": "no Polymarket market; Kalshi only"},
+  {"category": "disconfirmation", "query": "upstate New York snowstorm December 2026 forecast inches", "by": "main", "status": "skipped", "finding": ""},
+  {"category": "consensus", "query": "white Christmas 2026 forecast odds AccuWeather", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Strong (super) El Nino winter; NRCC finds CNY white Christmas ~33% less likely in strong El Nino", "date": "2026-12-02", "effect": "-22 pp (67% -> ~45%)", "sources": [2, 5]},
+  {"event": "CPC 6-10/8-14 day outlook issued 2026-12-14: >70% above-normal temps Northeast Dec 20-28, above-median precip; NWS BGM moderating trend from Dec 21", "date": "2026-12-14", "effect": "-23 pp (~45% -> ~22%)", "sources": [3, 4]}
+]}
