@@ -1,0 +1,57 @@
+slug: 2026-12-15-mc47112-how-many-ukmto-attack-alerts-recorded-with
+title: How many UKMTO 'Attack' alerts will be recorded with incident dates of 24 or 25 December 2026 in
+  the UKMTO Voluntary Reporting Area?
+source: metaculus
+url: https://www.metaculus.com/questions/47112/
+post_id: 47112
+question_id: 47363
+type: discrete
+unit: alerts
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T10:09:18Z'
+  closes: '2026-12-15T13:09:18Z'
+  submitted: '2026-12-15T10:12:38+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.25959280851587224
+    - 0.5194277365356205
+    - 0.7142107348318022
+    - 0.8278502198014676
+    - 0.896889925675494
+    - 0.9402559237390569
+    - 0.9702469069367379
+    - 0.9863366654559619
+    - 0.9964271358993216
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 1.31
+  iqr:
+  - 0.39
+  - 2.58
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

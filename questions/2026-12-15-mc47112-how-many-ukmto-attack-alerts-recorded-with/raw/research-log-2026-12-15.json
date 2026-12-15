@@ -1,0 +1,22 @@
+{"note": "No research-scouts: session started with ~24 min to the kill deadline; all research by main.",
+ "searches": [
+  {"category": "resolution_source", "query": "UKMTO recent incidents attack December 2026", "by": "main", "status": "done", "finding": "UKMTO attack warnings Dec 4 (Fujairah/Dibba), Dec 7 (LNG, Khasab), Dec 8 (GoA), Dec 11 (Hormuz + GoA), Dec 14 (Limah), Dec 15 (Hormuz, per APA)"},
+  {"category": "resolution_source", "query": "UKMTO warning tanker struck Strait of Hormuz December 2026", "by": "main", "status": "done", "finding": "Refs 229-26 (2 Dec) through 241-26 (14 Dec): ~13 refs in 12 days, most Attacks"},
+  {"category": "resolution_source", "query": "UKMTO warning 242-26", "by": "main", "status": "done", "finding": "242-26: tanker attacked inbound Hormuz, incident 13 Dec 19:50 UTC"},
+  {"category": "resolution_source", "query": "UKMTO weekly VRA overview December 2026 attacks this week", "by": "main", "status": "done", "finding": "Weekly overviews 4 and 11 Dec; five anchored tankers struck 4-6 Dec (clustering)"},
+  {"category": "resolution_source", "query": "JMIC advisory update 121 vessel incidents Hormuz", "by": "main", "status": "done", "finding": "219 confirmed incidents 1 Mar-13 Dec; JMIC 122 (13 Dec) lists only 2 attacks in the 72 h to 13 Dec; 4 Hormuz tanker strikes 1-11 Dec"},
+  {"category": "news", "query": "tanker attacked Hormuz December 15 2026", "by": "main", "status": "done", "finding": "14 Dec: tanker near Limah, Qatari LNG carrier Al Kharsaah hit, second strike near Khasab; Iran claims mine strikes (CENTCOM denies)"},
+  {"category": "news", "query": "Houthi Red Sea ship attack December 2026", "by": "main", "status": "done", "finding": "No Houthi ship attack since Aug (Modern Diplomacy 15 Dec); restraint at sea, strikes on Saudi land targets"},
+  {"category": "news", "query": "Houthi threat Jeddah port shipping attack December 13 2026", "by": "main", "status": "done", "finding": "12 Dec Houthi claims 5 ops incl. Jeddah port; unconfirmed; threat to Saudi Red Sea ports"},
+  {"category": "news", "query": "Gulf of Aden piracy skiff fired upon December 2026 UKMTO", "by": "main", "status": "done", "finding": "UKMTO 239-26 (11 Dec, FOS MERCURY) and 238-26 (8 Dec): two GoA skiff attacks in 4 days"},
+  {"category": "news", "query": "Iran US ceasefire talks December 2026", "by": "main", "status": "done", "finding": "No ceasefire in force; Islamabad talks ended without deal (8 Dec); US proposed 72-h halt on ship attacks, IRGC called it an insult"},
+  {"category": "markets", "query": "Polymarket Iran ceasefire December 2026", "by": "main", "status": "done", "finding": "Polymarket US ends blockade by 31 Dec ~6% (12 Dec roundup); no ship-attack count market"},
+  {"category": "markets", "query": "Kalshi Strait of Hormuz reopen 2026", "by": "main", "status": "done", "finding": "Polymarket <1% Hormuz reopens by 31 Dec; Kalshi 5% by 1 Mar 2027"},
+  {"category": "base_rate", "query": "List of ships attacked during the 2026 Iran war November incidents per day", "by": "main", "status": "done", "finding": ">=15 vessels struck mid-Nov to 29 Nov; 11 in week to 6 Nov; IMO 146 incidents by 30 Nov"},
+  {"category": "disconfirmation", "query": "Iran halts attacks on shipping truce Hormuz December 2026", "by": "main", "status": "done", "finding": "No halt; attacks and mine claims continue 13-14 Dec; only an unverified tracker mentions a quiet halt", "tests": "the assumption that the ~0.9 attack alerts/day tempo of the 30 days to 10 Dec persists through 24-25 Dec (no ceasefire / lull)"},
+  {"category": "disconfirmation", "query": "Iran tanker attacks pause Christmas 2026 negotiations Doha", "by": "main", "status": "done", "finding": "Nothing on a Christmas pause; Qatar mediation continues but no agreement", "tests": "the assumption that no lull/pause occurs 24-25 Dec"}
+],
+ "adjustments": [
+  {"event": "Attack tempo 13-15 Dec (242-26, 241-26, Al Kharsaah, 15 Dec strike) above the 72-h lull JMIC 122 recorded", "date": "2026-12-15", "effect": "+0.15 on the 2-day mean (1.65 -> ~1.8), P(0) 0.32 -> 0.28", "sources": [3, 4, 5]},
+  {"event": "No ceasefire; US 72-h halt proposal rejected; markets <1% Hormuz reopening by 31 Dec", "date": "2026-12-14", "effect": "lull/ceasefire mixture weight held at ~8%", "sources": [6, 7]}
+]}
