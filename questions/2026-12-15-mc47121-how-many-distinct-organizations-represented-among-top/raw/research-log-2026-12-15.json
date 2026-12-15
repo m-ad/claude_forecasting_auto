@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch rankings-daily export 2026-12-14.json (top5 per day)", "by": "main", "status": "done", "finding": "2026-11-14..11-23: all 10 days have exactly 4 distinct orgs in top5; deepseek holds two slots (1017 + 0910) every day; 0910 share 4-7.5%"},
+  {"category": "news", "query": "OpenRouter rankings December 2026 new model launch", "by": "main", "status": "done", "finding": "undated snapshots; Gemini 3.8 Flash, GPT-6 Astra, Claude Fable 5.2 listed as new entries; nothing dated Dec"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OpenRouter top model December 2026", "by": "main", "status": "done", "finding": "none found on OpenRouter rankings; only LMArena best-model markets"},
+  {"category": "disconfirmation", "query": "DeepSeek V4.1 Flash 20260910 deprecation OpenRouter", "by": "main", "status": "done", "finding": "no OpenRouter deprecation of 0910 slug; Baseten deprecates its own DeepSeek V4.1 Flash on Dec 23 (recommends 1017)", "tests": "that DeepSeek keeps two variants in the top 5 on Dec 25 (the assumption keeping the median at 4 rather than 5)"},
+  {"category": "news", "query": "Muse Ember 1.1 free OpenRouter Meta", "by": "main", "status": "done", "finding": "launched 2026-12-08; Meta's free access on its own API runs until Dec 15; unclear for OpenRouter :free route"},
+  {"category": "resolution_source", "query": "OpenRouter daily rankings December 13 2026 top models", "by": "main", "status": "done", "finding": "no dated Dec 13 snapshot; dataset docs confirmed"},
+  {"category": "base_rate", "query": "OpenRouter Christmas holiday token usage drop", "by": "main", "status": "done", "finding": "nothing on holiday seasonality"},
+  {"category": "news", "query": "GLM 5.3 Flash Z.ai new release December 2026", "by": "main", "status": "done", "finding": "GLM 5.3 Flash released 2026-08-26; no December Z.ai release found"},
+  {"category": "upcoming_events", "query": "DeepSeek new model release December 2026", "by": "main", "status": "done", "finding": "V5/V4.2 rumours only, not announced as of Dec 7"},
+  {"category": "other", "query": "Kimi K3.1 Pro OpenRouter usage share", "by": "main", "status": "done", "finding": "no share figure; released 2026-10-23"},
+  {"category": "disconfirmation", "query": "OpenRouter stealth model December 2026 free", "by": "main", "status": "done", "finding": "Tinsel Alpha (stealth slug) listed Dec 4, free; stealth slug would add a new org if it enters top5", "tests": "no new free/stealth model breaks into top 5 by Dec 25"},
+  {"category": "base_rate", "query": "Tencent Hy4 Flash free promotion OpenRouter ended", "by": "main", "status": "done", "finding": "Hy4 Flash released Nov 16, hit 39-45% share then faded; shows top-5 composition churns within weeks"},
+  {"category": "base_rate", "query": "OpenRouter rankings 2025 Christmas day top models", "by": "main", "status": "done", "finding": "nothing for Dec 25 2025"},
+  {"category": "news", "query": "Qwen4 35B A3B OpenRouter launch", "by": "main", "status": "done", "finding": "released 2026-12-04, cheap, many providers; trending"},
+  {"category": "consensus", "query": "OpenRouter market share by author December 2026", "by": "main", "status": "done", "finding": "DeepSeek 30.6% week of Nov 30"},
+  {"category": "other", "query": "Claude Opus 5.5 OpenRouter tokens ranking", "by": "main", "status": "done", "finding": "no figures"}
+],
+ "adjustments": [
+  {"event": "Muse Ember 1.1 free surge / new launches (Qwen4, Tinsel Alpha stealth) inside 10-day horizon can displace DeepSeek 0910 from rank 5", "date": "2026-12-10", "effect": "P(5) raised from ~10% to ~21%", "sources": [1, 2, 4]},
+  {"event": "Baseten deprecates DeepSeek V4.1 Flash on its platform 2026-12-23", "date": "2026-12-23", "effect": "+2 pp on P(5) (speculative: only if Baseten serves the 0910 slug on OpenRouter)", "sources": [3]}
+]}
