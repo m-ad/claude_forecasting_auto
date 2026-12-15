@@ -1,0 +1,47 @@
+slug: 2026-12-15-mc47114-850-hpa-temperature-pratica-di-mare-central
+title: Will the 850 hPa temperature at Pratica di Mare (central Italy) be below 0 °C at 12:00 UTC on 25
+  December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47114/
+post_id: 47114
+question_id: 47365
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-25'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T11:17:38Z'
+  closes: '2026-12-15T14:17:38Z'
+  submitted: '2026-12-15T12:12:08+00:00'
+  submitted_forecast:
+    probability_yes: 0.17
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.17
+  iqr:
+  - 0.12
+  - 0.23
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
