@@ -1,0 +1,47 @@
+slug: 2026-12-15-mc47098-minneapolis-st-paul-international-airport-report-least
+title: Will Minneapolis–St. Paul International Airport report at least 1 inch of snow depth on December
+  25, 2026 (a 'white Christmas')?
+source: metaculus
+url: https://www.metaculus.com/questions/47098/
+post_id: 47098
+question_id: 47349
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-14'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-14T23:49:14Z'
+  closes: '2026-12-15T02:49:14Z'
+  submitted: '2026-12-15T00:11:46+00:00'
+  submitted_forecast:
+    probability_yes: 0.33
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.33
+  iqr:
+  - 0.24
+  - 0.43
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
