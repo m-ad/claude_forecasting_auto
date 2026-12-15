@@ -1,6 +1,6 @@
 # Question index
 
-_Regenerated 2026-12-14 by `scripts/status.py --index`._
+_Regenerated 2026-12-15 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
@@ -281,3 +281,4 @@ _Regenerated 2026-12-14 by `scripts/status.py --index`._
 | [Will Giannis Antetokounmpo score 30 or more points in the Heat–Celtics Christmas Day game on December 25, 2026?](questions/2026-12-14-mc47095-giannis-antetokounmpo-score-30-more-points-heat/forecast.md) | binary | 35.0% [29.0%, 41.0%] | 1 | — | 2026-12-26 | — | open |
 | [How many poultry-farm HPAI cases will Japan have reported in the 2026–27 season by 25 December 2026?](questions/2026-12-14-mc47096-how-many-poultry-farm-hpai-cases-japan/forecast.md) | discrete | 9.6 [8.4, 11] | 1 | — | 2026-12-25 | — | open |
 | [Which of the following will WHO's Western Pacific avian influenza weekly update Number 1076 (expected 25 December 2026) report?](questions/2026-12-14-mc47097-which-following-who-s-western-pacific-avian/forecast.md) | multiple_choice | 0.5 [0.42, 0.58] | 1 | — | 2026-12-25 | — | open |
+| [Will Minneapolis–St. Paul International Airport report at least 1 inch of snow depth on December 25, 2026 (a 'white Christmas')?](questions/2026-12-15-mc47098-minneapolis-st-paul-international-airport-report-least/forecast.md) | binary | 33.0% [24.0%, 43.0%] | 1 | — | 2026-12-26 | — | open |

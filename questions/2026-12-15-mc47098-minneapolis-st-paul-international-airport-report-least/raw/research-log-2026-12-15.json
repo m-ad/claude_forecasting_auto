@@ -1,0 +1,24 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch NWS MSP CLI (Dec 14 2026 issuance)", "by": "main", "status": "done", "finding": "CLI Dec 14: max 34 / min 24, snow 0.0, month 1.2 in, SNOW DEPTH 1"},
+  {"category": "news", "query": "Twin Cities white Christmas chances 2026", "by": "main", "status": "done", "finding": "WCCO 'slimmest of opportunities'; base rate ~71-75%"},
+  {"category": "news", "query": "Minneapolis snow forecast December 15 2026", "by": "main", "status": "done", "finding": "aggregators: dry Dec 15, small snow chance Dec 16-17"},
+  {"category": "markets", "query": "Kalshi white Christmas Minneapolis", "by": "main", "status": "done", "finding": "Kalshi KXSNOWXMASMSP (measurable snowfall on Dec 25, different criterion) ~42% per Dec 13 report; thin"},
+  {"category": "news", "query": "Twin Cities first snow December 2026 inch MSP record ends", "by": "main", "status": "done", "finding": "1.2 in fell Dec 12 at MSP, record-late first measurable snow"},
+  {"category": "schedule", "query": "WebFetch NWS MPX AFD Dec 14", "by": "main", "status": "done", "finding": "0.5-1 in snow Wed-Thu Dec 16-17; highs upper 20s-low 30s; Sat Dec 19 highs 30s to near 40"},
+  {"category": "upcoming_events", "query": "WebFetch CPC 6-10/8-14 day outlook Dec 14", "by": "main", "status": "done", "finding": "Dec 20-24 above-normal temp, above-median precip; Dec 22-28 above-normal temp, near-median precip"},
+  {"category": "news", "query": "white Christmas Minnesota forecast warmup melt snow December 2026", "by": "main", "status": "done", "finding": "AccuWeather Dec 14: Minneapolis 40-75% white Christmas (up from 10-40%); WCCO: Wed snow gone by Thu, upper 30s weekend"},
+  {"category": "consensus", "query": "AccuWeather white Christmas 2026 forecast map Minneapolis", "by": "main", "status": "done", "finding": "WeatherBug El Nino-adjusted ~60%; 4070weather 60%; whitechristmasusa 41%"},
+  {"category": "disconfirmation", "query": "Christmas week storm Upper Midwest 2026 models snow December 23 24", "by": "main", "status": "done", "finding": "ECMWF more generous with Upper Midwest snow cover on Christmas; GFS keeps it north; KTTC: Euro up to ~3 in through Christmas Eve", "tests": "assumption that the thin pack melts in the Dec 19-20 warmup and no new >=1 in snow survives to Dec 25 morning"},
+  {"category": "base_rate", "query": "Minnesota DNR white Christmas history snow depth Twin Cities", "by": "main", "status": "done", "finding": "71% of 125 yrs; strong El Nino years 3 of 8 white (KEYC)"},
+  {"category": "markets", "query": "Manifold white Christmas Minneapolis 2026", "by": "main", "status": "done", "finding": "Manifold multi-city market ~66% Minneapolis, 3 traders (discount)"},
+  {"category": "news", "query": "Twin Cities weather next week warm 40s snow melt before Christmas", "by": "main", "status": "done", "finding": "Weekend highs upper 30s-low 40s; brown Christmas increasingly possible (Dec 13)"},
+  {"category": "news", "query": "Twin Cities white Christmas forecast 2026", "by": "scout-1", "status": "done", "finding": "FOX9: 75% 30-yr avg; strong El Nino leans brown"},
+  {"category": "news", "query": "Minnesota weather Paul Huttner snow Christmas week", "by": "scout-1", "status": "done", "finding": "no Christmas-week storm named"},
+  {"category": "schedule", "query": "NWS Twin Cities forecast discussion December 15 2026 snow", "by": "scout-1", "status": "done", "finding": "nothing beyond what main fetched"},
+  {"category": "news", "query": "Updraft MPR News December 14 2026 Minnesota weather snow cold next week", "by": "scout-1", "status": "done", "finding": "cold early week of Dec 14, midweek snow possible"}
+],
+ "adjustments": [
+  {"event": "MSP has 1 in snow depth on Dec 14 but NWS forecasts highs 30s to near 40 on Dec 19-20", "date": "2026-12-14", "effect": "pack likely melts; small +3 pp survival path", "sources": [1, 2]},
+  {"event": "CPC Dec 20-24 above-normal temperature with above-median precipitation", "date": "2026-12-14", "effect": "-35 pp from 71% climatology (needs fresh snow Dec 21-25 in warm pattern)", "sources": [3]},
+  {"event": "AccuWeather raises Minneapolis white Christmas odds to 40-75% and ECMWF shows Upper Midwest Christmas snow cover", "date": "2026-12-14", "effect": "+5 pp", "sources": [4, 5]}
+]}
