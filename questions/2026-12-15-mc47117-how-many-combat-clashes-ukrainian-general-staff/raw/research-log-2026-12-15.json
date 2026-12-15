@@ -1,0 +1,20 @@
+{"searches": [
+  {"category": "resolution_source", "query": "General Staff combat clashes December 14 2026", "by": "main", "status": "done", "finding": "No Dec 14 2026 figure indexed; Dec 9 2026 = 164 (mostly 2025 results returned)"},
+  {"category": "resolution_source", "query": "Ukrinform war update clashes frontline past day December 2026", "by": "main", "status": "done", "finding": "Dec 2026 via Ukrinform reprints: ~117 (Dec 5/6), 149 (Dec 8), 110 (Dec 10), 132 (Dec 12)"},
+  {"category": "resolution_source", "query": "Генштаб бойових зіткнень 14 грудня", "by": "main", "status": "done", "finding": "Only 2025/2023 figures (154-158 on Dec 14 2025); nothing for 2026"},
+  {"category": "news", "query": "Christmas ceasefire December 24-26 Russia Ukraine agreed", "by": "main", "status": "done", "finding": "Dec 11-12 2026: Dec 31-Jan 2 and Jan 6-8 agreed; Dec 24-26 only 'being considered' (Al Jazeera, IBTimes)"},
+  {"category": "news", "query": "Kremlin Peskov December 24 25 26 ceasefire decision", "by": "main", "status": "done", "finding": "No 2026 Kremlin decision on Dec 24-26 found; IBTimes: 25 Dec pause unclear; Kremlin rejected Christmas truce in Dec 2025"},
+  {"category": "news", "query": "Zelensky Christmas ceasefire December 25 Russia response December 14 2026", "by": "main", "status": "done", "finding": "Only 2025 results: Russia rejected 2025 Christmas truce"},
+  {"category": "news", "query": "prisoner exchange 1,702 Belarus December 2026 completed", "by": "main", "status": "done", "finding": "nothing relevant (2025 Belarus releases only)"},
+  {"category": "markets", "query": "Polymarket Russia Ukraine ceasefire December 2026", "by": "main", "status": "done", "finding": "Polymarket ceasefire by Dec 31 2026 ~9.5% (Nov 5 2026); no market on clash counts or a Christmas truce"},
+  {"category": "markets", "query": "Kalshi Ukraine ceasefire Christmas 2026", "by": "main", "status": "done", "finding": "No Kalshi ceasefire market; none on Christmas truce"},
+  {"category": "base_rate", "query": "Easter truce April 2026 combat clashes General Staff", "by": "main", "status": "done", "finding": "Easter 2026 truce days: 101-120 and 107 clashes; ACLED -36% events vs 3-month avg"},
+  {"category": "base_rate", "query": "Easter truce April 12 2026 combat clashes past day 91", "by": "main", "status": "done", "finding": "120 clashes past day (7,696 violations report); ACLED: frontline events -36% on Easter Sunday"},
+  {"category": "base_rate", "query": "Victory Day truce May 2025 General Staff combat engagements number", "by": "main", "status": "done", "finding": "May 2025 truce: full-day counts ~147-193, 161; truce barely reduced fighting"},
+  {"category": "base_rate", "query": "General Staff combat clashes December 25 2025 Christmas", "by": "main", "status": "done", "finding": "Dec 25 2025 (no truce): 121 full-day (115 at 22:00); Dec 24 2025: 151, Dec 23: 126"},
+  {"category": "base_rate", "query": "combat clashes November 2026 General Staff daily average front", "by": "main", "status": "done", "finding": "Nov 28 2026: 131; Nov 30 2026: 93 by 22:00; Nov 2025 avg ~200/day"},
+  {"category": "disconfirmation", "query": "Kremlin Peskov December 24 25 26 ceasefire decision", "by": "main", "status": "done", "finding": "No confirmation Russia accepted Dec 24-26; 2025 precedent is rejection -> supports keeping no-truce weight high", "tests": "the ~25% downward shift of the median for a possible Dec 24-26 truce (assumes ~35% chance the truce is agreed and observed)"}
+],
+ "adjustments": [
+  {"event": "US request for Dec 24-26 ceasefire 'being considered by both sides', Ukraine supports", "date": "2026-12-11", "effect": "35% weight on truce scenario (median ~95), lowers overall median from ~132 to ~120", "sources": [1, 2, 3]}
+ ]}
