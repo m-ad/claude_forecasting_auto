@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "boxofficemojo.com date 2026-12-25 domestic box office Christmas Day 2026", "by": "main", "status": "done", "finding": "2026-12-25 page not populated yet; BOM calendar confirms Angry Birds 3 Dec 23, Jumanji/Werwulf Dec 25; fetched 2025-12-25 page: Avatar F&A $24.1M day 7, format confirmed"},
+  {"category": "news", "query": "Dune: Part Three box office tracking opening weekend", "by": "main", "status": "done", "finding": "BoxofficePro LRF $85-100M (earlier), NRG $75M+, presales strong; question text cites BoxofficePro $100-110M on Dec 11"},
+  {"category": "news", "query": "Jumanji: Open World box office tracking Christmas", "by": "main", "status": "done", "finding": "Deadline ~$45-47M opening (Dec 3); BoxofficePro $60-70M"},
+  {"category": "markets", "query": "Kalshi Polymarket Dune Part Three opening weekend box office", "by": "main", "status": "done", "finding": "Polymarket Dune 3 opening market mirror: $110-130M 39%, $130M+ 29% (date unknown, $67.6K vol); no Kalshi market"},
+  {"category": "base_rate", "query": "Dune Part Two second Friday box office daily", "by": "main", "status": "done", "finding": "Dune 2 2nd Friday $12.3M after $82.5M opening (0.15 ratio, non-holiday)"},
+  {"category": "base_rate", "query": "Sherlock Holmes 2009 Christmas Day opening day gross Friday", "by": "main", "status": "done", "finding": "Sherlock Holmes Fri Dec 25 2009 opening day $24.6M of $62.3M weekend (39.5%); Avatar day 8 same day $23.1M after $77M opening (0.30)"},
+  {"category": "consensus", "query": "Boxoffice Pro Jumanji Open World Angry Birds Movie 3 forecast December 2026", "by": "main", "status": "done", "finding": "BoxofficePro: Jumanji $60-70M, Angry Birds 3 $25-35M, Dune $90-100M (Dec 4)"},
+  {"category": "news", "query": "Dune Part Three reviews Rotten Tomatoes CinemaScore December 2026", "by": "main", "status": "done", "finding": "RT ~76% (trilogy low), MC 65; reviews Dec 9"},
+  {"category": "news", "query": "Jumanji Open World reviews presales Fandango", "by": "main", "status": "done", "finding": "no reviews yet; unverified report test screening 'did not go well'"},
+  {"category": "base_rate", "query": "Avatar 2009 Christmas Day second Friday $23 million holiday daily box office record", "by": "main", "status": "done", "finding": "Avatar Christmas Day 2009 $23.1-23.6M on day 8"},
+  {"category": "disconfirmation", "query": "Dune Part Three tracking softening Avengers Doomsday competition", "by": "main", "status": "done", "finding": "no reported softening; Doomsday outselling Dune in presales; Dune has 3-week IMAX exclusivity", "tests": "that Dune 3's second-Friday Christmas gross beats Jumanji's opening day (Dune opens >=$90M and holds ~0.2x of opening on Christmas)"},
+  {"category": "base_rate", "query": "Jumanji Next Level 2019 Christmas Day daily gross", "by": "main", "status": "done", "finding": "Jumanji TNL day 13 Christmas Day 2019 $12.6M (#2 behind TROS $32.2M)"},
+  {"category": "base_rate", "query": "Aquaman 2018 Christmas Day second week daily gross", "by": "main", "status": "done", "finding": "Aquaman Christmas Day (day 5, Tue) $22.0M"},
+  {"category": "news", "query": "Deadline Christmas box office 2026 preview Jumanji Open World Dune second weekend", "by": "main", "status": "done", "finding": "only BoxofficePro LRFs; Werwulf $12-17M"},
+  {"category": "markets", "query": "Polymarket Jumanji Open World opening weekend box office", "by": "main", "status": "done", "finding": "no Polymarket; Manifold 73% Jumanji opens $50-100M"},
+  {"category": "disconfirmation", "query": "Jumanji Open World test screening Sony tracking concerns", "by": "main", "status": "done", "finding": "single unverified insider claim of poor test screening", "tests": "that Jumanji opens $55M+ with ~38% on Christmas Day"},
+  {"category": "base_rate", "query": "Star Wars Force Awakens Christmas Day 2015 gross day 8 $49 million", "by": "main", "status": "done", "finding": "TFA Christmas Day (Fri, day 8) $49.3M after $248M opening (0.20)"}
+],
+ "adjustments": [
+  {"event": "Dune 3 tracking raised to $100-110M (BoxofficePro Dec 11) and Polymarket centred $110M+", "date": "2026-12-11", "effect": "+8 pp Dune", "sources": [1, 3]},
+  {"event": "Jumanji tracking split $45-47M (Deadline) vs $60-70M (BoxofficePro)", "date": "2026-12-03", "effect": "-5 pp Jumanji vs naive BoxofficePro reading", "sources": [1, 2]}
+]}

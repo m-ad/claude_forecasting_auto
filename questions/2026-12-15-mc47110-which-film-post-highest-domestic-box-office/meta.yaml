@@ -1,0 +1,51 @@
+slug: 2026-12-15-mc47110-which-film-post-highest-domestic-box-office
+title: 'Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, December
+  25), excluding Avengers: Doomsday?'
+source: metaculus
+url: https://www.metaculus.com/questions/47110/
+post_id: 47110
+question_id: 47361
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T08:45:04Z'
+  closes: '2026-12-15T11:45:04Z'
+  submitted: '2026-12-15T09:13:00+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      'Dune: Part Three': 0.58
+      'Jumanji: Open World': 0.39
+      The Angry Birds Movie 3: 0.015
+      Any other film: 0.015
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.58
+  iqr:
+  - 0.48
+  - 0.67
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
