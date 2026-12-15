@@ -1,0 +1,25 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch INA series 30 observaciones 2026-11-15..2026-12-16", "by": "main", "status": "done", "finding": "Santa Fe 00:00: 5.88 (20 Nov peak) falling to 5.18 (12 Dec), then 5.19 (13 Dec), 5.22 (14 Dec)"},
+  {"category": "resolution_source", "query": "WebFetch INA reporte_diario (dated 14/12/2026)", "by": "main", "status": "done", "finding": "Santa Fe 5.22 +0.03; Corrientes 6.29 +0.10; La Paz 5.97 +0.07; text: 7 days oscillating/stable, likely re-exceed Alerta, then gradual rise with chances of approaching Evacuación"},
+  {"category": "resolution_source", "query": "INA pronóstico Santa Fe río Paraná diciembre 2026 nivel", "by": "main", "status": "done", "finding": "INA updates middle Paraná forecasts Tue (7/14 d) and Fri (4/11 d); no Dec-2026 numbers in snippets"},
+  {"category": "news", "query": "río Paraná Santa Fe altura crecida diciembre 2026", "by": "main", "status": "done", "finding": "Elonce 2 Dec: INA saw 5.40 m at Paraná city by 15 Dec, possible new rises"},
+  {"category": "consensus", "query": "RioAlert Paraná Santa Fe forecast", "by": "main", "status": "done", "finding": "nothing found beyond question text (RioAlert ~5.21, 4.65-5.77)"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Paraná river level", "by": "main", "status": "done", "finding": "no market found"},
+  {"category": "news", "query": "Corrientes río Paraná evacuación crecida diciembre 2026", "by": "main", "status": "done", "finding": "only October 2026 items (Corrientes 6.91 m mid-Oct)"},
+  {"category": "news", "query": "La Paz Entre Ríos río Paraná altura evacuación diciembre 2026", "by": "main", "status": "done", "finding": "Paraná city 5.41 on 29 Nov; no Dec La Paz readings beyond INA table"},
+  {"category": "base_rate", "query": "INA pronóstico Paraná Santa Fe error histórico predicción 14 días", "by": "main", "status": "done", "finding": "no error stats; Dec 2023 INA Santa Fe forecast publicly missed"},
+  {"category": "upcoming_events", "query": "río Paraguay Pilar Asunción altura crecida diciembre 2026", "by": "main", "status": "done", "finding": "Pilar 8.50 m on 6 Dec (yellow alert), Paraguay pulse rising"},
+  {"category": "news", "query": "río Paraná Santa Fe altura hoy diciembre 2026", "by": "scout-1", "status": "done", "finding": "Agrofy: Santa Fe 5.22 on 14/12; INA forecast issued 11/12: 15/12 5.25 (5.00-5.40), 22/12 5.32 (5.00-5.70)"},
+  {"category": "resolution_source", "query": "Paraná Santa Fe puerto altura Prefectura metros bajante crecida pronóstico INA", "by": "scout-1", "status": "done", "finding": "INA 22/12 forecasts: Corrientes 7.46 (7.10-7.90), Goya 6.28, La Paz 6.33 (5.90-6.60), Paraná 5.36"},
+  {"category": "news", "query": "Yacyretá caudal diciembre 2026 río Paraguay Asunción altura", "by": "scout-1", "status": "done", "finding": "no Yacyretá/Asunción Dec figures"},
+  {"category": "news", "query": "altura río Paraná Santa Fe pronóstico diciembre 2026", "by": "scout-2", "status": "done", "finding": "Elonce 1-2 Dec: river could rise again in December"},
+  {"category": "upcoming_events", "query": "pronóstico lluvias cuenca del Plata segunda quincena diciembre 2026 SMN", "by": "scout-2", "status": "done", "finding": "SMN seasonal: normal-to-above-normal rain; El Niño peak"},
+  {"category": "upcoming_events", "query": "previsão chuva bacia do Paraná Iguaçu dezembro 2026 CPTEC INMET", "by": "scout-2", "status": "done", "finding": "Simepar: wetter-than-average December in Paraná state"},
+  {"category": "news", "query": "río Paraná crecida Yacyretá caudal diciembre 2026", "by": "scout-2", "status": "done", "finding": "EBY 10 Dec: flows above December average, rise at Ituzaingó to alert ~13 Dec"},
+  {"category": "disconfirmation", "query": "Paraná bajante Santa Fe puerto altura hidrómetro", "by": "scout-2", "status": "done", "finding": "no 2026 falling-river evidence found", "tests": "that the upstream wave lifts Santa Fe ~25 cm above its 14 Dec level (5.22) by 25 Dec rather than staying flat as RioAlert (5.21) implies"},
+  {"category": "disconfirmation", "query": "Paraná Santa Fe superará evacuación 5,70 diciembre 2026", "by": "main", "status": "skipped", "finding": "", "tests": "that the river stays below ~5.8 m"},
+  {"category": "schedule", "query": "INA alerta reporte diario publicación", "by": "main", "status": "skipped", "finding": ""}
+],
+ "adjustments": [
+  {"event": "Upstream flood wave: Corrientes +0.10 m/day, INA forecasts Corrientes 7.46 and La Paz 6.33 on 22/12 and a gradual rise at Santa Fe toward Evacuación", "date": "2026-12-14", "effect": "+25 cm on the median vs persistence (5.22 -> ~5.47)", "sources": [1, 2, 3]}
+]}
