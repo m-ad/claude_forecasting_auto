@@ -1,0 +1,46 @@
+slug: 2026-12-15-mc47120-five-major-prairie-airports-record-least-2
+title: Will any of the five major Prairie airports record at least 2 cm of snowfall on December 25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47120/
+post_id: 47120
+question_id: 47371
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-15'
+  opened: '2026-12-15'
+  closes: '2026-12-15'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-15'
+  opened: '2026-12-15T20:03:02Z'
+  closes: '2026-12-15T23:03:02Z'
+  submitted: '2026-12-15T20:11:44+00:00'
+  submitted_forecast:
+    probability_yes: 0.22
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-15'
+  median: 0.22
+  iqr:
+  - 0.16
+  - 0.29
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-15'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
