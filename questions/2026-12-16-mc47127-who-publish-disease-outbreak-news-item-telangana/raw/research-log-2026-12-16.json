@@ -1,0 +1,23 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch who.int/emergencies/disease-outbreak-news index", "by": "main", "status": "done", "finding": "Index page rendered no items (filter error) on 2026-12-16; used API instead"},
+  {"category": "resolution_source", "query": "WebFetch who.int/api/news/diseaseoutbreaknews orderby PublicationDate desc", "by": "main", "status": "done", "finding": "Newest: DON635 GPHI 2025 report 15 Dec 2026; DON632 Ebola DRC 4 Dec; DON631 arboviral 3 Dec; nothing on Nipah/Telangana as of 2026-12-16"},
+  {"category": "resolution_source", "query": "WHO Disease Outbreak News Nipah Telangana", "by": "main", "status": "done", "finding": "No WHO DON on Telangana; only ECDC event page (10 Dec) and news"},
+  {"category": "resolution_source", "query": "WHO \"Nipah virus infection - India\" December 2026", "by": "main", "status": "done", "finding": "No December 2026 WHO item; DON593 (Jan) and DON609 (Jun) only"},
+  {"category": "news", "query": "Telangana Nipah outbreak latest news December 2026", "by": "main", "status": "done", "finding": "6 confirmed, 5 deaths (9 Dec bulletin); no new cases 10-11 Dec; HC asks state for report by 18 Dec"},
+  {"category": "news", "query": "Jagtial Nipah new cases WHO", "by": "main", "status": "done", "finding": "13 Dec bulletin: no fresh cases or deaths; no WHO statement specific to Jagtial"},
+  {"category": "news", "query": "Nipah Telangana December 15 2026", "by": "main", "status": "done", "finding": "Nothing newer than ~13 Dec found"},
+  {"category": "news", "query": "Telangana Nipah bulletin no new cases contacts released quarantine", "by": "main", "status": "done", "finding": "13 Dec: 75 samples negative, 579 contacts monitored; 21-day quarantine; outbreak waning"},
+  {"category": "news", "query": "WHO statement Telangana Nipah risk assessment", "by": "main", "status": "done", "finding": "No Telangana-specific WHO risk assessment found; 14 Dec Telangana Today piece on annual threat"},
+  {"category": "news", "query": "India notified WHO IHR Nipah Telangana", "by": "main", "status": "done", "finding": "No public confirmation of IHR notification found (likely made, not reported)"},
+  {"category": "markets", "query": "Polymarket OR Manifold WHO Nipah Telangana", "by": "main", "status": "done", "finding": "No market on this; only Manifold 'WHO declares Nipah pandemic before 2028' at 5%"},
+  {"category": "base_rate", "query": "\"Disease Outbreak News\" Nipah India 2025 West Bengal published days after confirmation", "by": "main", "status": "done", "finding": "DON593 West Bengal: notified 26 Jan 2026, DON 30 Jan (4 days)"},
+  {"category": "base_rate", "query": "WHO DON490 Nipah Kerala 2023 published October", "by": "main", "status": "done", "finding": "DON490 3 Oct 2023 for cases confirmed 12-15 Sep (~19-21 days lag)"},
+  {"category": "base_rate", "query": "Nipah Kerala 2024 WHO Disease Outbreak News Malappuram", "by": "main", "status": "done", "finding": "No DON found for July 2024 or Sept 2024 Malappuram single-case events; 2025 cases bundled into DON577 (Aug 2025)"},
+  {"category": "base_rate", "query": "WHO Disease Outbreak News December 2026", "by": "main", "status": "done", "finding": "UKHSA outbreaks-under-monitoring wk 48-49; no Nipah DON"},
+  {"category": "disconfirmation", "query": "WHO Disease Outbreak News published late December Christmas 2025 items", "by": "main", "status": "done", "finding": "Late Dec 2025 had only one DON (MERS 24 Dec) after 10 Dec - holiday slowdown confirmed, does not overturn the low-throughput assumption", "tests": "assumption that WHO DON output slows over 17-26 Dec so a delayed DON likely slips past 26 Dec"}
+],
+ "adjustments": [
+  {"event": "No DON published 14 days after 2 Dec confirmation (API checked 16 Dec)", "date": "2026-12-16", "effect": "-25 pp from ~65% unconditional DON-ever rate", "sources": [1, 2]},
+  {"event": "Outbreak contained, no new cases since ~9 Dec", "date": "2026-12-13", "effect": "-5 pp", "sources": [4, 5]},
+  {"event": "Late-December holiday slowdown of DON output", "date": "2025-12-24", "effect": "-5 pp", "sources": [8]}
+ ]}
