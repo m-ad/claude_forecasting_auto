@@ -1,6 +1,6 @@
 # Question index
 
-_Regenerated 2026-12-15 by `scripts/status.py --index`._
+_Regenerated 2026-12-16 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
@@ -305,3 +305,4 @@ _Regenerated 2026-12-15 by `scripts/status.py --index`._
 | [Will Yemen's internationally recognised government military claim 60 or more air strikes against Houthi targets in a single statement on 24 or 25 December 2026?](questions/2026-12-15-mc47119-yemen-s-internationally-recognised-government-military-claim/forecast.md) | binary | 12.0% [7.0%, 19.0%] | 1 | — | 2026-12-26 | — | closed |
 | [Will any of the five major Prairie airports record at least 2 cm of snowfall on December 25, 2026?](questions/2026-12-15-mc47120-five-major-prairie-airports-record-least-2/forecast.md) | binary | 22.0% [16.0%, 29.0%] | 1 | — | 2026-12-26 | — | closed |
 | [How many distinct organizations will be represented among the top 5 models in OpenRouter's daily token rankings for December 25, 2026?](questions/2026-12-15-mc47121-how-many-distinct-organizations-represented-among-top/forecast.md) | discrete | 4 [3.75, 4.4] | 1 | — | 2026-12-26 | — | open |
+| [Will Liverpool be in the top three of the Premier League table at the end of 26 December 2026?](questions/2026-12-16-mc47123-liverpool-top-three-premier-league-table-end/forecast.md) | binary | 26.0% [19.0%, 33.0%] | 1 | — | 2026-12-26 | — | open |
