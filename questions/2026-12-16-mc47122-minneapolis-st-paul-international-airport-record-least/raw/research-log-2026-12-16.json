@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "NWS Twin Cities CLI MSP latest snowfall December 2026 (WebFetch of CLI product)", "by": "main", "status": "done", "finding": "CLI for Dec 15 2026: snowfall 0.0, month-to-date 1.2, season 1.2, depth T"},
+  {"category": "news", "query": "Twin Cities white Christmas forecast 2026", "by": "main", "status": "done", "finding": "Fox9 Nov 13: Super El Nino makes brown Christmas more likely; DNR 71% white-Christmas base rate (snow depth, not snowfall)"},
+  {"category": "news", "query": "Minneapolis snow forecast Christmas Eve 2026", "by": "main", "status": "done", "finding": "nothing 2026-specific"},
+  {"category": "markets", "query": "Kalshi Minneapolis snow December 2026", "by": "main", "status": "done", "finding": "Kalshi Christmas page: KMSP ~45% any snow (trace counts) on Dec 25 only; snapshot date unknown; page fetch 429"},
+  {"category": "base_rate", "query": "Twin Cities white Christmas history measurable snow Christmas Day frequency", "by": "main", "status": "done", "finding": "71% white Christmas (depth >=1in); heavy snow on 24/25 rare (2009, 2007)"},
+  {"category": "disconfirmation", "query": "CPC 8-14 day outlook December 2026 Upper Midwest precipitation Christmas week pattern change", "by": "main", "status": "done", "finding": "search stale; fetched CPC text Dec 15: MN 6-10 day (Dec 21-25) temp A, precip A; 8-14 day temp A precip N", "tests": "assumption that the persistent mild El Nino pattern keeps Dec 24-25 snow odds below climatology"},
+  {"category": "news", "query": "MPR Updraft December 15 2026 snow Twin Cities forecast", "by": "main", "status": "done", "finding": "MPR Dec 13: first measurable snow 1.2in Dec 12; cold midweek, light snow Wed-Thu, warm-up following weekend"},
+  {"category": "upcoming_events", "query": "Minnesota weather Christmas week storm snow forecast models December 2026", "by": "main", "status": "done", "finding": "nothing 2026; NWS AFD Dec 15 fetched: next week low confidence, 3 scenarios incl. powerful low across MN (rain, dry slot, wrap-around snow)"},
+  {"category": "base_rate", "query": "Minneapolis measurable snowfall Christmas Eve Christmas Day how often years list MSP", "by": "main", "status": "done", "finding": "no year-by-year count found; record Christmas Eve 5.2in 2009"},
+  {"category": "news", "query": "\"white Christmas\" Twin Cities 2026 snow on ground December 12 snow melt warm-up", "by": "main", "status": "done", "finding": "KTTC Dec 8: Rochester white Christmas ~30%; Euro/GFS little snow before Christmas"},
+  {"category": "markets", "query": "Kalshi will it snow on Christmas Minneapolis KXSNOWXMAS", "by": "main", "status": "done", "finding": "confirms KMSP 45%, trace counts, Dec 25 only"},
+  {"category": "markets", "query": "Polymarket white Christmas 2026 snow market", "by": "main", "status": "done", "finding": "no Polymarket MSP market; Robinhood lower numbers for other cities"},
+  {"category": "base_rate", "query": "El Nino December snowfall Twin Cities strong El Nino winters Christmas snow 2015 1997 1982", "by": "main", "status": "done", "finding": "DNR: El Nino winters ~24% less snow at MSP; strong El Nino mostly below normal"},
+  {"category": "base_rate", "query": "Twin Cities number of days with measurable snowfall December average", "by": "main", "status": "done", "finding": "DNR: 7.9 December days with >=0.1in (1891-2011) -> ~25% per day"},
+  {"category": "disconfirmation", "query": "Christmas storm 2026 Midwest models powerful low December 23 24 snow Minnesota", "by": "main", "status": "done", "finding": "nothing for 2026", "tests": "assumption that warmth means any Dec 24-25 storm falls as rain at MSP"},
+  {"category": "upcoming_events", "query": "Minneapolis forecast December 21-25 2026 rain or snow warm-up storm", "by": "main", "status": "done", "finding": "nothing 2026-specific"}
+],
+ "adjustments": [
+  {"event": "Strong El Nino / record-warm pattern; CPC Dec 15 favours above-normal temperatures Dec 21-29 for MN", "date": "2026-12-15", "effect": "-6 pp", "sources": [3, 4, 6]},
+  {"event": "CPC 6-10 day above-normal precipitation and NWS AFD active storm scenarios for next week (wrap-around snow possible)", "date": "2026-12-15", "effect": "+2 pp", "sources": [2, 3]}
+]}
