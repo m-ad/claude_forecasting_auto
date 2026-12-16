@@ -1,0 +1,47 @@
+slug: 2026-12-16-mc47122-minneapolis-st-paul-international-airport-record-least
+title: Will Minneapolis–St. Paul International Airport record at least 0.1 inch of snowfall on December
+  24 or December 25, 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47122/
+post_id: 47122
+question_id: 47373
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-16'
+  opened: '2026-12-15'
+  closes: '2026-12-16'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-16'
+  opened: '2026-12-15T23:18:42Z'
+  closes: '2026-12-16T02:18:42Z'
+  submitted: '2026-12-16T00:12:36+00:00'
+  submitted_forecast:
+    probability_yes: 0.34
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-16'
+  median: 0.34
+  iqr:
+  - 0.26
+  - 0.42
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-16'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
