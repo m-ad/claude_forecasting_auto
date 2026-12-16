@@ -1,0 +1,22 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch docs.grok.com/developers/models (docs.x.ai 301-redirects there)", "by": "main", "status": "done", "finding": "2026-12-16: text models top out at grok-4.7; 'Which model should I choose?' Code -> Grok 4.7; no grok-4.8"},
+  {"category": "resolution_source", "query": "\"grok-4.8\" API xAI docs", "by": "main", "status": "done", "finding": "no grok-4.8 model ID in docs as of early/mid Dec (third-party checks)"},
+  {"category": "resolution_source", "query": "xAI docs models page \"flagship\" grok", "by": "main", "status": "done", "finding": "models page describes Grok 4.7 as flagship for code and general use"},
+  {"category": "news", "query": "Grok 4.8 release", "by": "main", "status": "done", "finding": "unreleased as of Dec 3-10; Dec 9 teaser date passed"},
+  {"category": "news", "query": "Grok 4.8 Musk December 2026", "by": "main", "status": "done", "finding": "limited beta only; Nov 17 'week or two' window expired ~Dec 1"},
+  {"category": "news", "query": "xAI Grok new model launch this week", "by": "main", "status": "done", "finding": "no launch found; release notes last model launch Grok 4.7 Sep 21; Dec entry is only 'Ramp limits'"},
+  {"category": "news", "query": "Grok 4.8 delayed Musk post December 14 OR December 15 OR December 16", "by": "main", "status": "done", "finding": "Dec 14 Musk: unreleased 1.7T model beats the 2.5T (Grok 4.8); 1.8T looped coming; no dates"},
+  {"category": "news", "query": "SpaceXSI Grok release December 2026", "by": "main", "status": "done", "finding": "EU filing (FourWeekMBA) lists 'Grok 1.6T' placed on EU market Dec 11; not on docs page as of Dec 14"},
+  {"category": "news", "query": "Musk \"1.7T\" Grok release", "by": "main", "status": "done", "finding": "no release date for 1.7T/1.8T"},
+  {"category": "news", "query": "Grok 4.8 rollout Grok app users available now", "by": "main", "status": "done", "finding": "as of Dec 7 limited trial with Grok Bot users only"},
+  {"category": "markets", "query": "Polymarket Grok 4.8 released by", "by": "main", "status": "done", "finding": "Decrypt/Polymarket mirror 'Next Grok (4.8+) released by': Dec 22 14%, Dec 31 30%, Jan 15 49%"},
+  {"category": "markets", "query": "Kalshi Grok 4.8 release date odds", "by": "main", "status": "done", "finding": "no Kalshi 4.8 market; 'released on' market: No release by Dec 31 70%; Kalshi Grok 5 before Jan 1 ~8%"},
+  {"category": "markets", "query": "Manifold Grok 4.8 release date market", "by": "main", "status": "done", "finding": "Manifold snapshots undated/stale (85% before Dec 2026 — already wrong); discounted"},
+  {"category": "base_rate", "query": "AI model launches late December holiday history xAI Grok 3 December", "by": "main", "status": "done", "finding": "Grok 3 promised end-2024, slipped to Feb 18 2025; xAI routinely misses Musk dates"},
+  {"category": "base_rate", "query": "Grok 4.9 Musk", "by": "main", "status": "done", "finding": "4.9 'probably Astra/Fable class', no date"},
+  {"category": "disconfirmation", "query": "grok-4.8 model id spotted API leak December", "by": "main", "status": "done", "finding": "no confirmed grok-4.8 ID leak; only Musk posts", "tests": "assumption that no new flagship text model reaches the docs page by Dec 26 (status quo Grok 4.7 ~80%)"}
+],
+ "adjustments": [
+  {"event": "Market pricing of a Grok 4.8+ public release by Dec 22 (14%) / Dec 31 (30%)", "date": "2026-12-16", "effect": "Grok 4.7 from ~90% status-quo prior to ~80%; 4.8+ options to ~20% total", "sources": [3, 4]},
+  {"event": "Musk Dec 14 post: unreleased 1.7T model beats 2.5T Grok 4.8; EU filing names 'Grok 1.6T'", "date": "2026-12-14", "effect": "shift ~3 pp of the change mass from 'Grok 4.8' to 4.9/other naming", "sources": [5, 6]}
+]}

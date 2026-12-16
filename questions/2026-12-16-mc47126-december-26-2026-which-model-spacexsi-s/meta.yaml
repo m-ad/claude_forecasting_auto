@@ -1,0 +1,52 @@
+slug: 2026-12-16-mc47126-december-26-2026-which-model-spacexsi-s
+title: On December 26, 2026, which model will SpaceXSI's (formerly xAI) developer docs list as its flagship
+  model?
+source: metaculus
+url: https://www.metaculus.com/questions/47126/
+post_id: 47126
+question_id: 47377
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-16'
+  opened: '2026-12-16'
+  closes: '2026-12-16'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-16'
+  opened: '2026-12-16T16:19:53Z'
+  closes: '2026-12-16T19:19:53Z'
+  submitted: '2026-12-16T17:12:13+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Grok 4.7 (any variant): 0.8
+      A Grok 4.8 model (any variant): 0.12
+      A Grok 4.9 model (any variant): 0.03
+      Grok 5 (any variant): 0.01
+      Any other outcome, including a different Grok model not listed above: 0.04
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-16'
+  median: 0.8
+  iqr:
+  - 0.72
+  - 0.86
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-16'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
