@@ -1,0 +1,30 @@
+{"searches": [
+  {"category": "resolution_source", "query": "WebFetch claude.com/changelog page 1 and rss.xml", "by": "scout-1", "status": "done", "finding": "Dec 10-15 2026: entries every day incl. Sat Dec 12 (weekly recap) and Sun Dec 13; RSS holds 42 items Dec 9-15"},
+  {"category": "resolution_source", "query": "WebFetch claude.com/changelog?page=2..6, 8", "by": "scout-1", "status": "done", "finding": "Nov 5-Dec 15 per-date counts: no entries Nov 25-29 (Thanksgiving week), none Nov 11 (Veterans Day); weekends empty except Dec 12-13"},
+  {"category": "other", "query": "claude.com changelog Dec 2025 OR Nov 2026 Claude release notes", "by": "scout-1", "status": "done", "finding": "nothing usable for Dec 2025"},
+  {"category": "resolution_source", "query": "WebFetch claude.com/changelog and ?page=8", "by": "scout-2", "status": "done", "finding": "Dec 15: 7, Dec 14: 6, Dec 13: 1, Dec 12: 1; page 8 = Oct 20-28 2026"},
+  {"category": "news", "query": "Anthropic Claude holiday December 25 2025 announcement usage limits promotion", "by": "scout-2", "status": "done", "finding": "2x usage promo Dec 25-31 2025 (Help Center article)"},
+  {"category": "news", "query": "Anthropic new Claude model release late December 2026 expected", "by": "scout-2", "status": "done", "finding": "no reliable report of a late-Dec 2026 launch"},
+  {"category": "base_rate", "query": "Claude Code changelog 2.0.76 December 24 2025 release", "by": "scout-2", "status": "done", "finding": "last Claude Code release v2.0.76 Dec 22 2025; none Dec 24-25 2025"},
+  {"category": "news", "query": "Anthropic Claude holiday 2026 usage promotion December announcement", "by": "scout-2", "status": "done", "finding": "no 2026 holiday promo announced as of Dec 2"},
+  {"category": "news", "query": "Anthropic Claude announcement December 2026", "by": "main", "status": "done", "finding": "async tools Dec 9, Claude Duet GA Dec 10, usage-policy change Dec 8 (secondary)"},
+  {"category": "markets", "query": "Polymarket Anthropic new model release December 2026", "by": "main", "status": "done", "finding": "FourWeekMBA 13 Dec: Polymarket 52% new Opus by Dec 25, 57% by Dec 31"},
+  {"category": "base_rate", "query": "Anthropic Claude holiday release December 24 2025", "by": "main", "status": "done", "finding": "no Claude launch dated Dec 24 2025; holiday promo started Dec 25 2025"},
+  {"category": "other", "query": "WebFetch fourweekmba Opus 5.6 by Christmas", "by": "main", "status": "skipped", "finding": "403"},
+  {"category": "resolution_source", "query": "\"claude.com/changelog\" Claude changelog new entries", "by": "main", "status": "done", "finding": "nothing new; other release-note feeds"},
+  {"category": "base_rate", "query": "Anthropic shipping over holidays Christmas week Claude Code release December 2025", "by": "main", "status": "done", "finding": "Claude Code releases ran to Dec 22 2025, then pause"},
+  {"category": "disconfirmation", "query": "Anthropic holiday usage limits doubled announced December 24 OR December 25 2025 Claude", "by": "main", "status": "done", "finding": "2025 promo ran Dec 25 00:00 UTC-Dec 31; announced on/just before Dec 24-25 -> a repeat could produce an in-window entry", "tests": "assumption that the changelog is empty on holidays (as at Thanksgiving) so nothing is dated Dec 24-25"},
+  {"category": "disconfirmation", "query": "Claude holiday promotion December 2026", "by": "main", "status": "done", "finding": "only Claude Duet credit Nov 23-Dec 31 2026; no 2026 holiday usage promo found", "tests": "assumption that the changelog is empty on holidays"},
+  {"category": "news", "query": "Opus 5.6 release rumor December 2026", "by": "main", "status": "done", "finding": "unconfirmed rumors; no announcement as of Dec 8"},
+  {"category": "news", "query": "Anthropic news this week December 14 2026", "by": "main", "status": "done", "finding": "nothing dated"},
+  {"category": "base_rate", "query": "Claude Thanksgiving 2026 changelog November 26 Anthropic launch", "by": "main", "status": "done", "finding": "no Nov 26 entry in Claude app or API release notes"},
+  {"category": "other", "query": "claude.com changelog launched Anthropic unified changelog", "by": "main", "status": "done", "finding": "AlphaSignal: unified changelog with filters + RSS; no launch date"},
+  {"category": "base_rate", "query": "Anthropic company holiday shutdown week December winter break employees", "by": "main", "status": "done", "finding": "S-1: spend fell ~20% over holiday weeks (customer code freezes); no official shutdown policy"},
+  {"category": "markets", "query": "Kalshi Anthropic Claude model release before January 2027", "by": "main", "status": "done", "finding": "stale/conflicting snapshots; Opus 6 before Jan 1 ~19%"},
+  {"category": "base_rate", "query": "Claude Code release December 24 2025 OR December 25 2025 changelog version", "by": "main", "status": "done", "finding": "none; v2.0.76 Dec 22 2025"},
+  {"category": "base_rate", "query": "support.claude.com release notes December 2025 entries Claude apps", "by": "main", "status": "done", "finding": "no Dec 2025 app notes surfaced; Chrome notes Dec 18 2025"}
+],
+ "adjustments": [
+  {"event": "Changelog had zero entries Nov 25-29 2026 (Thanksgiving) and on Nov 11 (Veterans Day) while nearly every ordinary weekday has entries", "date": "2026-11-29", "effect": "-25 pp (from ~40% cadence prior to ~15%)", "sources": [1]},
+  {"event": "2025 holiday usage promotion started Dec 25 2025; a 2026 repeat or a model launch could add an in-window entry", "date": "2025-12-25", "effect": "+3 pp", "sources": [3, 4]}
+]}
