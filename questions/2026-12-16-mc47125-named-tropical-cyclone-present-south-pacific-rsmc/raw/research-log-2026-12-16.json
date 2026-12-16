@@ -1,0 +1,28 @@
+{"searches": [
+  {"category": "resolution_source", "query": "RSMC Nadi 5-day TC outlook PDF 16 Dec 2026 (pdf_text.py on met.gov.fj/documents/28281/16th.pdf)", "by": "main", "status": "done", "finding": "0400 UTC 16 Dec: Yani Cat 2 986 hPa, to weaken to TD by Fri 18 Dec; third low near 9S 151W: VERY LOW 17-19, LOW 20, MODERATE 21 Dec; TD02F and other VERY LOW"},
+  {"category": "resolution_source", "query": "fetch met.gov.fj/warnings", "by": "main", "status": "done", "finding": "TD summary 15 Dec 22:46 UTC: Yani Cat 2 980 hPa 11.7S 165.5W; TD02F very low; no other system (older than the 04Z outlook)"},
+  {"category": "resolution_source", "query": "fetch met.gov.fj/warnings and Wikipedia 2026-27 South Pacific cyclone season", "by": "scout-1", "status": "done", "finding": "Advisory 06:46 UTC 16 Dec: Yani 55 kt weakening, 35 kt by +24 h; Wikipedia: 3 named (Wati, Xavier, Yani)"},
+  {"category": "news", "query": "Tropical Cyclone Yani", "by": "main", "status": "done", "finding": "Yani Cat 3 965 hPa 13 Dec near Northern Cooks; warnings Pukapuka/Nassau"},
+  {"category": "news", "query": "tropical depression 04F Fiji December 2026", "by": "main", "status": "done", "finding": "no 04F found for Dec 2026"},
+  {"category": "news", "query": "cyclone Yani Pukapuka weakening December 2026", "by": "main", "status": "done", "finding": "Yani expected to weaken from Wed 16 Dec as shear rises"},
+  {"category": "news", "query": "Yani cyclone Cook Islands Rarotonga Palmerston warning", "by": "main", "status": "done", "finding": "warnings only for northern atolls; nothing new"},
+  {"category": "news", "query": "Tropical Cyclone Yani Fiji Met Service December 2026", "by": "scout-1", "status": "done", "finding": "Yani formed from 03F ~12 Dec, peak Cat 3"},
+  {"category": "news", "query": "2026-27 South Pacific cyclone season Yani", "by": "main", "status": "done", "finding": "zoom.earth 06Z 16 Dec: 100 km/h, 678 km ENE of Pago Pago, drifting"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold South Pacific cyclone December 2026", "by": "main", "status": "done", "finding": "none found (only N. hemisphere Kalshi markets)"},
+  {"category": "base_rate", "query": "South Pacific named tropical cyclones late December history Christmas cyclone", "by": "main", "status": "done", "finding": "late-Dec systems exist (Zoe 2002, Freda 2012, Yasa mid-Dec 2020); question text: TC on map ~20-30% of Dec days"},
+  {"category": "base_rate", "query": "El Nino December South Pacific tropical cyclone activity eastward shift frequency", "by": "main", "status": "done", "finding": "El Nino shifts genesis east of 165E/Date Line; ESNZ elevated risk east of Date Line"},
+  {"category": "upcoming_events", "query": "MJO forecast late December 2026 phase", "by": "main", "status": "done", "finding": "nothing current found directly"},
+  {"category": "consensus", "query": "NOAA CPC global tropics hazards outlook week 2 South Pacific tropical cyclone formation December 2026", "by": "main", "status": "done", "finding": "no 2026 archive found; scout read live page"},
+  {"category": "consensus", "query": "fetch CPC Global Tropics Hazards Outlook page", "by": "scout-2", "status": "done", "finding": "15 Dec update, valid 23 Dec-5 Jan: 'Additional South Pacific development is also possible, with formations potentially occurring unusually far to the east'; MJO weakening"},
+  {"category": "news", "query": "South Pacific tropical cyclone outlook December 2026 Fiji Meteorological Service", "by": "scout-2", "status": "done", "finding": "FMS seasonal 11-15 TCs"},
+  {"category": "upcoming_events", "query": "Madden-Julian Oscillation forecast December 2026 Bureau of Meteorology weekly tropical climate note", "by": "scout-2", "status": "done", "finding": "MJO weakening, mostly incoherent weeks 2-3"},
+  {"category": "news", "query": "tropical cyclone Fiji Vanuatu Tonga Samoa tropical disturbance this week RSMC Nadi", "by": "scout-2", "status": "done", "finding": "nothing new"},
+  {"category": "other", "query": "JTWC 02P Yani 04F South Pacific storm2k", "by": "scout-1", "status": "done", "finding": "storm2k hits are 2006 Yani; irrelevant"},
+  {"category": "news", "query": "Vanuatu Solomon Islands tropical low forecast Christmas 2026 cyclone", "by": "main", "status": "done", "finding": "nothing current for western basin"},
+  {"category": "news", "query": "Fiji Meteorological Service tropical disturbance outlook 16 December 2026", "by": "main", "status": "done", "finding": "only 2025 items"},
+  {"category": "disconfirmation", "query": "Météo-France Polynésie dépression tropicale décembre 2026", "by": "main", "status": "done", "finding": "no bulletin on a new low near 9S 151W found; seasonal outlook: very high risk in Society/Tuamotu", "tests": "assumption that the low near 9S 151W (MODERATE by 21 Dec) has a real ~40% chance of becoming a named TC that persists into 24-26 Dec"}
+],
+ "adjustments": [
+  {"event": "RSMC Nadi 16 Dec 5-day outlook rates the low near 9S 151W MODERATE for TC formation by 21 Dec", "date": "2026-12-16", "effect": "+15 pp", "sources": [1]},
+  {"event": "Yani forecast to weaken to tropical depression by 18 Dec (will not persist into window)", "date": "2026-12-16", "effect": "-3 pp", "sources": [1, 2]}
+]}
