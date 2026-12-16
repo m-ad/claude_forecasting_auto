@@ -1,0 +1,47 @@
+slug: 2026-12-16-mc47125-named-tropical-cyclone-present-south-pacific-rsmc
+title: Will a named tropical cyclone be present in the South Pacific (RSMC Nadi area of responsibility)
+  at any point between 24 and 26 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47125/
+post_id: 47125
+question_id: 47376
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-16'
+  opened: '2026-12-16'
+  closes: '2026-12-16'
+  resolves: '2026-12-26'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-16'
+  opened: '2026-12-16T07:21:13Z'
+  closes: '2026-12-16T10:21:13Z'
+  submitted: '2026-12-16T08:04:05+00:00'
+  submitted_forecast:
+    probability_yes: 0.38
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-16'
+  median: 0.38
+  iqr:
+  - 0.28
+  - 0.48
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-16'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
