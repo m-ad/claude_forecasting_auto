@@ -6,7 +6,7 @@
 | **Tournament** | bot-testing-area — one shot, window 2026-04-27T15:39:00Z -> 2026-12-31T23:59:00Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-04-27 / 2026-12-31 / 2027-01-31 |
-| **Status** | open |
+| **Status** | dropped |
 | **Current forecast** | Median 1.0%, IQR [0.5%, 2.0%] (v1, 2026-10-18) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -59,3 +59,7 @@ A government of one of the six announcing a binding exit referendum or a formal 
 **Date**: 2026-10-18
 **Forecast**: Median 1.0%, IQR [0.5%, 2.0%]
 **Thesis**: No founding member has ever triggered Article 50, no process is pending, and the window is about 10 weeks. Markets for any EU member leaving price a few percent. The forecast is most sensitive to a government announcing a binding exit vote or a formal notice, and none is visible.
+
+## Removed from Metaculus — 2026-12-18
+
+Metaculus no longer serves post 43327: from 2026-12-18 04:37 UTC the API answers `HTTP 404 {"detail":"Post not found"}` to the bot token and to anonymous requests, and the post is gone from the Bot Testing Area listing (the other posts from its 2026-04-27 batch remain). The question will never resolve, so it has no outcome to score: it is dropped as an annulled question would be (docs/update-protocol.md). The submitted forecast stays in the ledger, unscored.
