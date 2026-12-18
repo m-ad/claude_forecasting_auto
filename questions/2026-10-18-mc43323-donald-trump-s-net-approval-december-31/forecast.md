@@ -6,7 +6,7 @@
 | **Tournament** | bot-testing-area — one shot, window 2026-04-27T15:03:00Z -> 2026-12-31T00:00:00Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-04-27 / 2026-12-31 / 2027-01-01 |
-| **Status** | open |
+| **Status** | dropped |
 | **Current forecast** | Median -22, IQR [-24.6, -19.4] (v1, 2026-10-18) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -61,3 +61,7 @@ A sustained move of the Silver Bulletin average away from -22 before year end (a
 **Date**: 2026-10-18
 **Forecast**: Median -22.0%, IQR [-24.6%, -19.4%]
 **Thesis**: Status-quo anchor on the Silver Bulletin net approval of -22.3 (16 Oct 2026), near a record low, with a ~4-point SD over 75 days for midterm and other shocks. Most sensitive to the level of the average in mid-December.
+
+## Removed from Metaculus — 2026-12-18
+
+Metaculus no longer serves post 43323: from 2026-12-18 04:37 UTC the API answers `HTTP 404 {"detail":"Post not found"}` to the bot token and to anonymous requests, and the post is gone from the Bot Testing Area listing (the other posts from its 2026-04-27 batch remain). The question will never resolve, so it has no outcome to score: it is dropped as an annulled question would be (docs/update-protocol.md). The submitted forecast stays in the ledger, unscored.

@@ -6,7 +6,7 @@
 | **Tournament** | bot-testing-area — one shot, window 2026-04-27T14:56:00Z -> 2027-01-01T00:00:00Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-04-27 / 2027-01-01 / 2027-01-01 |
-| **Status** | open |
+| **Status** | dropped |
 | **Current forecast** | Median 4.4, IQR [3.4, 5.6] (v1, 2026-10-18) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -62,3 +62,7 @@ Twelve officials remain. Prediction markets (Kalshi/Polymarket average, 18 Oct, 
 **Date**: 2026-10-18
 **Forecast**: Median 4.4 officials, IQR [3.4, 5.6]
 **Thesis**: Noem, Bondi and Gabbard have already left (3 certain on a literal reading), and markets imply about 1.6 more exits among the remaining 12 before 2027, with a right tail from a possible post-midterm shakeup. The forecast is most sensitive to whether pre-opening departures count.
+
+## Removed from Metaculus — 2026-12-18
+
+Metaculus no longer serves post 43321: from 2026-12-18 04:37 UTC the API answers `HTTP 404 {"detail":"Post not found"}` to the bot token and to anonymous requests, and the post is gone from the Bot Testing Area listing (the other posts from its 2026-04-27 batch remain). The question will never resolve, so it has no outcome to score: it is dropped as an annulled question would be (docs/update-protocol.md). The submitted forecast stays in the ledger, unscored.
