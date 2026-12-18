@@ -1,13 +1,13 @@
 # Question index
 
-_Regenerated 2026-12-17 by `scripts/status.py --index`._
+_Regenerated 2026-12-18 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
-| [How many of these 15 top US executive branch officials will be out before 2027?](questions/2026-10-18-mc43321-how-many-these-15-top-us-executive/forecast.md) | discrete | 4.4 [3.4, 5.6] | 1 | — | 2027-01-01 | — | open |
-| [What will be Donald Trump's net approval on December 31, 2026?](questions/2026-10-18-mc43323-donald-trump-s-net-approval-december-31/forecast.md) | numeric | -22 [-24.6, -19.4] | 1 | — | 2027-01-01 | — | open |
+| [How many of these 15 top US executive branch officials will be out before 2027?](questions/2026-10-18-mc43321-how-many-these-15-top-us-executive/forecast.md) | discrete | 4.4 [3.4, 5.6] | 1 | — | 2027-01-01 | — | dropped |
+| [What will be Donald Trump's net approval on December 31, 2026?](questions/2026-10-18-mc43323-donald-trump-s-net-approval-december-31/forecast.md) | numeric | -22 [-24.6, -19.4] | 1 | — | 2027-01-01 | — | dropped |
 | [Which party will hold the most seats in the US House of Representatives after the 2026 elections?](questions/2026-10-18-mc43326-which-party-hold-most-seats-us-house/forecast.md) | multiple_choice | 0.9 [0.86, 0.93] | 1 | — | 2026-11-05 | — | closed |
-| [Will any of Belgium, France, Italy, Luxembourg, Netherlands, and/or Germany leave the EU before 2027?](questions/2026-10-18-mc43327-belgium-france-italy-luxembourg-netherlands-germany-leave/forecast.md) | binary | 1.0% [0.5%, 2.0%] | 1 | — | 2027-01-31 | — | open |
+| [Will any of Belgium, France, Italy, Luxembourg, Netherlands, and/or Germany leave the EU before 2027?](questions/2026-10-18-mc43327-belgium-france-italy-luxembourg-netherlands-germany-leave/forecast.md) | binary | 1.0% [0.5%, 2.0%] | 1 | — | 2027-01-31 | — | dropped |
 | [Will the 2026 World Series require a Game 6?](questions/2026-10-19-mc46123-2026-world-series-require-game-6/forecast.md) | binary | 57.0% [53.0%, 61.0%] | 1 | — | 2026-10-31 | — | resolved |
 | [What annualized real GDP growth will the BEA report in its advance estimate for Q3 2026, released October 29, 2026?](questions/2026-10-19-mc46124-annualized-real-gdp-growth-bea-report-its/forecast.md) | discrete | 3.3 [2.7, 3.85] | 1 | — | 2026-10-29 | — | resolved |
 | [At its October 30, 2026 meeting, will the FDA Dermatologic and Ophthalmic Drugs Advisory Committee vote in favor of SYD-101 (atropine 0.01%) for pediatric progressive myopia?](questions/2026-10-19-mc46125-its-october-30-2026-meeting-fda-dermatologic/forecast.md) | binary | 62.0% [50.0%, 72.0%] | 1 | — | 2026-10-30 | — | dropped |
