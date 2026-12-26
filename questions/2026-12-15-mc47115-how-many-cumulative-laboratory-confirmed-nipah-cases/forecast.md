@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T11:26:54Z -> 2026-12-15T14:26:54Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 7.3, IQR [6.89, 8.19] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -67,3 +67,7 @@ I put P(stays at 7) ≈ 62%, P(8) ≈ 18%, P(9) ≈ 9%, P(10) ≈ 5%, P(11–12)
 **Date**: 2026-12-15
 **Forecast**: Median 7.3 cases, IQR [6.89, 8.19] (≈62% on exactly 7)
 **Thesis**: The 12 Dec state bulletin already raised the count to 7, a quarantined Karimnagar contact, and 13 Dec brought no new cases. Indian Nipah clusters usually stop within one incubation period once contacts are isolated, so 7 is the modal outcome. The tail for 8+ rests on about 580 quarantined contacts still inside the incubation window, since person-to-person spread has already happened once.
+
+## Resolution — 2026-12-26
+
+Resolved **7.0** (synced from the Metaculus API). The bot's forecast was 7.3 [6.89, 8.19]. Official spot peer score: +14.38.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T00:48:59Z -> 2026-12-15T03:48:59Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 1.9, IQR [1.35, 2.6] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -75,3 +75,7 @@ The ratio runs 0.34–0.42 when no big Hindi film opens on Day 7. With Part Two'
 **Date**: 2026-12-15
 **Forecast**: Median 1.9 ₹ cr, IQR [1.35 ₹ cr, 2.6 ₹ cr]
 **Thesis**: Hollywood films in India usually take 0.34–0.42 of their Day-1 net on their first Thursday. Dune: Part Three's Sacnilk pre-sales point to a Day 1 of about ₹6.5 cr net, roughly 2.4× Part Two. King's opening on 24 Dec, together with the Avengers: Doomsday holdover, should cut that ratio to about 0.29, partly offset by Dune's retained IMAX shows. The forecast is most sensitive to the actual Day-1 figure and to how many non-IMAX shows Dune keeps on King's opening day.
+
+## Resolution — 2026-12-26
+
+Resolved **1.87** (synced from the Metaculus API). The bot's forecast was 1.9 [1.35, 2.6]. Official spot peer score: +12.59.

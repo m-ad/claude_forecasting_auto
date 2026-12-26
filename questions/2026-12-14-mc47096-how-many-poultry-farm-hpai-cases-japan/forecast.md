@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T20:37:24Z -> 2026-12-14T23:37:24Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 9.6, IQR [8.4, 11] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -73,3 +73,7 @@ The median increase is about +3, and the spread runs from +1 to +8. This season 
 **Date**: 2026-12-14
 **Forecast**: Median 9.6 cases, IQR [8.4 cases, 11.0 cases]
 **Thesis**: As of 14 Dec there are 7 cases and 11 days remain. In recent seasons MAFF announced about +3 farm cases over 15–25 Dec (+4 in 2025–26; the range is +1 to +8) [5][6][8]. Widespread wild-bird positives argue for more cases, and the 9-day lull since 5 Dec argues for fewer. The forecast is most sensitive to whether a local cluster starts before Christmas.
+
+## Resolution — 2026-12-26
+
+Resolved **7.0** (synced from the Metaculus API). The bot's forecast was 9.6 [8.4, 11]. Official spot peer score: +5.22.

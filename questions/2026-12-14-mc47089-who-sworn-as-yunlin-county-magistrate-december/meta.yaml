@@ -12,7 +12,7 @@ dates:
   opened: '2026-12-14'
   closes: '2026-12-14'
   resolves: '2026-12-26'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -27,7 +27,7 @@ tournament:
       Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate): 0.01
       No one is sworn in as Yunlin County magistrate on December 25, 2026: 0.025
   comment_posted: true
-  official_score: null
+  official_score: 11.824614751603363
   missed_window: false
 current:
   version: 1
@@ -45,6 +45,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: Liu Chien-kuo (劉建國)
+  date: '2026-12-26'
+  source: 'Metaculus API: question 47340 resolution'

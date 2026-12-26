@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T02:47:41Z -> 2026-12-14T05:47:41Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 93, IQR [88, 99] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -71,3 +71,7 @@ The reference is persistence of the index from 95% (Dec 13), with typical 12-day
 **Date**: 2026-12-14
 **Forecast**: Median 93 %, IQR [88 %, 99 %]
 **Thesis**: The NRCS basin index fell from 105 to 95 over Dec 5–13 in dry weather [1]. Forecasts call for northern storms on Dec 13–16 (up to 8–12 in), aimed at the weakest sub-basins, then only a "moderate" storm around Dec 22 [3][5], so the index should end slightly below persistence. The size of the Dec 22 storm is what the forecast is most sensitive to.
+
+## Resolution — 2026-12-26
+
+Resolved **85.0** (synced from the Metaculus API). The bot's forecast was 93 [88, 99]. Official spot peer score: +7.02.

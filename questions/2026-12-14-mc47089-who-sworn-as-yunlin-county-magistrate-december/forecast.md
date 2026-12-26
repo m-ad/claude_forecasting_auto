@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T13:48:14Z -> 2026-12-14T16:48:14Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 95.5%, IQR [93.0%, 97.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -71,3 +71,7 @@ Distribution: Liu 95.5%, Chang 1.0%, someone else/acting 1.0%, no one on 25 Dec 
 **Date**: 2026-12-14
 **Forecast**: Median 95.5% (Liu Chien-kuo (劉建國)), IQR [93.0%, 97.0%]
 **Thesis**: The court recount finished on 12 Dec without changing the winner, and Chang conceded and ruled out a nullification suit. Taiwanese recounts have essentially never overturned a result, and proclaimed winners are sworn in on the statutory 25 Dec date. The remaining risk is a postponed ceremony or a surprise in the formal CEC re-review.
+
+## Resolution — 2026-12-26
+
+Resolved **Liu Chien-kuo (劉建國)** (synced from the Metaculus API). The bot's forecast was 0.955 [0.93, 0.97]. Official spot peer score: +11.82.

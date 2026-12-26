@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T12:22:45Z -> 2026-12-14T15:22:45Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 72.0%, IQR [64.0%, 79.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ Reference class: weekly changes in this UKMTO series (n≈5 observed steps). The
 **Date**: 2026-12-14
 **Forecast**: Median 72.0%, IQR [64.0%, 79.0%]
 **Thesis**: UKMTO's figure stood at −18% on 11 Dec and has recovered about 1 pp a week (0 to 2 pp steps). Two more editions on that trend land near −16%, which still resolves YES. NO needs a 3 pp rebound over a Christmas fortnight, while JMIC daily counts fell to ~27/day on 6–9 Dec. The main NO risk is faster container-line Suez returns (Gemini, MSC) [3][4][5].
+
+## Resolution — 2026-12-26
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 72.0% [64.0%, 79.0%]. Official spot peer score: +10.69.

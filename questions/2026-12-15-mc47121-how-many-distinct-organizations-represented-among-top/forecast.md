@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T21:19:16Z -> 2026-12-16T00:19:16Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-16 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 4, IQR [3.75, 4.4] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -64,3 +64,7 @@ The main thing is whether DeepSeek's 0910 snapshot holds a top-5 slot on Christm
 **Date**: 2026-12-15
 **Forecast**: Median 4.0 orgs, IQR [3.75 orgs, 4.4 orgs]
 **Thesis**: All 12 observed recent days (Nov 14–23 export, Dec 9–10) had exactly 4 organizations, because DeepSeek holds two snapshots in the top 5. The forecast is most sensitive to whether DeepSeek's older 0910 snapshot (5.1 %, 0.2 pp above the #5 cut-off) is pushed out by new free launches, which would make the count 5 (about 21 %).
+
+## Resolution — 2026-12-26
+
+Resolved **3.0** (synced from the Metaculus API). The bot's forecast was 4 [3.75, 4.4]. Official spot peer score: -24.18.

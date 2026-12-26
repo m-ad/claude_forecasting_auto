@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T04:25:35Z -> 2026-12-15T07:25:35Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 44650, IQR [41000, 48500] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -107,3 +107,7 @@ narrow the interval.
 **Date**: 2026-12-15
 **Forecast**: Median $44,650, IQR [$41,000, $48,500]
 **Thesis**: Random walk from the live Deribit index ($44,657) and the BTC-25DEC26 future ($44,636), which settles on this exact number, with width from DVOL 70 (~12% σ over 10 days) widened for December's realised swings and heavy put skew. Max pain at $64k is given no pull; the forecast is most sensitive to the next ten days' path amid central-bank hikes and a fading quantum scare.
+
+## Resolution — 2026-12-26
+
+Resolved **49700.0** (synced from the Metaculus API). The bot's forecast was 44650 [41000, 48500]. Official spot peer score: -4.93.

@@ -13,7 +13,7 @@ dates:
   opened: '2026-12-14'
   closes: '2026-12-14'
   resolves: '2026-12-25'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -28,7 +28,7 @@ tournament:
       The DPP holds the speakership: 0.2
       Any other outcome not covered above: 0.05
   comment_posted: true
-  official_score: null
+  official_score: 5.233932610820763
   missed_window: false
 current:
   version: 1
@@ -46,6 +46,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: The KMT holds both the speakership and the deputy speakership
+  date: '2026-12-26'
+  source: 'Metaculus API: question 47332 resolution'

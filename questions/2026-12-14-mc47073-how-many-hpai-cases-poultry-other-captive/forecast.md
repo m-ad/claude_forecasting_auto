@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T03:57:57Z -> 2026-12-14T06:57:57Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 30, IQR [28, 32.5] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -66,3 +66,7 @@ The Driffield (6) and Northallerton (2) clusters are still producing linked case
 **Date**: 2026-12-14
 **Forecast**: Median 30 cases, IQR [28 cases, 32.5 cases]
 **Thesis**: England had 24 confirmed cases on 12 Dec 2026 (GOV.UK situation page), and 12 days remain. At the recent confirmation rate of about 0.45–0.65 a day, driven by the Driffield and Northallerton clusters, that adds about 6 more, with overdispersed tails. The forecast is most sensitive to whether a new cluster ignites before Christmas.
+
+## Resolution — 2026-12-26
+
+Resolved **25.0** (synced from the Metaculus API). The bot's forecast was 30 [28, 32.5]. Official spot peer score: +4.30.

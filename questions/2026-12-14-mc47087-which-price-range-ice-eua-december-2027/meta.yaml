@@ -12,7 +12,7 @@ dates:
   opened: '2026-12-14'
   closes: '2026-12-14'
   resolves: '2026-12-24'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -31,7 +31,7 @@ tournament:
       €90.00 to less than €92.00: 0.04
       €92.00 or more: 0.065
   comment_posted: true
-  official_score: null
+  official_score: -23.872697650824744
   missed_window: false
 current:
   version: 1
@@ -49,6 +49,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: €88.00 to less than €90.00
+  date: '2026-12-26'
+  source: 'Metaculus API: question 47338 resolution'

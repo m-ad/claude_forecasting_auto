@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T14:36:53Z -> 2026-12-15T17:36:53Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 40.0%, IQR [30.0%, 50.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -82,3 +82,7 @@ The base rate of a 9-day increment ≥ 38 is clearly below 50% over the whole se
 **Date**: 2026-12-15
 **Forecast**: Median 40.0%, IQR [30.0%, 50.0%]
 **Thesis**: JINSA's count stood at 762 on 14 Dec, so it needs 38 more by the last update before Christmas (likely 23 Dec, about 9 days). That takes about 4.2 launches a day, slightly below the last two weeks' 4.4–5 but well above the series' long-run 2.5–3.6. The pace is lumpy and shifts between regimes, so the outcome hinges on whether the current Kuwait-strike tempo holds or a US or Israeli strike triggers a retaliation salvo before about 22 Dec.
+
+## Resolution — 2026-12-26
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 40.0% [30.0%, 50.0%]. Official spot peer score: +27.75.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T06:09:44Z -> 2026-12-14T09:09:44Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 7.72, IQR [7.4, 8.05] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ No clean reference class exists for "level 11 days ahead during a rising Asunci�
 **Date**: 2026-12-14
 **Forecast**: Median 7.72 m, IQR [7.40 m, 8.05 m]
 **Thesis**: The DMH gauge stood at 6.63 m on 13 Dec and was rising 25–30 cm/day. Upstream gauges (Concepción 7.54 m) were still climbing and the Paraná backwater was rising. A decaying-rise extrapolation and the 2015 analogue (crest 7.88 m) put 24 Dec in the high 7s. The forecast is most sensitive to when Concepción crests, since this flood is a mid-basin pulse without Pantanal support.
+
+## Resolution — 2026-12-26
+
+Resolved **8.94** (synced from the Metaculus API). The bot's forecast was 7.72 [7.4, 8.05]. Official spot peer score: -12.33.

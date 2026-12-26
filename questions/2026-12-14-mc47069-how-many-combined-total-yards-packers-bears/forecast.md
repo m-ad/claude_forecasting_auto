@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T02:15:00Z -> 2026-12-14T05:15:00Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 676, IQR [612, 740] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -90,3 +90,7 @@ The result is a median of 676 with IQR 612–740 (±64, about 0.7 × SD). The ta
 **Date**: 2026-12-14
 **Forecast**: Median 676 yards, IQR [612 yards, 740 yards]
 **Thesis**: The two teams' season averages sum to ~683 combined yards, and recent Bears–Packers meetings averaged ~708 (591–866). I trimmed ~12 yards for a cold lakefront game, since data across thousands of outdoor games show cold cuts yardage only slightly. The forecast is most sensitive to Christmas Day wind and to quarterback health.
+
+## Resolution — 2026-12-26
+
+Resolved **527.0** (synced from the Metaculus API). The bot's forecast was 676 [612, 740]. Official spot peer score: +5.75.

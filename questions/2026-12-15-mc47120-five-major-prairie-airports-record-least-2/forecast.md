@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T20:03:02Z -> 2026-12-15T23:03:02Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 22.0%, IQR [16.0%, 29.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ These figures are from the question's own climatology. Days with ≥ 2 cm of sno
 **Date**: 2026-12-15
 **Forecast**: Median 22.0%, IQR [16.0%, 29.0%]
 **Thesis**: Climatology gives each airport about a 7–12 % chance of a ≥ 2 cm snow day on any late-December date. Across five partly correlated sites that is about 26 %, per the question's climatology and ECCC Christmas data. A mild, dry December under a very strong El Niño trims it to about 22 %. The forecast is most sensitive to whether a clipper reaches Winnipeg or Regina on the day, which is not forecastable 10 days out.
+
+## Resolution — 2026-12-26
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 22.0% [16.0%, 29.0%]. Official spot peer score: +5.41.

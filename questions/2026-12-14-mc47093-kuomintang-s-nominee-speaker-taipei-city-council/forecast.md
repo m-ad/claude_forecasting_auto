@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T20:01:59Z -> 2026-12-14T23:01:59Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 63.0%, IQR [52.0%, 72.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ A TPP caucus announcement before 25 Dec: backing Chen would put the forecast at 
 **Date**: 2026-12-14
 **Forecast**: Median 63.0%, IQR [52.0%, 72.0%]
 **Thesis**: The KMT camp tops out at 31, so YES requires the TPP's six-vote bloc to back the KMT nominee in round 1, as all four TPP councillors did in 2022 [6]. Huang Kuo-chang's demand to renegotiate blue-white cooperation, the unresolved deputy-speaker price and DPP courting [3][5][7] leave a real chance the TPP votes elsewhere in round 1. The TPP caucus decision is the single fact that matters.
+
+## Resolution — 2026-12-26
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 63.0% [52.0%, 72.0%]. Official spot peer score: +14.56.

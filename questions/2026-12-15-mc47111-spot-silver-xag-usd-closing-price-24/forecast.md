@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T10:06:21Z -> 2026-12-15T13:06:21Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 42.6, IQR [40.5, 44.8] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -68,3 +68,7 @@ The forecast depends mostly on the volatility assumption. A volatility regime li
 **Date**: 2026-12-15
 **Forecast**: Median 42.6 $/oz, IQR [40.5, 44.8] $/oz
 **Thesis**: A random walk from today's Investing.com print (~$42.7), with no drift, as the dollar and Fed bearishness roughly offsets the oversold, net-short positioning. The width comes from CME silver implied volatility (~54%, σ ≈ 9.5% over about 7 sessions) with fat tails. The forecast is most sensitive to the volatility regime and to the 23 Dec PCE print.
+
+## Resolution — 2026-12-26
+
+Resolved **42.46** (synced from the Metaculus API). The bot's forecast was 42.6 [40.5, 44.8]. Official spot peer score: +15.36.

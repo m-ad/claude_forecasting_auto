@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T01:36:08Z -> 2026-12-15T04:36:08Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 55.0%, IQR [45.0%, 64.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -79,3 +79,7 @@ Net: about 55%.
 **Date**: 2026-12-15
 **Forecast**: Median 55.0%, IQR [45.0%, 64.0%]
 **Thesis**: Since 3 Dec the Houthis have published a claim naming a Riyadh target about every 2–3 days, and there is no sign of a truce (Polymarket ~6% for a ceasefire deal by 31 Dec). That puts a claim inside a specific 48-hour window at a bit better than even. The forecast is most sensitive to whether a tacit pause takes hold through Oman before 24 Dec.
+
+## Resolution — 2026-12-26
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 55.0% [45.0%, 64.0%]. Official spot peer score: +13.72.

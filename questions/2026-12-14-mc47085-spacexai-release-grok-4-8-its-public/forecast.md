@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T11:55:19Z -> 2026-12-14T14:55:19Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 23.0%, IQR [16.0%, 31.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -73,3 +73,7 @@ YES only if a model named Grok 4.8 (any variant, e.g. `grok-4.8`, `grok-4.8-fast
 **Date**: 2026-12-14
 **Forecast**: Median 23.0%, IQR [16.0%, 31.0%]
 **Thesis**: Grok 4.8 has slipped past every Musk-stated date since 10 Nov (as of 13 Dec, still limited testing with no API ID), and Musk said it would reach Grok Bot users first. Thin release markets give ~37–54% for any public release by 22–25 Dec. Requiring callable public-API access within ~11 days, over Christmas, cuts that to ~23%. The forecast is most sensitive to whether xAI repeats Grok 4.7's same-day API launch.
+
+## Resolution — 2026-12-26
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 23.0% [16.0%, 31.0%]. Official spot peer score: +11.37.

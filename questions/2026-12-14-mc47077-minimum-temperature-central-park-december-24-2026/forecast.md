@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T05:17:53Z -> 2026-12-14T08:17:53Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 36, IQR [32, 40] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ Errors of more than ±20 °F are rare but real. That argues for wide tails.
 **Date**: 2026-12-14
 **Forecast**: Median 36 °F, IQR [32 °F, 40 °F]
 **Thesis**: The forecast starts from the Dec 24 climatological minimum of 32 °F. It shifts that +4 °F because the CPC 8–14 day outlook gives more than 70% odds of above-normal temperatures in the Northeast for Dec 21–27, during a very strong El Niño and with a strong polar vortex. The spread stays near climatological (about 6 °F SD) because the lead time is 10 days, and the forecast is most sensitive to an untimed cold-front passage on the 24th.
+
+## Resolution — 2026-12-26
+
+Resolved **above_upper_bound** (synced from the Metaculus API). The bot's forecast was 36 [32, 40]. Official spot peer score: -39.61.

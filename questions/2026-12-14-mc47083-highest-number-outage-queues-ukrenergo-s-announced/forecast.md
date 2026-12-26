@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T11:11:33Z -> 2026-12-14T14:11:33Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 3.45, IQR [3.1, 3.65] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -68,3 +68,7 @@ A massive strike on generation in the next 10 days, especially one knocking out 
 **Date**: 2026-12-14
 **Forecast**: Median 3.45 queues, IQR [3.1, 3.65]
 **Thesis**: Ukrenergo's upper end has sat at 3–3.5 queues every day since late November (3.5 on 14 Dec) [1][2], so persistence centres the forecast on 3.5. Escalating strikes, the max-over-posts rule and the Christmas-strike precedent add a fat 4–4.5 tail, while the holiday demand dip keeps about a quarter of the mass at 3 or below.
+
+## Resolution — 2026-12-26
+
+Resolved **3.5** (synced from the Metaculus API). The bot's forecast was 3.45 [3.1, 3.65]. Official spot peer score: +29.87.

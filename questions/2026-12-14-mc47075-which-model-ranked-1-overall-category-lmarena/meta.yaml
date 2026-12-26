@@ -13,7 +13,7 @@ dates:
   opened: '2026-12-14'
   closes: '2026-12-14'
   resolves: '2026-12-26'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -32,7 +32,7 @@ tournament:
       Any OpenAI (GPT) model: 0.03
       Any other model not listed above: 0.01
   comment_posted: true
-  official_score: null
+  official_score: 41.280156817852884
   missed_window: false
 current:
   version: 1
@@ -50,6 +50,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: Any OpenAI (GPT) model
+  date: '2026-12-26'
+  source: 'Metaculus API: question 47326 resolution'

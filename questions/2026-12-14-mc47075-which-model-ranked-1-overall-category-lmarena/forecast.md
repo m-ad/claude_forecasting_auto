@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T04:27:59Z -> 2026-12-14T07:27:59Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 82.0%, IQR [75.0%, 88.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -102,3 +102,7 @@ estimate drops below Argon's.
 **Date**: 2026-12-14
 **Forecast**: Median 82.0% (Gemini 4 Carbon (Google, any reasoning level)), IQR [75.0%, 88.0%]
 **Thesis**: Gemini 4 Carbon has been #1 in all 8 style-controlled Text Arena publications since Oct 28 with a flat rating, and the board in force (Nov 22) still shows it; leaders have changed only when a new frontier model debuts. The main risk is a pre-Dec-26 republication adding GPT-6.3 Astra (released Dec 11; strong on WebDev/Agent, but OpenAI's Astra line has been weak on text) or a re-rating that lifts Argon (6.7 points behind).
+
+## Resolution — 2026-12-26
+
+Resolved **Any OpenAI (GPT) model** (synced from the Metaculus API). The bot's forecast was 0.82 [0.75, 0.88]. Official spot peer score: +41.28.

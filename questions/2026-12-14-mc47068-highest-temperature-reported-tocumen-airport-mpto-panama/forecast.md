@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T01:29:34Z -> 2026-12-14T04:29:34Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 32.3, IQR [31.5, 33.2] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -87,3 +87,7 @@ Implied bin probabilities:
 **Date**: 2026-12-14
 **Forecast**: Median 32.3 °C, IQR [31.5 °C, 33.2 °C]
 **Thesis**: December METAR maxima at Tocumen run 30–32 °C in normal years and 31–33 °C in the 2023 El Niño. December 2026 is warmer still: 33–34 °C on most days since 8 Dec, under a very strong El Niño and IMHPA's dry, warm outlook [1–3]. That points to 32 or 33 on 24 Dec. The forecast is most sensitive to whether a cloudy, showery afternoon or a trade-wind surge holds the day to 31.
+
+## Resolution — 2026-12-26
+
+Resolved **34.0** (synced from the Metaculus API). The bot's forecast was 32.3 [31.5, 33.2]. Official spot peer score: +12.08.

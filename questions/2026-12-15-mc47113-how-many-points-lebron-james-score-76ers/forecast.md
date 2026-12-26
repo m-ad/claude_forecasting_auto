@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T10:33:56Z -> 2026-12-15T13:33:56Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 19, IQR [14, 24] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -65,3 +65,7 @@ The conditional baseline is a median of ~18.5 and an SD of ~6.5. I add about +1.
 **Date**: 2026-12-15
 **Forecast**: Median 19 points, IQR [14 points, 24 points]
 **Thesis**: The base is his 2026-27 scoring when he plays: ~18 ppg, SD ~6, as the third option behind Maxey and Embiid. I add a small boost for the occasion, since this is his Christmas return to LA against Bronny, and he scored 38 in both of his earlier return games to Cleveland. About 6% of the mass sits at 0 because back management has cost him 5 of 26 games. The forecast is most sensitive to whether he plays at full minutes.
+
+## Resolution — 2026-12-26
+
+Resolved **24.0** (synced from the Metaculus API). The bot's forecast was 19 [14, 24]. Official spot peer score: +8.62.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T20:09:44Z -> 2026-12-14T23:09:44Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 43, IQR [37, 49] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -62,3 +62,7 @@ Monte Carlo (`model.py`): it simulates the jackpot path through the three interm
 **Date**: 2026-12-14
 **Forecast**: Median 43.0 million €, IQR [37.0, 49.0]
 **Thesis**: The 2026 Friday draws fit stake ≈ €37M + 0.30 × jackpot. The 25 Dec jackpot is likely €50–60M if no one wins class 1 in the next three draws (P ≈ 0.64), or €10–25M after a reset. On top of that comes a Christmas-Day discount of about 13% for closed retail outlets, softened because the Dec 2025 holiday draws kept large stakes. The forecast is most sensitive to the holiday factor and to whether the jackpot is won before 25 Dec.
+
+## Resolution — 2026-12-26
+
+Resolved **52.97** (synced from the Metaculus API). The bot's forecast was 43 [37, 49]. Official spot peer score: -3.68.

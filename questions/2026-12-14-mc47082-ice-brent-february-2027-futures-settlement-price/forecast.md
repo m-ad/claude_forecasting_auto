@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T08:38:15Z -> 2026-12-14T11:38:15Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 85, IQR [80.6, 89.6] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -70,3 +70,7 @@ I keep the median at about the current price, **$85.0**. Pulling it higher: the 
 **Date**: 2026-12-14
 **Forecast**: Median 85.0 $/bbl, IQR [80.6, 89.6]
 **Thesis**: Random walk from the 11 Dec settle of $84.77 and Monday's ~$85, with about 48 % annualized volatility over 8.5 sessions (OVX 37–43, 30-day realized 55 %). Upside risk from the Houthi strikes on Saudi infrastructure and downside risk from the fading Iran-war premium roughly cancel. The outcome depends most on whether a US–Iran ceasefire arrives or Gulf export capacity is hit.
+
+## Resolution — 2026-12-26
+
+Resolved **90.8** (synced from the Metaculus API). The bot's forecast was 85 [80.6, 89.6]. Official spot peer score: +3.05.

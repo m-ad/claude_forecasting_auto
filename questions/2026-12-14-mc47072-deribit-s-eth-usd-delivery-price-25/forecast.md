@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T03:56:26Z -> 2026-12-14T06:56:26Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 1465, IQR [1350, 1605] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -80,3 +80,7 @@ The forecast is most sensitive to the volatility regime. A retest of the $1,250 
 **Date**: 2026-12-14
 **Forecast**: Median 1465, IQR [1350, 1605]
 **Thesis**: The forecast is a driftless random walk from Deribit's ETH index ($1,472.53 on 14 Dec), with width taken from the 73.9% implied volatility of the 25 Dec options (±13% one standard deviation over 11 days), widened for fat tails. Oversold, extreme-fear conditions and a bearish trend roughly cancel. The main risk is a second capitulation leg below the early-December $1,250 low.
+
+## Resolution — 2026-12-26
+
+Resolved **1572.0** (synced from the Metaculus API). The bot's forecast was 1465 [1350, 1605]. Official spot peer score: +7.06.

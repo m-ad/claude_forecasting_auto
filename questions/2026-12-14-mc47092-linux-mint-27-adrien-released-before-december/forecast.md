@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T18:46:08Z -> 2026-12-14T21:46:08Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 79.0%, IQR [70.0%, 86.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -65,3 +65,7 @@ If the 14 Dec builds are rejected on the tracker without a respin by about 20 De
 **Date**: 2026-12-14
 **Forecast**: Median 79.0%, IQR [70.0%, 86.0%]
 **Thesis**: The beta-to-stable base rate alone gives about 55–60 %. But stable-candidate ISOs dated 14 Dec are already being tested on Mint's tracker, and the last three cycles went from such builds to the blog announcement in 3–7 days, which points to about 17–21 Dec. The main risk is a rejected build plus a respin colliding with the holidays.
+
+## Resolution — 2026-12-26
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 79.0% [70.0%, 86.0%]. Official spot peer score: +32.35.

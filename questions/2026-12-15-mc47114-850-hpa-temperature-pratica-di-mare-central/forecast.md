@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T11:17:38Z -> 2026-12-15T14:17:38Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 17.0%, IQR [12.0%, 23.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -64,3 +64,7 @@ The forecast depends most on whether a Balkan trough or an eastern cold intrusio
 **Date**: 2026-12-15
 **Forecast**: Median 17.0%, IQR [12.0%, 23.0%]
 **Thesis**: Climatology gives roughly 25 % for a sub-zero 850 hPa reading in late December. The 15 Dec ECMWF ensemble has only 7 of 51 members below 0 °C (mean about +2.7 °C), and the weekly outlooks expect a 1–3 °C milder-than-normal Christmas week. The forecast is most sensitive to whether an eastern/Balkan cold intrusion on 24–25 Dec gains model support, because many members sit just above 0 °C.
+
+## Resolution — 2026-12-26
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 17.0% [12.0%, 23.0%]. Official spot peer score: +12.49.

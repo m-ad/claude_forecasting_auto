@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T03:37:23Z -> 2026-12-14T06:37:23Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 64.0%, IQR [58.0%, 69.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ How Oracle's results land on Monday night. A second AI-financing shock that send
 **Date**: 2026-12-14
 **Forecast**: Median 64.0%, IQR [58.0%, 69.0%]
 **Thesis**: The index (7,066 on Dec 11, futures ~+0.5% on Dec 14) has roughly a 1–1.4% cushion over 7,000 with 9 sessions left. At ~4% window volatility plus favourable late-December seasonality, a random-walk model gives about 66%. I shade it down for the hawkish-Fed and AI-financing sell-off regime (2018 analogue, below the 200-day average). The forecast is most sensitive to how Oracle's Dec 14 earnings land on AI-financing fears.
+
+## Resolution — 2026-12-26
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 64.0% [58.0%, 69.0%]. Official spot peer score: +4.32.

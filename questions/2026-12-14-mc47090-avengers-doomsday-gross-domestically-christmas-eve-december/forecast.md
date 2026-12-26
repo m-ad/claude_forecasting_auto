@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T14:06:07Z -> 2026-12-14T17:06:07Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 33, IQR [29, 37.5] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -80,3 +80,7 @@ Doomsday should be frontloaded like BND, an MCU event film with heavy fan presal
 **Date**: 2026-12-14
 **Forecast**: Median 33.0, IQR [29.0, 37.5] (million $)
 **Thesis**: In 2015 TFA had the same calendar and earned 11% of its opening weekend on Christmas Eve. Doomsday is tracking toward a ~$385M opening (Box Office Pro, Box Office Theory, Polymarket) but should be frontloaded like Brand New Day (day-7 Thursday = 7.8% of its opening), so I use a ratio of about 0.085. The forecast is most sensitive to the actual opening and to word of mouth.
+
+## Resolution — 2026-12-26
+
+Resolved **24.7** (synced from the Metaculus API). The bot's forecast was 33 [29, 37.5]. Official spot peer score: -6.84.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T01:23:37Z -> 2026-12-15T04:23:37Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 45.0%, IQR [35.0%, 55.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -68,3 +68,7 @@ The reference class is the share of December 2026 days on which Kharkiv Oblast w
 **Date**: 2026-12-15
 **Forecast**: Median 45.0%, IQR [35.0%, 55.0%]
 **Thesis**: Kharkiv Oblast was under an announced emergency regime on about 9 of the first 14 December days, in strike-driven clusters, but none on 12–15 Dec (Ukrenergo/Kharkivoblenergo Telegram). With 10 days to go, the outcome hinges on whether a new strike or a voltage drop around Christmas restarts the regime, set against low holiday demand and a strict operator-announcement standard.
+
+## Resolution — 2026-12-26
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 45.0% [35.0%, 55.0%]. Official spot peer score: +15.14.

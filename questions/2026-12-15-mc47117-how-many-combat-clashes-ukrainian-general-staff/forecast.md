@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T13:29:46Z -> 2026-12-15T16:29:46Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 120, IQR [99, 142] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -79,3 +79,7 @@ I model two scenarios:
 **Date**: 2026-12-15
 **Forecast**: Median 120 clashes, IQR [99, 142]
 **Thesis**: December 2026 daily counts are about 110–165 (mean ≈ 134), and an agreed truce (Easter 2026) cut them by about 30 %. The Dec 24–26 truce is only "being considered", so I give it ~35 % weight. The forecast is most sensitive to whether Russia formally accepts the Christmas window.
+
+## Resolution — 2026-12-26
+
+Resolved **74.0** (synced from the Metaculus API). The bot's forecast was 120 [99, 142]. Official spot peer score: -10.68.

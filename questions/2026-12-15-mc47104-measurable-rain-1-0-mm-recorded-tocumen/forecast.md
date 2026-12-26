@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T03:39:14Z -> 2026-12-15T06:39:14Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 25.0%, IQR [18.0%, 33.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -66,3 +66,7 @@ A cold front or northerly surge forecast to reach central Panama around 22–25 
 **Date**: 2026-12-15
 **Forecast**: Median 25.0%, IQR [18.0%, 33.0%]
 **Thesis**: In IMHPA's own data for 2023–25, about a third of late-December days at Tocumen had at least 1 mm of rain, and 24 Dec was dry in all three years. A very strong El Niño and the dry-season transition, projected for 15–25 Dec, pull the chance down. A wet first half of December 2026 partly offsets that. The forecast is most sensitive to whether a cold-front or northerly-surge wet spell reaches the Pacific slope around Christmas.
+
+## Resolution — 2026-12-26
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 25.0% [18.0%, 33.0%]. Official spot peer score: +7.42.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T01:48:47Z -> 2026-12-15T04:48:47Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 13905, IQR [13850, 13960] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -78,3 +78,7 @@ Resulting percentiles: p5 13,750, p10 13,790, p25 13,850, p50 13,905, p75 13,960
 **Date**: 2026-12-15
 **Forecast**: Median 13905 cases, IQR [13850 cases, 13960 cases]
 **Thesis**: The 12 Dec INSP bulletin reports 13,210 confirmed cases, and the outbreak has added a steady 690–800 cases per 11 days since October [1]. A slightly softer recent pace (about 62/day) puts the 23 Dec figure near 13,905. The forecast is most sensitive to whether Nord-Kivu's insecurity-driven rise [4][5] lifts the national daily count above about 70.
+
+## Resolution — 2026-12-26
+
+Resolved **13875.0** (synced from the Metaculus API). The bot's forecast was 13905 [13850, 13960]. Official spot peer score: +41.57.

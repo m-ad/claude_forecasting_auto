@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T11:25:48Z -> 2026-12-14T14:25:48Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 54.0%, IQR [45.0%, 63.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -67,3 +67,7 @@ There are two components. (a) **Background:** before the sequence, the same 175-
 **Date**: 2026-12-14
 **Forecast**: Median 54.0%, IQR [45.0%, 63.0%]
 **Thesis**: The USGS aftershock forecast's Reasenberg-Jones fit (p=1.11) gives ~0.6 expected M4+ aftershocks in the 36-h window on days 25-26. A non-trivial background (~0.13 M4+/day in this 175-km circle) and a recent tail running slightly above the model (M5.4 on 13 Dec) put the total near 0.85. The outcome hinges on the decay rate and on whether another M5+ re-energises the sequence before 24 Dec.
+
+## Resolution — 2026-12-26
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 54.0% [45.0%, 63.0%]. Official spot peer score: +23.71.

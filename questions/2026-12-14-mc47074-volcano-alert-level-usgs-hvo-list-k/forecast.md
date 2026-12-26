@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T04:04:12Z -> 2026-12-14T07:04:12Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 78.0%, IQR [70.0%, 85.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -66,3 +66,7 @@ Ep58 not fountaining by ~Dec 18 (the stall scenario grows fast; WATCH would appr
 **Date**: 2026-12-14
 **Forecast**: Median 78.0% (ADVISORY), IQR [70.0%, 85.0%]
 **Thesis**: Dec 25 falls ~10–11 days after episode 58 (forecast Dec 13–15 by HVO), while in the last three cycles WATCH for the next episode came 15–17 days after the prior one, so ADVISORY is most likely. The main risk is a stalled ep58 lead-up keeping WATCH in force, as happened before episode 55 (~9 %), plus an early ep59 (~8 %).
+
+## Resolution — 2026-12-26
+
+Resolved **ADVISORY** (synced from the Metaculus API). The bot's forecast was 0.78 [0.7, 0.85]. Official spot peer score: +16.90.

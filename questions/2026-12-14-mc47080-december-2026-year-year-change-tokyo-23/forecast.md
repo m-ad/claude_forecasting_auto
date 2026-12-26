@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T07:01:22Z -> 2026-12-14T10:01:22Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 3.1, IQR [3, 3.2] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -107,3 +107,7 @@ Final distribution: median 3.1, IQR 3.0–3.2, p5 2.7, p95 3.5.
 **Date**: 2026-12-14
 **Forecast**: Median 3.1%, IQR [3.0%, 3.2%]
 **Thesis**: The December 2025 base fell 0.3% m/m (core index 100.8), so a flat December 2026 index (103.9) already gives 3.1% y/y. Higher December electricity, gas and gasoline prices offset December's usual seasonal dip, and no new subsidy reaches this index. The main risk is a soft core-core trend: November's core-core was 2.5% against 2.7% expected.
+
+## Resolution — 2026-12-26
+
+Resolved **3.1** (synced from the Metaculus API). The bot's forecast was 3.1 [3, 3.2]. Official spot peer score: +44.39.

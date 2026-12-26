@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T04:51:57Z -> 2026-12-14T07:51:57Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 0.031, IQR [0.0298, 0.0322] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -76,3 +76,7 @@ At 2% a day over 11 days, σ is about 6.7%. I use about 7.5% with Student-t (4 d
 **Date**: 2026-12-14
 **Forecast**: Median 0.0310, IQR [0.0298, 0.0322]
 **Thesis**: The forecast is a random walk from the live Deribit ETH/BTC index of 0.0311 (14 Dec). Its width comes from realised post-crash volatility of about 2% a day, which gives σ ≈ 7.5% over 11 days, with fat tails. ETH's higher beta and its ETF outflows add only a slight downward tilt. The forecast is most sensitive to whether crypto takes another leg down before the 25 Dec expiry.
+
+## Resolution — 2026-12-26
+
+Resolved **0.03164** (synced from the Metaculus API). The bot's forecast was 0.031 [0.0298, 0.0322]. Official spot peer score: +26.93.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T20:16:05Z -> 2026-12-14T23:16:05Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 35.0%, IQR [29.0%, 41.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -70,3 +70,7 @@ There are two reference classes. (a) His own 2026-27 games: I found at least 6 g
 **Date**: 2026-12-14
 **Forecast**: Median 35.0%, IQR [29.0%, 41.0%]
 **Thesis**: Markets price Giannis's 30+ games at about 43–46% on his 27.9 ppg season average (Polymarket, Dimers). Boston's top-2 defense and his 23.1 ppg regular-season career average against them trim that to ~38% if he plays. A ~9% chance he misses the game with his lingering toe soreness brings it to ~35%. The forecast is most sensitive to his health in the next 11 days.
+
+## Resolution — 2026-12-26
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 35.0% [29.0%, 41.0%]. Official spot peer score: +2.13.

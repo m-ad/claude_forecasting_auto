@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T04:28:50Z -> 2026-12-15T07:28:50Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 22.0%, IQR [15.0%, 30.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ The IQR (interquartile range) is wide because the 6–10 and 8–14 day outlooks
 **Date**: 2026-12-15
 **Forecast**: Median 22.0%, IQR [15.0%, 30.0%]
 **Thesis**: Binghamton has ≥ 1 inch on the ground on 67% of Christmases (NWS), but strong El Niño winters cut that to ~45% (NRCC). CPC's 14 Dec outlook favours above-normal temperatures with rain for 20–28 Dec, so the ~2 in expected on 16 Dec probably melts. The forecast is most sensitive to whether a cold, snowy shot arrives on 23–24 Dec.
+
+## Resolution — 2026-12-26
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 22.0% [15.0%, 30.0%]. Official spot peer score: -16.49.

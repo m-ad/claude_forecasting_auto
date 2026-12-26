@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T12:04:42Z -> 2026-12-14T15:04:42Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 22.0%, IQR [17.0%, 27.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -80,3 +80,7 @@ The 14 Dec close itself. My centre rests on an intraday read of Trading Economic
 **Date**: 2026-12-14
 **Forecast**: Median 22.0% (Less than €80.00), IQR [17.0%, 27.0%]
 **Thesis**: CKZ27 settled at €84.98 on 11 Dec, but EU ETS reform talks collapsed on 12 Dec and the benchmark is down ~2.6% today, which puts CKZ27 near €83.5. Over 8 sessions at about 40% annual volatility (±€6, one standard deviation), the mass spreads across bins centred on €82–86, with a fat lower tail. The forecast is most sensitive to where CKZ27 actually settles today.
+
+## Resolution — 2026-12-26
+
+Resolved **€88.00 to less than €90.00** (synced from the Metaculus API). The bot's forecast was 0.22 [0.17, 0.27]. Official spot peer score: -23.87.

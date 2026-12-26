@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T07:04:03Z -> 2026-12-14T10:04:03Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 45.0%, IQR [35.0%, 55.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -96,3 +96,7 @@ I put P(KMT deputy | KMT speaker) at about 0.6.
 **Date**: 2026-12-14
 **Forecast**: Median 45.0% (The KMT holds both the speakership and the deputy speakership), IQR [35.0%, 55.0%]
 **Thesis**: The KMT has held both New Taipei posts for four terms. The KMT–TPP alliance and the pro-blue independents still give a KMT speaker about 75%, even though the DPP is now the largest party (31 vs 30). The deputy post may be ceded to win TPP or independent votes (udn, 11 Dec). The forecast is most sensitive to whether the TPP's 3 votes back the KMT ticket.
+
+## Resolution — 2026-12-26
+
+Resolved **The KMT holds both the speakership and the deputy speakership** (synced from the Metaculus API). The bot's forecast was 0.45 [0.35, 0.55]. Official spot peer score: +5.23.
