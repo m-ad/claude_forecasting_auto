@@ -79,4 +79,4 @@ Without both, the sweep fails at its first step and opens a `bot-health` issue.
 
 | Variable | When |
 |---|---|
-| `METACULUS_API_KEY` (or `METACULUS_TOKEN`) | Any script that calls Metaculus (`metaculus_api.py`, `new_question.py`, `tournament_poll.py`). Reading is harmless; `submit_metaculus.py` without `--dry-run` posts for real. |
+| `METACULUS_API_KEY` (or `METACULUS_TOKEN`) | Any script that calls Metaculus (`metaculus_api.py`, `new_question.py`, `tournament_poll.py`). Use a **separate bot account's** token here, never the competing bot's: a human-driven session must not be able to submit as it (`AGENTS.md` §4). Reading is harmless; `submit_metaculus.py` without `--dry-run` posts for real, as that other account. |

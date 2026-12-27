@@ -201,6 +201,28 @@ def test_standing_estimates_a_missing_bot_from_its_synced_scores():
     )
 
 
+@pytest.mark.parametrize(
+    "rank, others, want",
+    [(1, 566, 100), (47, 566, 92), (567, 566, 0), (2, 2, 50), (4, 2, 0), (1, 0, None)],
+)
+def test_rank_percentile(rank, others, want):
+    assert bp.rank_percentile(rank, others) == want
+
+
+def test_standing_percentile_leaves_the_bot_out_of_its_own_field():
+    assert bp.standing(PROJECT, [BOARD], 3, [])["percentile"] == 50, "1 of 2 others"
+    assert bp.standing(PROJECT, [BOARD], 99, [120.0])["percentile"] == 67, "2 of 3"
+    assert bp.standing(PROJECT, [BOARD], 1, [])["percentile"] == 100, "unranked bot"
+    assert bp.standing(PROJECT, [BOARD], 99, [])["percentile"] is None, "no place"
+
+
+@pytest.mark.parametrize(
+    "n, want", [(0, "0th"), (1, "1st"), (12, "12th"), (53, "53rd"), (92, "92nd")]
+)
+def test_ordinal(n, want):
+    assert bp._ordinal(n) == want
+
+
 def test_standing_marks_an_excluded_entry():
     board = {**BOARD, "entries": [_entry(7, 10.0, 4, status=3)]}
     assert bp.standing(PROJECT, [board], 7, [])["excluded"] is True
@@ -298,8 +320,8 @@ def test_page_shows_rank_or_its_estimate():
     page = bp.render_html(
         [], [], 0, [listed, missing], None, {"id": 3, "username": "b"}, NOW
     )
-    assert "2 of 3" in page
-    assert "not listed; ~2 of 3 by its 1 synced scores (estimate)" in page
+    assert "<td>2 of 3 (50th percentile)</td>" in page
+    assert "not listed; ~2 of 3 (67th percentile) by its 1 synced scores (estimate)" in page
     assert 'href="https://www.metaculus.com/accounts/profile/3/"' in page
 
 

@@ -436,6 +436,34 @@ def discover_projects(
     return found
 
 
+def rank_percentile(rank: float, others: int) -> int | None:
+    """The share of the other ranked entries that a rank is not behind, in whole percent.
+
+    The field grows from round to round, so ranks alone do not compare across rounds.
+
+    Parameters
+    ----------
+    rank : float
+        1 + the number of ranked entries with a higher score.
+    others : int
+        Ranked entries other than the one placed.
+
+    Returns
+    -------
+    int or None
+        100 for first place, 0 for last; None without anyone to compare with.
+    """
+    if others < 1:
+        return None
+    return round(100 * min(1.0, max(0.0, 1 - (rank - 1) / others)))
+
+
+def _ordinal(n: int) -> str:
+    """``92 -> "92nd"``."""
+    suffix = {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{n}{'th' if n % 100 in (11, 12, 13) else suffix}"
+
+
 def standing(
     project: dict[str, Any],
     boards: list[dict[str, Any]],
@@ -477,6 +505,7 @@ def standing(
         "coverage": None,
         "excluded": None,
         "estimated_rank": None,
+        "percentile": None,
         "local_score": round(sum(local_scores), 2) if local_scores else None,
         "local_n": len(local_scores),
     }
@@ -495,6 +524,12 @@ def standing(
     elif local_scores:
         total = sum(local_scores)
         out["estimated_rank"] = 1 + sum(1 for e in ranked if float(e["score"]) > total)
+    place = out["rank"] if out["rank"] is not None else out["estimated_rank"]
+    if place is not None:
+        # An unlisted or excluded bot is not part of the field it is compared with.
+        out["percentile"] = rank_percentile(
+            place, len(ranked) - any(e is mine for e in ranked)
+        )
     return out
 
 
@@ -725,14 +760,19 @@ def render_html(
                 if b.get("url")
                 else _e(b["name"])
             )
+            pct = (
+                f" ({_ordinal(b['percentile'])} percentile)"
+                if b["percentile"] is not None
+                else ""
+            )
             if b["rank"] is not None:
-                rank = f"{b['rank']} of {b['field']}" + (
+                rank = f"{b['rank']} of {b['field']}{pct}" + (
                     " (excluded)" if b["excluded"] else ""
                 )
                 score, cov = b["score"], f"{b['coverage']}/{b['max_coverage']}"
             elif b["estimated_rank"] is not None:
                 rank = (
-                    f"not listed; ~{b['estimated_rank']} of {b['field']} by its "
+                    f"not listed; ~{b['estimated_rank']} of {b['field']}{pct} by its "
                     f"{b['local_n']} synced scores (estimate)"
                 )
                 score, cov = b["local_score"], f"{b['local_n']}/{b['max_coverage']}"
@@ -855,7 +895,9 @@ def render_html(
         ),
         (
             "<li><b>Rank</b>: Metaculus' rank among the ranked entries of the tournament's "
-            "primary leaderboard; provisional until the leaderboard is finalized.</li>"
+            "primary leaderboard; provisional until the leaderboard is finalized. "
+            "<b>Percentile</b>: the share of the other ranked entries the bot is not behind "
+            "(100 = first, 0 = last), which compares across rounds of different size.</li>"
         ),
     ]
     if dropped:

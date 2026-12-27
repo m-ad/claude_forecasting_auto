@@ -125,6 +125,13 @@ Explorer.
 - **Submission** happens in `scripts/submit_metaculus.py` only, run by the sweep workflow
   after the forecaster session ends, for one-shot tournament questions. No skill or
   command submits, and you never do.
+- **Interactive sessions hold a different account's token, on purpose.** The competing bot's
+  token exists only as the GitHub Actions secret; `METACULUS_API_KEY` in a maintainer's
+  session belongs to a separate bot account, so that a human-driven session can never submit
+  as the competing bot (the rules forbid a human in the loop). Do not "fix" the mismatch or
+  ask for the live token, and use this one for reading only. Consequence: a results page
+  built in such a session says "not listed; ~N of M (estimate)". That is expected there, not
+  a sign that the bot is excluded; the published page is built with the live token.
 - The API rate-limits per IP. The scripts pace themselves and back off on 429; a slow call
   is not a reason to retry it yourself.
 
