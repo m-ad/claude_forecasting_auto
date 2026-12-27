@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T23:23:52Z -> 2026-12-16T02:23:52Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-16 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 26.0%, IQR [19.0%, 33.0%] (v1, 2026-12-16) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -74,3 +74,7 @@ The main risk to the model is Liverpool's form and injuries. They have one point
 **Date**: 2026-12-16
 **Forecast**: Median 26.0%, IQR [19.0%, 33.0%]
 **Thesis**: The question's snapshot is out of date. After matchweek 15, Liverpool are 4th (26 points, +6 goal difference), behind City (28) and Brighton (27, +17), and only one point ahead of Brentford (+15). A Monte Carlo over the 14 matches that count, set to fit the Kalshi odds, gives about 26%. The forecast is most sensitive to whether City (83% v Hull) or Brighton (70% v Ipswich) drop points on 19–20 Dec.
+
+## Resolution — 2026-12-27
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 26.0% [19.0%, 33.0%]. Official spot peer score: +18.99.

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-16T03:10:08Z -> 2026-12-16T06:10:08Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-16 / 2026-12-16 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 12.0%, IQR [7.0%, 19.0%] (v1, 2026-12-16) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -78,3 +78,7 @@ Together these give roughly 10–15 %. I put the median at 12 %, wider on the up
 **Date**: 2026-12-16
 **Forecast**: Median 12.0%, IQR [7.0%, 19.0%]
 **Thesis**: The Claude changelog posts nearly every ordinary weekday but went fully dark on US holidays: nothing on Veterans Day and nothing Nov 25–29 around Thanksgiving. The 2025 release feeds also paused from about Dec 19–22 until early January. The main path to YES is a repeat of the Dec 25 holiday usage promotion, or a model launch dated inside the window.
+
+## Resolution — 2026-12-27
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 12.0% [7.0%, 19.0%]. Official spot peer score: +24.54.

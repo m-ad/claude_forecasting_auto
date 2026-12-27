@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T08:45:04Z -> 2026-12-15T11:45:04Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 58.0%, IQR [48.0%, 67.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -71,3 +71,7 @@ The forecast hinges on the actual Dune opening weekend (reported 20–21 Decembe
 **Date**: 2026-12-15
 **Forecast**: Median 58.0% (Dune: Part Three), IQR [48.0%, 67.0%]
 **Thesis**: Past Christmas Fridays put a second-Friday blockbuster at about 0.2–0.3× its opening weekend and a Christmas opener at about 0.38× its own. On $100–110M Dune tracking against $45–70M Jumanji tracking, Dune's day 8 edges out Jumanji's opening day (sources 1, 2, 6, 7). The forecast is most sensitive to Dune's actual opening and how far it falls in week 2.
+
+## Resolution — 2026-12-27
+
+Resolved **Jumanji: Open World** (synced from the Metaculus API). The bot's forecast was 0.58 [0.48, 0.67]. Official spot peer score: -15.87.

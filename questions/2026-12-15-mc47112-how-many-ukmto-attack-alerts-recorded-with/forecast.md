@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T10:09:18Z -> 2026-12-15T13:09:18Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 1.31, IQR [0.39, 2.58] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ Reference class: UKMTO VRA Attack alerts per 48 h during the current phase of th
 **Date**: 2026-12-15
 **Forecast**: Median 1.31 alerts, IQR [0.39, 2.58]
 **Thesis**: Iran's campaign against tankers produces about 0.8–0.9 UKMTO Attack alerts per day (JMIC Update 122, UKMTO 229–242-26), and the pace was high on 13–15 Dec with no ceasefire in sight. That gives about 1.8 expected alerts in the 48-hour window, but clustering leaves roughly a 28% chance of zero. The forecast is most sensitive to whether a ship-attack halt is agreed before 24 Dec.
+
+## Resolution — 2026-12-27
+
+Resolved **4.0** (synced from the Metaculus API). The bot's forecast was 1.31 [0.39, 2.58]. Official spot peer score: -5.33.

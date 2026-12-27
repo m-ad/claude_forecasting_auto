@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-16T20:11:45Z -> 2026-12-16T23:11:45Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-16 / 2026-12-16 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 30.0%, IQR [20.0%, 40.0%] (v1, 2026-12-16) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -79,3 +79,7 @@ Starting from a ~65% chance that a DON is ever published, and conditioning on si
 **Date**: 2026-12-16
 **Forecast**: Median 30.0%, IQR [20.0%, 40.0%]
 **Thesis**: WHO has written DONs for most Indian Nipah events, usually 4–21 days after confirmation. This outbreak is 14 days past confirmation with no DON (DON API checked 16 Dec), it looks contained, and the window left is 10 days over Christmas, when DON output slows. The forecast is most sensitive to whether WHO is already drafting an item, the way it did for DON609 on a ~2-week lag.
+
+## Resolution — 2026-12-27
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 30.0% [20.0%, 40.0%]. Official spot peer score: -68.62.

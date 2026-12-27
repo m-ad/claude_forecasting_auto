@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T18:53:36Z -> 2026-12-15T21:53:36Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 12.0%, IQR [7.0%, 19.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -68,3 +68,7 @@ Reference class: the government's daily statements that break out air strikes, f
 **Date**: 2026-12-15
 **Forecast**: Median 12.0%, IQR [7.0%, 19.0%]
 **Thesis**: The government's daily statements have put air strikes at 13–51 a day for months (Arab News, Okaz, Sabq), with only one claim of 60 or more: 133 on Sanaa during the 9–10 Dec retaliation (Al Jazeera). YES therefore needs another spike inside a two-day window. The escalation trend and a ceasefire priced at about 6% (Polymarket) keep the campaign running. The forecast is most sensitive to whether the late-December tempo stays near the 51 of 11 Dec.
+
+## Resolution — 2026-12-27
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 12.0% [7.0%, 19.0%]. Official spot peer score: -134.50.

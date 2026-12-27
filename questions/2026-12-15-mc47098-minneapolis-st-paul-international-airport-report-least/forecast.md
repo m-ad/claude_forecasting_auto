@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T23:49:14Z -> 2026-12-15T02:49:14Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 33.0%, IQR [24.0%, 43.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -70,3 +70,7 @@ Model consensus on a snowstorm across southern Minnesota on Dec 22–24, followe
 **Date**: 2026-12-15
 **Forecast**: Median 33.0%, IQR [24.0%, 43.0%]
 **Thesis**: MSP has exactly 1 in on the ground (CLI Dec 14), but NWS forecasts highs near 40 °F on Dec 19–20. CPC favours above-normal temperatures through Christmas week with above-median precipitation. So YES needs fresh snow of about 1 in or more around Dec 21–25 that lasts, which is well below the 71% climatology. The forecast is most sensitive to whether a Christmas-week storm comes in as snow.
+
+## Resolution — 2026-12-27
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 33.0% [24.0%, 43.0%]. Official spot peer score: +12.30.

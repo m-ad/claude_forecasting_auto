@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T05:56:13Z -> 2026-12-15T08:56:13Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 2.4, IQR [0.3, 4.8] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -64,3 +64,7 @@ The forecast is most sensitive to whether the December explosive phase is still 
 **Date**: 2026-12-15
 **Forecast**: Median 2.4 advisories, IQR [0.3, 4.8]
 **Thesis**: In the active December phase, Tokyo issued about 2.4 Sheveluch advisories a day (33 in 1–14 Dec), so a two-day window would hold about 4–5. But November's sparse rate, and a month-long lull earlier in 2026, show the phase can end within the 9–11 days before the window. The mixture gives P(0) ≈ 30% and a heavy right tail. The forecast is most sensitive to whether explosions continue into the week of 20 Dec.
+
+## Resolution — 2026-12-27
+
+Resolved **5.0** (synced from the Metaculus API). The bot's forecast was 2.4 [0.3, 4.8]. Official spot peer score: +8.23.

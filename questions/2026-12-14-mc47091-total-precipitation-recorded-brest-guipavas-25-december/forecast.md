@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T16:41:17Z -> 2026-12-14T19:41:17Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 3, IQR [0.3, 8.5] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -95,3 +95,7 @@ question asked closer to the date should be nearly settled by AROME/ARPEGE outpu
 **Date**: 2026-12-14
 **Forecast**: Median 3.0 mm, IQR [0.3 mm, 8.5 mm]
 **Thesis**: December climatology at Brest-Guipavas (57 % of days ≥ 1 mm, ~5 mm/day mean; Meteociel normals) shifted slightly wetter because the regime guidance from Météo-France, ECMWF and the Met Office favours a mild, unsettled Christmas. At 11 days out a single station-day is mostly chance, so the distribution stays right-skewed with ~25 % at or near zero; it is most sensitive to whether Brest gets a frontal south-westerly flow or a ridge/northerly flow on 25 Dec.
+
+## Resolution — 2026-12-27
+
+Resolved **1.4** (synced from the Metaculus API). The bot's forecast was 3 [0.3, 8.5]. Official spot peer score: -2.25.

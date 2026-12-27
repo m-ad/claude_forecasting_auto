@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-16T07:21:13Z -> 2026-12-16T10:21:13Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-16 / 2026-12-16 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 38.0%, IQR [28.0%, 48.0%] (v1, 2026-12-16) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -69,3 +69,7 @@ The forecast depends mostly on whether the low near 9°S 151°W is upgraded to a
 **Date**: 2026-12-16
 **Forecast**: Median 38.0%, IQR [28.0%, 48.0%]
 **Thesis**: Climatology and an active El Niño season give about 30% for a 3-day late-December window. Yani will be a depression by 18 Dec, so it should not count. RSMC Nadi's 16 Dec outlook rates a new low near 9°S 151°W MODERATE for cyclone formation by 21 Dec, timing that would put a cyclone in the window. The forecast depends most on whether that low develops.
+
+## Resolution — 2026-12-27
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 38.0% [28.0%, 48.0%]. Official spot peer score: +14.87.

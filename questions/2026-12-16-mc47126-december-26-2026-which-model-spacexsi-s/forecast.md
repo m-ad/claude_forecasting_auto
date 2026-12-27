@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-16T16:19:53Z -> 2026-12-16T19:19:53Z |
 | **Type** | multiple_choice |
 | **Opened / Closes / Resolves** | 2026-12-16 / 2026-12-16 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 80.0%, IQR [72.0%, 86.0%] (v1, 2026-12-16) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ Grok 4.7 has been flagship since 21 Sep, 86 days ago. The earlier cadence was a 
 **Date**: 2026-12-16
 **Forecast**: Median 80.0% (Grok 4.7 (any variant)), IQR [72.0%, 86.0%]
 **Thesis**: Grok 4.7 has been the docs flagship since 21 Sep, and Grok 4.8 has slipped repeatedly past every date Musk or observers gave. Polymarket-style markets price a public Grok 4.8+ release by 26 Dec at only about 18–20%, and a launch also has to reach the API docs over the Christmas week. The forecast is most sensitive to a surprise launch in the week before Christmas, possibly of Musk's newer "1.7T" model under an uncertain name.
+
+## Resolution — 2026-12-27
+
+Resolved **Grok 4.7 (any variant)** (synced from the Metaculus API). The bot's forecast was 0.8 [0.72, 0.86]. Official spot peer score: +14.93.

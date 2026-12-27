@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T07:54:30Z -> 2026-12-15T10:54:30Z |
 | **Type** | discrete |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-25 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 5.47, IQR [5.35, 5.59] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -76,3 +76,7 @@ The main sensitivity is how much of the Corrientes wave (forecast +1.2 m by 22 D
 **Date**: 2026-12-15
 **Forecast**: Median 5.47 m, IQR [5.35 m, 5.59 m]
 **Thesis**: Santa Fe was at 5.22 m on 14 Dec and is rising again after bottoming at 5.18 m. INA's tables show a large upstream wave: Corrientes is forecast at 7.46 m and La Paz at 6.33 m on 22 Dec. That lifts the level about 25 cm above persistence (RioAlert ~5.21 m) but short of INA's highest projection (5.63 m on 23 Dec). The forecast is most sensitive to how fast the Corrientes wave reaches Santa Fe.
+
+## Resolution — 2026-12-27
+
+Resolved **5.61** (synced from the Metaculus API). The bot's forecast was 5.47 [5.35, 5.59]. Official spot peer score: +22.56.

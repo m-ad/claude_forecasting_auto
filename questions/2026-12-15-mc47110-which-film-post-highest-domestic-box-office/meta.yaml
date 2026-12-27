@@ -13,7 +13,7 @@ dates:
   opened: '2026-12-15'
   closes: '2026-12-15'
   resolves: '2026-12-26'
-status: closed
+status: resolved
 tournament:
   slug: minibench
   mode: one_shot
@@ -28,7 +28,7 @@ tournament:
       The Angry Birds Movie 3: 0.015
       Any other film: 0.015
   comment_posted: true
-  official_score: null
+  official_score: -15.8707121238346
   missed_window: false
 current:
   version: 1
@@ -46,6 +46,6 @@ current:
 next_review: null
 tripwires: []
 resolution:
-  outcome: null
-  date: null
-  source: null
+  outcome: 'Jumanji: Open World'
+  date: '2026-12-27'
+  source: 'Metaculus API: question 47361 resolution'

@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T23:18:42Z -> 2026-12-16T02:18:42Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-16 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 34.0%, IQR [26.0%, 42.0%] (v1, 2026-12-16) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -70,3 +70,7 @@ The one thing that matters is the track and timing of next week's storm. A power
 **Date**: 2026-12-16
 **Forecast**: Median 34.0%, IQR [26.0%, 42.0%]
 **Thesis**: Climatology gives about 38–40% for at least 0.1 inch of snow on one of the two days (7.9 measurable-snow December days at MSP). A strong El Niño and the CPC's warm Christmas-week outlook trim that, while an active but low-confidence storm pattern next week (NWS AFD) keeps it from falling far. The track and timing of that storm is the swing factor.
+
+## Resolution — 2026-12-27
+
+Resolved **yes** (synced from the Metaculus API). The bot's forecast was 34.0% [26.0%, 42.0%]. Official spot peer score: +16.45.

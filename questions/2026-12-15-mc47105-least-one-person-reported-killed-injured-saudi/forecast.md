@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T04:10:12Z -> 2026-12-15T07:10:12Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 32.0%, IQR [24.0%, 41.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -72,3 +72,7 @@ Net: ≈32%. My uncertainty about the true per-day rate is wide, so the IQR is 2
 **Date**: 2026-12-15
 **Forecast**: Median 32.0%, IQR [24.0%, 41.0%]
 **Thesis**: Saudi-reported injuries from Houthi fire occurred on 3 of the first 14 December days, about 38% for a two-day window, and none since 9 Dec despite daily attacks. A small chance of an Oman-mediated truce trims the estimate further. The forecast is most sensitive to whether the injury clusters seen on 3 and 8–9 Dec recur around 24–25 Dec.
+
+## Resolution — 2026-12-27
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 32.0% [24.0%, 41.0%]. Official spot peer score: +19.68.

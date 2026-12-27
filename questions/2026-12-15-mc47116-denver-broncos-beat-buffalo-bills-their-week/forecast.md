@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-15T11:31:05Z -> 2026-12-15T14:31:05Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-15 / 2026-12-15 / 2026-12-26 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 48.0%, IQR [43.0%, 53.0%] (v1, 2026-12-15) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -68,3 +68,7 @@ A significant injury to Josh Allen or Bo Nix in Week 15, or to Buffalo's pass ru
 **Date**: 2026-12-15
 **Forecast**: Median 48.0%, IQR [43.0%, 53.0%]
 **Thesis**: The sportsbook line (Bills −1, ML −116/−106, about 49% Denver with the vig removed) is the anchor. I take off about 1 pp because Denver's record rests on one-score luck and a negative yardage differential, and a tie (about 0.3%) counts as NO. The forecast is most sensitive to Week 15 injury news for Allen or Nix.
+
+## Resolution — 2026-12-27
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 48.0% [43.0%, 53.0%]. Official spot peer score: -1.47.
