@@ -1,6 +1,6 @@
 # Question index
 
-_Regenerated 2026-12-27 by `scripts/status.py --index`._
+_Regenerated 2026-12-28 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
@@ -311,3 +311,4 @@ _Regenerated 2026-12-27 by `scripts/status.py --index`._
 | [Will a named tropical cyclone be present in the South Pacific (RSMC Nadi area of responsibility) at any point between 24 and 26 December 2026?](questions/2026-12-16-mc47125-named-tropical-cyclone-present-south-pacific-rsmc/forecast.md) | binary | 38.0% [28.0%, 48.0%] | 1 | — | 2026-12-26 | — | resolved |
 | [On December 26, 2026, which model will SpaceXSI's (formerly xAI) developer docs list as its flagship model?](questions/2026-12-16-mc47126-december-26-2026-which-model-spacexsi-s/forecast.md) | multiple_choice | 0.8 [0.72, 0.86] | 1 | — | 2026-12-26 | — | resolved |
 | [Will WHO publish a Disease Outbreak News item on the Telangana Nipah outbreak before 27 December 2026?](questions/2026-12-16-mc47127-who-publish-disease-outbreak-news-item-telangana/forecast.md) | binary | 30.0% [20.0%, 40.0%] | 1 | — | 2026-12-26 | — | resolved |
+| [What will the high discount rate be at the January 7, 2027 4-week Treasury bill auction?](questions/2026-12-28-mc47342-high-discount-rate-january-7-2027-4/forecast.md) | discrete | 4.267 [4.243, 4.29] | 1 | — | 2027-01-07 | — | open |
