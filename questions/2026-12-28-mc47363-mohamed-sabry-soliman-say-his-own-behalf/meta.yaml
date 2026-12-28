@@ -1,0 +1,54 @@
+slug: 2026-12-28-mc47363-mohamed-sabry-soliman-say-his-own-behalf
+title: What will Mohamed Sabry Soliman say on his own behalf at his January 7, 2027 federal sentencing
+  hearing?
+source: metaculus
+url: https://www.metaculus.com/questions/47363/
+post_id: 47363
+question_id: 47608
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T08:58:39Z'
+  closes: '2026-12-28T11:58:39Z'
+  submitted: '2026-12-28T09:11:26+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      ? Soliman made no statement on his own behalf (he declined the invitation, said nothing, or answered
+        only procedural questions)
+      : 0.28
+      ? Soliman made a statement on his own behalf that contained no reference to Israel, Zionism or Zionists,
+        Gaza, Palestine or Palestinians, Jewish people or Judaism, or the Israel–Hamas war
+      : 0.12
+      Soliman made a statement on his own behalf that contained at least one such reference: 0.6
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.6
+  iqr:
+  - 0.5
+  - 0.69
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
