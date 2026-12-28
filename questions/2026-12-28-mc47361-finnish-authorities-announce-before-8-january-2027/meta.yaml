@@ -1,0 +1,47 @@
+slug: 2026-12-28-mc47361-finnish-authorities-announce-before-8-january-2027
+title: Will Finnish authorities announce before 8 January 2027 that a territorial violation occurred off
+  Porvoo on 25 December 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47361/
+post_id: 47361
+question_id: 47606
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T08:48:21Z'
+  closes: '2026-12-28T11:48:21Z'
+  submitted: '2026-12-28T08:55:50+00:00'
+  submitted_forecast:
+    probability_yes: 0.31
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.31
+  iqr:
+  - 0.21
+  - 0.42
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

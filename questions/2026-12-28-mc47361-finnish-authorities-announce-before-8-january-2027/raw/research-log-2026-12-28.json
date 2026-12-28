@@ -1,0 +1,15 @@
+{"searches": [
+ {"category": "resolution_source", "query": "Rajavartiolaitos epäilty alueloukkaus Porvoo An-124 esitutkinta joulukuu 2026", "by": "main", "status": "done", "finding": "Pretrial investigation opened 26 Dec; results when complete; no timetable"},
+ {"category": "news", "query": "Finland airspace violation Porvoo Russian An-124 Border Guard investigation 27 December 2026", "by": "main", "status": "done", "finding": "No conclusion reported; still suspected"},
+ {"category": "base_rate", "query": "Rajavartiolaitos alueloukkaus esitutkinta valmistunut venäläinen kone Porvoo \"voidaan pitää selvitettynä\" syyttäjä", "by": "main", "status": "done", "finding": "Prior completed cases found, including four aircraft in June 2024"},
+ {"category": "base_rate", "query": "Rajavartiolaitos alueloukkaus tutkinta valmistui 2025 2026 venäläinen sotilaskone Suomenlahti alueloukkaus vahvistui", "by": "main", "status": "done", "finding": "List of 2025-26 cases, few outcomes"},
+ {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Finland airspace violation Russia December 2026", "by": "main", "status": "done", "finding": "No matching market found"},
+ {"category": "base_rate", "query": "Rajavartiolaitos toukokuun 2025 Porvoo alueloukkaus esitutkinta päättyi Venäjän valtionilma-alus loukkasi syyttäjä päätti rajoittaa esitutkinnan", "by": "main", "status": "done", "finding": "23 May 2025 case concluded 12 June 2025 (20 days); 17 July 2019 case took 8 days"},
+ {"category": "base_rate", "query": "Rajavartiolaitos Hanko 2026 venäläiskoneen ilmatilaloukkaus esitutkinta valmis alueloukkaus tapahtui", "by": "main", "status": "done", "finding": "21 Nov 2026 helicopter case reported complete 3 Dec 2026 (12 days)"},
+ {"category": "disconfirmation", "query": "alueloukkaus Porvoo An-124 Häkkänen Valtonen Orpo \"loukkasi Suomen ilmatilaa\" Rajavartiolaitos vahvistaa suurlähettiläs", "by": "main", "status": "done", "finding": "No official statement of an established violation yet", "tests": "that no authority will state the violation as established before 8 January, because the investigation outlasts the holiday window"},
+ {"category": "base_rate", "query": "Rajavartiolaitos esitutkinta valmistunut venäläinen IL-20 Utö elokuu 2026 alueloukkaus tutkinnan tulos", "by": "main", "status": "done", "finding": "No conclusion found for the 20 Aug 2026 case"},
+ {"category": "base_rate", "query": "esitutkinta valmistunut Suomenlahden merivartiosto ilmatilaloukkaus IL-18 toukokuu 2026 kesäkuu 2025 elokuu IL-20 \"esitutkinta\" valmis syyskuu 2026", "by": "main", "status": "done", "finding": "27 May 2026 case concluded 9 June 2026 (13 days)"}
+], "adjustments": [
+ {"event": "Christmas, New Year and Epiphany leave about 7 working days in the window", "date": "2027-01-07", "effect": "-13 pp", "sources": [1, 3, 4]},
+ {"event": "Border Guard conclusions sometimes keep the word suspected instead of an explicit violation finding", "date": "2026-12-03", "effect": "-6 pp", "sources": [3, 4, 5]}
+]}
