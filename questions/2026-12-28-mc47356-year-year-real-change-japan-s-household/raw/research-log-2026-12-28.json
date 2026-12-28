@@ -1,0 +1,33 @@
+{"searches": [
+ {"category":"consensus","query":"11月 家計調査 消費支出 実質 前年同月比 予想 2027年1月8日 発表 民間予測","by":"main","status":"done","finding":"no published consensus for November 2026 found"},
+ {"category":"resolution_source","query":"fetch: stat.go.jp fies_mr.pdf (October 2026 report)","by":"main","status":"done","finding":"Oct 2026 real -1.4% y/y, SA index 95.6; Nov 2025 SA index 102.1, 314,242 yen"},
+ {"category":"consensus","query":"Japan household spending November 2026 forecast year-on-year consensus January 8 2027","by":"main","status":"done","finding":"no consensus yet; September missed -3.1% consensus with -6.8%"},
+ {"category":"resolution_source","query":"2026年11月 全国消費者物価指数 持家の帰属家賃を除く総合 前年同月比 生鮮食品 電気代 12月18日","by":"main","status":"done","finding":"Nov CPI 2.5%, core 2.6%, electricity +10.2%"},
+ {"category":"consensus","query":"大和総研 2026年10月 消費統計 11月の個人消費 見通し 家計調査","by":"main","status":"done","finding":"Daiwa sees November consumption down from October"},
+ {"category":"consensus","query":"Japan household spending October 2026 fell 1.4% economists forecast November outlook December 8 2026","by":"main","status":"done","finding":"October beat consensus; no November outlook"},
+ {"category":"resolution_source","query":"2026年11月 CPI 「持家の帰属家賃を除く総合」 2.9% 実質賃金 11月","by":"main","status":"done","finding":"2.9% not in results; confirmed later in Takumori's note"},
+ {"category":"news","query":"商業動態統計 2026年11月 速報 小売業販売額 前年同月比 12月25日","by":"main","status":"done","finding":"nothing for November 2026; scout-1 found it"},
+ {"category":"news","query":"景気ウォッチャー 家計動向 11月 2026 消費 JCB消費NOW 11月前半 後半","by":"main","status":"done","finding":"Watchers DI 45.7 (-0.4); household DI fell"},
+ {"category":"markets","query":"Polymarket OR Kalshi OR Manifold Japan household spending November 2026","by":"main","status":"done","finding":"none found"},
+ {"category":"consensus","query":"宅森昭吉 家計調査 実質消費支出 前年同月比 予測 10月分 11月分 2026年12月","by":"main","status":"done","finding":"no earlier forecasts found"},
+ {"category":"upcoming_events","query":"Japan week ahead January 2027 household spending November data economists expect wages BOJ","by":"main","status":"done","finding":"no preview for the 8 January release"},
+ {"category":"disconfirmation","query":"家計調査 季節調整 残差季節性 2025年11月 自動車購入 サンプル要因 反動 2026年11月 消費支出 前月比 増加 見込み","by":"main","status":"done","finding":"nothing on residual seasonality; own backtest: ignoring the base (MAE 1.7) does no worse than full base effect (2.1)","tests":"the high November 2025 base passes through in full, giving about -6.5%"},
+ {"category":"news","query":"商業動態統計速報 2026年11月 小売業販売額 前年同月比","by":"scout-1","status":"done","finding":"Nov retail sales +2.2% y/y, -0.9% m/m SA (Oct +3.7%, +1.9%)"},
+ {"category":"news","query":"全国百貨店売上高 2026年11月 日本百貨店協会","by":"scout-1","status":"done","finding":"-1.0% y/y; domestic +0.9%, duty-free -17.8%"},
+ {"category":"news","query":"新車販売台数 2026年11月 前年同月比 自販連 全軽自協","by":"scout-1","status":"done","finding":"-3.6% y/y (Oct -3.4%)"},
+ {"category":"news","query":"スーパー売上高 2026年11月 既存店 全国スーパーマーケット協会 チェーンストア協会","by":"scout-1","status":"done","finding":"-0.1% y/y (Oct +1.4%)"},
+ {"category":"consensus","query":"消費支出 2026年11月 予測 家計調査 民間予測 実質 前年比","by":"scout-2","status":"done","finding":"Takumori (28 Dec): about -3.4% y/y, +3.1% m/m"},
+ {"category":"news","query":"景気ウォッチャー調査 2026年11月 家計動向関連 現状判断DI 12月発表","by":"scout-2","status":"done","finding":"household current DI 42.5 (Oct 44.3)"},
+ {"category":"news","query":"消費動向調査 2026年11月 消費者態度指数","by":"scout-2","status":"done","finding":"34.5, down 0.5 (search summary only)"},
+ {"category":"news","query":"JCB消費NOW 2026年11月 消費動向","by":"scout-2","status":"done","finding":"only via Daiwa: lodging, dining, electronics down; supermarkets up"},
+ {"category":"base_rate","query":"Japan household spending November 2025 2.9% real year-on-year automobiles travel food Family Income and Expenditure Survey","by":"scout-3","status":"done","finding":"+2.9% vs -0.9% consensus; transport and communication +20.4%"},
+ {"category":"base_rate","query":"家計調査 2026年 消費支出 実質 前年同月比 市場予想 中央値 季節調整値 前月比 9月 8月 7月","by":"scout-3","status":"done","finding":"12 consensus misses: MAE 2.2, RMSE 2.6, mean -0.9"},
+ {"category":"base_rate","query":"Japan December 2025 household spending falls 2.6% month-on-month forecast February 2026 Reuters","by":"scout-3","status":"done","finding":"-2.6% vs 0.0% consensus"},
+ {"category":"disconfirmation","query":"消費税減税 食料品 2027年 買い控え 家計調査 2026年10月 消費支出","by":"scout-4","status":"done","finding":"food tax cut due April 2027; no evidence it moved November spending","tests":"the seasonally adjusted index stays near its August-October level"},
+ {"category":"disconfirmation","query":"全国百貨店売上高 2026年11月 スーパー 外食 既存店 冬物衣料 暖冬 12月発表","by":"scout-4","status":"done","finding":"cooler weather helped winter goods at one chain; no strong case for either tail","tests":"the seasonally adjusted index stays near its August-October level"}
+],
+ "adjustments": [
+  {"event":"High November 2025 base (+2.9% y/y, SA index 102.1), passed through about half to two thirds","date":"2026-01-09","effect":"-1.6 on the median versus the three-month average of -3.8","sources":[1,2]},
+  {"event":"Retail sales fell 0.9% m/m in November 2026","date":"2026-12-28","effect":"-0.2 on the median","sources":[3,4]},
+  {"event":"Takumori forecast of about -3.4% y/y","date":"2026-12-28","effect":"+0.5 on the median","sources":[5]}
+ ]}
