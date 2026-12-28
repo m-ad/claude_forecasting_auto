@@ -1,0 +1,47 @@
+slug: 2026-12-28-mc47367-los-bronces-under-sma-total-stoppage-order
+title: Will Los Bronces be under an SMA total-stoppage order authorised by Chile's Second Environmental
+  Tribunal on 8 January 2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47367/
+post_id: 47367
+question_id: 47612
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T11:15:29Z'
+  closes: '2026-12-28T14:15:29Z'
+  submitted: '2026-12-28T12:16:38+00:00'
+  submitted_forecast:
+    probability_yes: 0.98
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.98
+  iqr:
+  - 0.97
+  - 0.99
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
