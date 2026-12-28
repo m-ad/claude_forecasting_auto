@@ -1,0 +1,69 @@
+slug: 2026-12-28-mc47348-destatis-report-as-revised-october-2026-real
+title: What will Destatis report as the revised October 2026 real retail turnover month-on-month change
+  in its 7 January 2027 release?
+source: metaculus
+url: https://www.metaculus.com/questions/47348/
+post_id: 47348
+question_id: 47593
+type: discrete
+unit: '%'
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T04:36:58Z'
+  closes: '2026-12-28T07:36:58Z'
+  submitted: '2026-12-28T05:13:45+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.001
+    - 0.003424373645825874
+    - 0.005907041433123296
+    - 0.008508788241242574
+    - 0.011353780988695439
+    - 0.014695658801157342
+    - 0.019052537186724162
+    - 0.025482784719308038
+    - 0.036148359535158284
+    - 0.05546555204397347
+    - 0.08734553480118723
+    - 0.12696306768180476
+    - 0.2058773002171435
+    - 0.3885702660359153
+    - 0.6826205970643829
+    - 0.8330302681842121
+    - 0.9017352881583784
+    - 0.9341234313295443
+    - 0.9629201012542083
+    - 0.9797685490699758
+    - 0.989571286678745
+    - 0.9957566360514991
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.79
+  iqr:
+  - 0.7
+  - 0.88
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
