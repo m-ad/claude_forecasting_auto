@@ -1,0 +1,79 @@
+slug: 2026-12-28-mc47352-percentage-uk-population-aged-16-over-ons
+title: What percentage of the UK population aged 16 and over will the ONS estimate identified as lesbian,
+  gay or bisexual in 2025?
+source: metaculus
+url: https://www.metaculus.com/questions/47352/
+post_id: 47352
+question_id: 47597
+type: discrete
+unit: '%'
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-07'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T05:43:48Z'
+  closes: '2026-12-28T08:43:48Z'
+  submitted: '2026-12-28T06:18:18+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.0016129035388746096
+    - 0.0032258078573963018
+    - 0.004838714897153699
+    - 0.0064516314349569665
+    - 0.00806458112419776
+    - 0.009677646523325046
+    - 0.011291115789639755
+    - 0.012905994690947846
+    - 0.014525793701827676
+    - 0.01616276558250116
+    - 0.017859676668318353
+    - 0.01976579613668472
+    - 0.0224021246097236
+    - 0.027587132939696377
+    - 0.041667908059143284
+    - 0.08450409206009127
+    - 0.16037404396974997
+    - 0.29746468144655575
+    - 0.48710013464741736
+    - 0.6815572848370653
+    - 0.8181796517050035
+    - 0.902879476718727
+    - 0.9530660626881942
+    - 0.9775101545350415
+    - 0.9866389249582144
+    - 0.9907259989626893
+    - 0.9931533818594727
+    - 0.9950344060816768
+    - 0.9967355728593813
+    - 0.9983775318275517
+    - 1.0
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 3.86
+  iqr:
+  - 3.73
+  - 3.99
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

@@ -1,0 +1,305 @@
+{
+ "searches": [
+  {
+   "category": "resolution_source",
+   "query": "ONS \"Sexual orientation, UK: 2025\" release January 2027",
+   "by": "main",
+   "status": "done",
+   "finding": "2025 edition unpublished; ONS calendar page confirms 7 Jan 2027 09:30; last value 3.7% (2024)"
+  },
+  {
+   "category": "schedule",
+   "query": "gov.uk official statistics announcement \"Sexual orientation, UK: 2025\"",
+   "by": "main",
+   "status": "done",
+   "finding": "GOV.UK page fetched: 7 January 2027 9:30am, confirmed, APS-based"
+  },
+  {
+   "category": "news",
+   "query": "ONS annual population survey quality update September 2026 sample size 184,000 2025 reweighting",
+   "by": "main",
+   "status": "done",
+   "finding": "APS still on 2022-based weights; 184,000 individuals in 2025; under-50 share of responses up 2023-2025"
+  },
+  {
+   "category": "markets",
+   "query": "Metaculus OR Polymarket OR Manifold ONS sexual orientation UK 2025 percentage lesbian gay bisexual forecast",
+   "by": "main",
+   "status": "done",
+   "finding": "none found"
+  },
+  {
+   "category": "consensus",
+   "query": "Annual Population Survey 2025 calendar year sexual orientation Wales LGB percentage StatsWales January to December 2025",
+   "by": "main",
+   "status": "done",
+   "finding": "no 2025 figure published"
+  },
+  {
+   "category": "other",
+   "query": "Adult smoking habits in the UK 2025 ONS sexual orientation annual population survey 2025 data published 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "bulletin out 6 Oct 2026; no sexual orientation breakdown"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "fewer young people identifying bisexual 2025 decline LGBT identification UK survey 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "UK 16-24 LGB 10.4% (2023) to 8.0% (2024); US high-school LGB falls 2023 to 2025; Gallup adults flat at 9% in 2025",
+   "tests": "that the upward trend resumed in 2025 (the positive drift added to the last value)"
+  },
+  {
+   "category": "other",
+   "query": "Labour Force Survey 2025 interviewed face-to-face boost response rate respondent composition younger adults APS January to December 2025 dataset",
+   "by": "main",
+   "status": "done",
+   "finding": "LFS achieved sample recovering through 2025 (65,590 individuals in Q4)"
+  },
+  {
+   "category": "other",
+   "query": "Annual Population Survey January to December 2025 \"sexual orientation\" OR \"sexual identity\" lesbian gay bisexual per cent employment OR wellbeing OR housing 2026 release",
+   "by": "main",
+   "status": "done",
+   "finding": "no 2025 APS sexual orientation data published"
+  },
+  {
+   "category": "consensus",
+   "query": "GP Patient Survey 2026 sexual orientation gay or lesbian bisexual percentage respondents national results 2025 comparison",
+   "by": "main",
+   "status": "done",
+   "finding": "nothing usable"
+  },
+  {
+   "category": "base_rate",
+   "query": "ONS sexual orientation UK 2021 and 2022 bulletin LGB 3.3% 2022 3.1% 2021 not statistically significant",
+   "by": "main",
+   "status": "done",
+   "finding": "3.3% in 2022 vs 2.1% in 2017"
+  },
+  {
+   "category": "consensus",
+   "query": "Scottish Surveys Core Questions 2024 sexual orientation gay lesbian bisexual percentage of adults Scottish Household Survey 2025",
+   "by": "main",
+   "status": "done",
+   "finding": "no figure in results"
+  },
+  {
+   "category": "consensus",
+   "query": "GP Patient Survey 2025 national report PDF \"sexual orientation\" \"gay or lesbian\" \"bisexual\" % Ipsos NHS England demographics profile",
+   "by": "main",
+   "status": "done",
+   "finding": "no percentages found"
+  },
+  {
+   "category": "consensus",
+   "query": "gp-patient.co.uk 2025 national report OR \"national results and trends\" Excel download sexual orientation heterosexual 2024 2025",
+   "by": "main",
+   "status": "done",
+   "finding": "files exist, links not reachable"
+  },
+  {
+   "category": "other",
+   "query": "UK adults identify gay lesbian bisexual share 2025 survey trend plateau \"2025\" YouGov OR Natsal OR \"British Social Attitudes\" OR \"Understanding Society\" LGB prevalence",
+   "by": "main",
+   "status": "done",
+   "finding": "no 2025 UK adult figure found"
+  },
+  {
+   "category": "resolution_source",
+   "query": "ONS \"Sexual orientation, UK: 2024\" bulletin lesbian gay bisexual 3.7% Annual Population Survey",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "3.7% (2024)"
+  },
+  {
+   "category": "base_rate",
+   "query": "\"Sexual orientation, UK: 2020\" ONS bulletin 3.1% lesbian gay bisexual",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "2020 3.1%, 2019 2.7%"
+  },
+  {
+   "category": "base_rate",
+   "query": "ONS \"Sexual identity, UK\" 2015 2016 2017 2018 bulletin percentage identifying as LGB first estimate",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "first published: 1.7, 2.0, 2.0, 2.2"
+  },
+  {
+   "category": "resolution_source",
+   "query": "ONS sexual orientation by age and sex dataset coefficient of variation confidence interval 2023 2024 sample size Annual Population Survey respondents",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "dataset workbook found and read by main: CIs by sex and age"
+  },
+  {
+   "category": "schedule",
+   "query": "ONS sexual orientation 2025 release January 2027 APS response fall, revision, correction sexual orientation estimates",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "next release 7 January 2027"
+  },
+  {
+   "category": "base_rate",
+   "query": "\"sexual orientation\" UK 2023 3.8% \"3.3%\" 2022 ONS news confidence interval increase Annual Population Survey January 2025",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "2023 3.8%, released 29 Jan 2025"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "ONS sexual orientation 2024 estimate 3.7% compared with 3.8% in 2023 slight fall reaction December 2025",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "headline slipped 0.1 pp in 2024",
+   "tests": "that the upward trend resumed in 2025 (the positive drift added to the last value)"
+  },
+  {
+   "category": "base_rate",
+   "query": "\"lesbian, gay or bisexual\" UK 2023 \"3.8%\" ONS confidence interval \"3.6\" OR \"4.0\" sample respondents 2023 estimate",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "no headline CI in text"
+  },
+  {
+   "category": "consensus",
+   "query": "GP Patient Survey 2026 results sexual orientation percentage gay lesbian bisexual 2025 2026 England",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "not found"
+  },
+  {
+   "category": "consensus",
+   "query": "Scottish Surveys Core Questions 2024 sexual orientation LGB+ percentage adults 2023 2025",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "LGB+ 3.9% +/-0.4 in 2024 vs 4.3% in 2022"
+  },
+  {
+   "category": "consensus",
+   "query": "National Survey for Wales sexual orientation lesbian gay bisexual percentage 2024-25 2025-26",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "not found"
+  },
+  {
+   "category": "consensus",
+   "query": "Crime Survey for England and Wales year ending March 2025 sexual orientation gay lesbian bisexual percentage adults population",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no population share"
+  },
+  {
+   "category": "consensus",
+   "query": "Scottish Household Survey 2024 OR 2025 \"LGB+\" percentage of adults key findings sexual orientation",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "SHS 3.1% +/-0.5 (2024)"
+  },
+  {
+   "category": "consensus",
+   "query": "Sport England Active Lives Adult Survey November 2024-25 gay lesbian bisexual percentage of population sample",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "not found"
+  },
+  {
+   "category": "consensus",
+   "query": "Civil Service Statistics 2025 sexual orientation \"LGBO\" percentage civil servants 2024 2023",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "6.4% (2023), 6.9% (2024), 7.2% (Mar 2025)"
+  },
+  {
+   "category": "consensus",
+   "query": "NISRA Northern Ireland 2024/25 survey sexual orientation lesbian gay bisexual percentage adults Continuous Household Survey",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no 2025 figure"
+  },
+  {
+   "category": "resolution_source",
+   "query": "ONS \"Sexual orientation, UK: 2024\" bulletin lesbian gay or bisexual percentage",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "3.7% (2024)"
+  },
+  {
+   "category": "other",
+   "query": "ONS adult smoking habits in the UK 2025 sexual orientation Annual Population Survey",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "no sexual orientation table seen"
+  },
+  {
+   "category": "news",
+   "query": "Annual Population Survey 2025 reweighting sample boost mode change quality impact ONS 2026",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "no reweighting break for 2025; Scottish boost kept through Q4 2025"
+  },
+  {
+   "category": "consensus",
+   "query": "\"2025\" sexual orientation LGB percentage Scottish Household Survey OR \"Health Survey for England\" OR \"National Survey for Wales\" results published 2026 bisexual",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "nothing for 2025"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "2025 fall in young people identifying as bisexual or LGBT survey data 2026 decline Gen Z identification UK",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "US youth declines; no 2025 UK evidence",
+   "tests": "that the upward trend resumed in 2025 (the positive drift added to the last value)"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "GP Patient Survey 2026 results sexual orientation percentage heterosexual lesbian gay bisexual England 2025 vs 2026",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "not found",
+   "tests": "that the upward trend resumed in 2025 (the positive drift added to the last value)"
+  },
+  {
+   "category": "other",
+   "query": "ONS user requested data 2026 sexual orientation \"Annual Population Survey\" \"January to December 2025\" estimates by sexual identity",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "none found"
+  },
+  {
+   "category": "other",
+   "query": "gov.wales OR gov.scot 2026 \"sexual orientation\" \"Annual Population Survey\" 2025 data LGB+ Wales Scotland published",
+   "by": "scout-3",
+   "status": "done",
+   "finding": "none found"
+  }
+ ],
+ "adjustments": [
+  {
+   "event": "Long-run rise in LGB identification 2012-2024 (about +0.18 pp a year), applied at roughly half strength to a smoothed 2024 level",
+   "date": "2025-12-09",
+   "effect": "+0.22 pp on the median versus the last value of 3.7",
+   "sources": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "event": "Fall in LGB identification at ages 16-24 from 10.4% to 8.0%, echoed in 2025 US youth data",
+   "date": "2025-12-09",
+   "effect": "-0.06 pp on the median",
+   "sources": [
+    1,
+    2,
+    8,
+    9
+   ]
+  }
+ ]
+}
