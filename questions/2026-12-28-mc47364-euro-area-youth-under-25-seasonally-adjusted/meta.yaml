@@ -1,0 +1,64 @@
+slug: 2026-12-28-mc47364-euro-area-youth-under-25-seasonally-adjusted
+title: What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?
+source: metaculus
+url: https://www.metaculus.com/questions/47364/
+post_id: 47364
+question_id: 47609
+type: discrete
+unit: '%'
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-07'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T09:36:38Z'
+  closes: '2026-12-28T12:36:38Z'
+  submitted: '2026-12-28T11:17:16+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.001
+    - 0.004663084019721785
+    - 0.009809208650257636
+    - 0.019460412871612178
+    - 0.04279684052624212
+    - 0.09211114756409534
+    - 0.17824679057925572
+    - 0.3281085343733957
+    - 0.5373355782405924
+    - 0.7247397282969947
+    - 0.8442342103369839
+    - 0.9124291802104436
+    - 0.9557480794728427
+    - 0.9768690370109283
+    - 0.9864944628250187
+    - 0.9918909188525167
+    - 0.995731623838192
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 15.73
+  iqr:
+  - 15.61
+  - 15.86
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
