@@ -1,0 +1,30 @@
+{"searches": [
+ {"category": "resolution_source", "query": "NVDA stock closing price December 24 2026", "by": "main", "status": "done", "finding": "Close $141.83 on 2026-12-24 (stockanalysis history table opened); pre-market $138.29 at 06:12 ET 2026-12-28"},
+ {"category": "news", "query": "Nvidia stock premarket Monday December 28 2026", "by": "main", "status": "done", "finding": "Pre-market $137.50-138.3, about -2.5 to -3%; export rules and Cuba strike cited"},
+ {"category": "news", "query": "Nvidia Jensen Huang DOJ SEC Megaspeed news December 27 2026", "by": "main", "status": "done", "finding": "Probes disclosed in Dec 9 10-Q; nothing newer than about Dec 10 in results"},
+ {"category": "news", "query": "stock futures Monday December 28 2026 Nasdaq VIX", "by": "main", "status": "done", "finding": "Nasdaq-100 futures -1.18%, S&P -0.56% early Monday (CNBC); no reliable VIX reading"},
+ {"category": "consensus", "query": "Nvidia analyst price target December 2026", "by": "main", "status": "done", "finding": "12-month targets median about $200, lowest $151; little use at a 9-session horizon"},
+ {"category": "news", "query": "why Nvidia stock jumped December 17 2026", "by": "main", "status": "done", "finding": "Anthropic chip-deal report, Lutnick testimony, chip index +8.65%"},
+ {"category": "upcoming_events", "query": "December 2026 jobs report forecast payrolls January 8 2027", "by": "main", "status": "done", "finding": "Due 2027-01-08 08:30 ET; no consensus published yet; prior -6K"},
+ {"category": "news", "query": "Trump tighter AI chip export controls bill becomes law without signature Nvidia December 2026", "by": "main", "status": "done", "finding": "House passed 331-0 on Dec 21; CNBC live blog says Trump will let it become law unsigned"},
+ {"category": "upcoming_events", "query": "Nvidia CES 2027 Jensen Huang featured guest January", "by": "main", "status": "done", "finding": "Only CES 2026 results"},
+ {"category": "news", "query": "SpaceX Nvidia $250 billion chip order report December 2026", "by": "main", "status": "done", "finding": "NYT Dec 23, single source, unconfirmed by either company"},
+ {"category": "schedule", "query": "NYSE Nasdaq holiday schedule January 1 2027 market closed", "by": "main", "status": "done", "finding": "Closed Jan 1; so 9 sessions Dec 28 - Jan 8"},
+ {"category": "disconfirmation", "query": "Nvidia options traders implied volatility falls volatility crush late December 2026", "by": "main", "status": "done", "finding": "IV30 about 61-63% mid-December, since fallen to about 46-48% on Dec 24: supports narrower width than realised", "tests": "that the next 9 sessions are calmer than December's realised volatility, as options imply"},
+ {"category": "news", "query": "Singapore charges Megaspeed Nvidia December 28 2026", "by": "main", "status": "done", "finding": "Charges scheduled for Dec 28 and pre-announced Dec 24; against Megaspeed, not Nvidia"},
+ {"category": "markets", "query": "Polymarket Nvidia NVDA close above January 2027", "by": "main", "status": "done", "finding": "No Jan 8 market; mirror page: any close above $165.05 by Jan 29 at 25%, $10K volume, undated"},
+ {"category": "news", "query": "Musk denies SpaceX $250 billion Nvidia chips report", "by": "main", "status": "done", "finding": "Denials found concern other reports (Broadcom chip, $52B Foxconn order), not the $250B one"},
+ {"category": "markets", "query": "NVDA implied volatility IV30 December 2026", "by": "scout-1", "status": "done", "finding": "IV30 46.4% OptionCharts, 47.6% Market Chameleon, 45.9% AlphaQuery on Dec 24; 54% OptionScout Dec 28"},
+ {"category": "markets", "query": "NVIDIA options expected move January 8, 2027 weekly expiry", "by": "scout-1", "status": "done", "finding": "Jan 8 expiry IV 45.28%, expected move +/-$10.25 around $138.18"},
+ {"category": "markets", "query": "Polymarket OR Kalshi NVDA price January 2027", "by": "scout-1", "status": "done", "finding": "None for Jan 8"},
+ {"category": "news", "query": "Nvidia stock December 2026 plunge OR surge why shares moved this month", "by": "scout-1", "status": "done", "finding": "China curbs, Anthropic, SpaceX, probes"},
+ {"category": "upcoming_events", "query": "Nvidia CES January 2027 keynote Jensen Huang date, NVDA stock outlook week", "by": "scout-1", "status": "done", "finding": "No confirmed CES 2027 keynote"},
+ {"category": "base_rate", "query": "WebFetch stockanalysis.com NVDA history, closes Oct 15 - Dec 24 2026 (page fetch, analysed in model.py)", "by": "main", "status": "done", "finding": "Daily sd last 20 sessions 4.4%; five non-overlapping 9-session log moves +10.6%, -17.9%, -2.3%, -28.0%, -7.1%"},
+ {"category": "disconfirmation", "query": "Nvidia stock risk January 2027 indictment charges, board, buyback, analyst downgrade, short report", "by": "scout-2", "status": "done", "finding": "No scheduled jump trigger found; realised daily vol 4.6-4.8% in December, 3.4% without Dec 17", "tests": "no jump over 15% in the 9 sessions"},
+ {"category": "news", "query": "Nvidia investigation Megaspeed SEC DOJ Jensen Huang latest December 24-28 2026", "by": "scout-2", "status": "done", "finding": "Probes ongoing; no charges against Nvidia found"},
+ {"category": "upcoming_events", "query": "Nvidia export control bill Trump sign or veto NDAA chip December 27 2026", "by": "scout-2", "status": "done", "finding": "Trump said Dec 27 he will let it become law unsigned (CNBC)"}
+],
+ "adjustments": [
+  {"event": "Trump lets the chip export bill become law, Cuba strike, pre-market sell-off", "date": "2026-12-28", "effect": "-2.4% on the median (141.83 to 138.4)", "sources": [3, 4, 5]},
+  {"event": "Options implied volatility for Jan 8 below December realised volatility", "date": "2026-12-28", "effect": "IQR half-width from about 8.5% to 5.5%", "sources": [2, 6]}
+ ]}
