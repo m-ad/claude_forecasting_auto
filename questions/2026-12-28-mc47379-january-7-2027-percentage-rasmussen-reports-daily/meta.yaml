@@ -1,0 +1,63 @@
+slug: 2026-12-28-mc47379-january-7-2027-percentage-rasmussen-reports-daily
+title: On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show
+  approving of President Trump's job performance?
+source: metaculus
+url: https://www.metaculus.com/questions/47379/
+post_id: 47379
+question_id: 47624
+type: discrete
+unit: '%'
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-29'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T23:02:27Z'
+  closes: '2026-12-29T02:02:27Z'
+  submitted: '2026-12-28T23:16:37+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.001
+    - 0.004404157846376771
+    - 0.00805417458429978
+    - 0.01273009504956163
+    - 0.021686838759199828
+    - 0.04850631867034143
+    - 0.11579451652369373
+    - 0.24545099815331578
+    - 0.45716236124250687
+    - 0.6875101692452954
+    - 0.8399650228053512
+    - 0.9222114999276246
+    - 0.9697134373783453
+    - 0.9871470064092998
+    - 0.9945153682721732
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 41.7
+  iqr:
+  - 40.6
+  - 42.8
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

@@ -1,0 +1,25 @@
+{"searches": [
+ {"category": "resolution_source", "query": "Rasmussen Reports Daily Presidential Tracking Poll December 28 2026 Trump approve", "by": "main", "status": "done", "finding": "Release page prez_track_dec28 fetched directly: 41% approve, 57% disapprove, index -22 on 28 Dec 2026"},
+ {"category": "resolution_source", "query": "Trump Approval Index History Second Term Rasmussen total approve December 2026", "by": "main", "status": "done", "finding": "Search gave nothing current; history table fetched directly: 28 Dec 41, 24 Dec 40, 23 and 22 Dec 41, 21 Dec 43, 18 Dec 44"},
+ {"category": "news", "query": "Trump approval rating poll news December 28 2026", "by": "main", "status": "done", "finding": "No late-December polls surfaced"},
+ {"category": "news", "query": "Trump news late December 2026 economy gas prices tariffs voters", "by": "main", "status": "done", "finding": "Reuters/Ipsos 7 Dec: 32% overall approval, flat; nothing new for late December"},
+ {"category": "news", "query": "Rasmussen Trump approval falls 40% December 2026", "by": "main", "status": "done", "finding": "Nothing relevant on the Rasmussen drop itself"},
+ {"category": "markets", "query": "Kalshi Rasmussen Trump approval January 2027", "by": "main", "status": "done", "finding": "None found on Rasmussen; Kalshi markets found use averages"},
+ {"category": "markets", "query": "Polymarket Trump approval rating January 2027 Silver Bulletin", "by": "main", "status": "done", "finding": "None found for Rasmussen; Polymarket resolves on Silver Bulletin"},
+ {"category": "markets", "query": "Manifold Trump approval rating January 2027", "by": "main", "status": "done", "finding": "Only 'how low' markets on averages; undated, contradictory prices"},
+ {"category": "base_rate", "query": "Rasmussen daily tracking Trump approval January 7 2026", "by": "main", "status": "done", "finding": "Table: 44 on 29-31 Dec 2025, 45 on 7 Jan 2026. First table extraction returned the Disapprove column; re-fetched and corrected"},
+ {"category": "base_rate", "query": "Rasmussen presidential tracking poll day-to-day volatility rolling average house effect Trump second term", "by": "main", "status": "done", "finding": "No published volatility figure; computed from table: SD of 7-release change 1.67 since Sep, 1.95 since Feb"},
+ {"category": "disconfirmation", "query": "Trump approval new low January 2027 decline Republicans base eroding", "by": "main", "status": "done", "finding": "Several pollsters at record lows in December, which argues against full mean reversion", "tests": "mean reversion from 41% toward the autumn mean of about 42%"},
+ {"category": "schedule", "query": "Rasmussen Reports daily tracking poll holiday schedule New Year's Day no poll", "by": "main", "status": "done", "finding": "No official notice; table shows no polling on 1-2 Jan 2026"},
+ {"category": "consensus", "query": "Trump approval average Silver Bulletin RealClearPolling late December 2026", "by": "main", "status": "done", "finding": "Tracker fetched: Silver Bulletin net -23.1 on 27 Dec, 'back up'"},
+ {"category": "upcoming_events", "query": "January 2027 new Congress sworn in Democrats Trump first week of January agenda", "by": "main", "status": "done", "finding": "New Congress starts 3 Jan 2027 with Democratic control"},
+ {"category": "other", "query": "Rasmussen Reports Mark Mitchell Trump approval December 2026", "by": "main", "status": "done", "finding": "Nothing relevant"},
+ {"category": "news", "query": "Trump this week December 27 2026 White House news", "by": "main", "status": "done", "finding": "Surfaced the US strike on Cuba"},
+ {"category": "news", "query": "US strikes Cuba December 27 2026 Trump news conference", "by": "main", "status": "done", "finding": "Strike at 1:57 a.m. ET on 28 Dec 2026, Havana shipyard; further strikes possible"},
+ {"category": "disconfirmation", "query": "poll Americans support military action Cuba Trump approval rally effect December 2026", "by": "main", "status": "done", "finding": "No post-strike poll; YouGov Aug 2026 17% support force against Cuba, 58% oppose", "tests": "the Cuba strike does not move the median"},
+ {"category": "base_rate", "query": "Trump approval after Venezuela strike January 2026 polls rally bump Rasmussen", "by": "main", "status": "done", "finding": "Rasmussen essentially flat after 3 Jan 2026 operation; Reuters/Ipsos +3"},
+ {"category": "disconfirmation", "query": "Cuba strike Republicans MAGA reaction split snap poll December 28 2026", "by": "main", "status": "done", "finding": "Republican reaction split; no snap poll yet", "tests": "the Cuba strike does not move the median"}
+], "adjustments": [
+ {"event": "Rasmussen reading fell from 44 (18 Dec) to 40-41 (22-28 Dec), below the autumn mean of 42.2; partial mean reversion", "date": "2026-12-28", "effect": "+0.7 on the median versus the last value", "sources": [1, 2]},
+ {"event": "US strike on Cuba", "date": "2026-12-28", "effect": "median unchanged, tails slightly wider", "sources": [4, 5, 6]}
+]}
