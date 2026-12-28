@@ -1,0 +1,53 @@
+slug: 2026-12-28-mc47346-term-imprisonment-bay-county-circuit-judge-shonna
+title: What term of imprisonment will Bay County Circuit Judge Shonna Young Gay impose on Charles Edd
+  Caulk Jr. on January 8, 2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47346/
+post_id: 47346
+question_id: 47591
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T02:37:32Z'
+  closes: '2026-12-28T05:37:32Z'
+  submitted: '2026-12-28T03:13:27+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Life imprisonment: 0.53
+      40 years or more, but less than life: 0.08
+      30 years to less than 40 years: 0.13
+      25 years to less than 30 years: 0.1
+      A prison term of less than 25 years, or a non-prison sentence: 0.01
+      No sentence pronounced on January 8, 2027 (for any reason): 0.15
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.53
+  iqr:
+  - 0.43
+  - 0.63
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
