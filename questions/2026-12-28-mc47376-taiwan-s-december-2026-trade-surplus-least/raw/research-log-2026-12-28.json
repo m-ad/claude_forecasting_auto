@@ -1,0 +1,287 @@
+{
+ "searches": [
+  {
+   "category": "resolution_source",
+   "query": "Taiwan November 2026 trade surplus exports imports Ministry of Finance",
+   "by": "main",
+   "status": "done",
+   "finding": "Nov: X 92.73, M 76.84, surplus 15.90bn"
+  },
+  {
+   "category": "resolution_source",
+   "query": "財政部 115年11月 海關進出口貿易統計 出超 12月 預估",
+   "by": "main",
+   "status": "done",
+   "finding": "Confirms Nov; no December surplus forecast"
+  },
+  {
+   "category": "news",
+   "query": "蔡美娜 11月進口 創新高 原因 12月 進口 出超 記憶體 資本設備",
+   "by": "main",
+   "status": "done",
+   "finding": "Mostly 2025 results; no December import view"
+  },
+  {
+   "category": "news",
+   "query": "South Korea exports December 1-20 2026 semiconductors exports to Taiwan",
+   "by": "main",
+   "status": "done",
+   "finding": "Chips 39.3bn (+237%); exports to Taiwan +161.2%"
+  },
+  {
+   "category": "consensus",
+   "query": "Taiwan December 2026 trade balance forecast consensus imports",
+   "by": "main",
+   "status": "done",
+   "finding": "No December consensus; Nov 15.90 vs 27.7 expected"
+  },
+  {
+   "category": "markets",
+   "query": "Polymarket OR Kalshi OR Manifold Taiwan trade surplus exports December 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "None found"
+  },
+  {
+   "category": "news",
+   "query": "Korea November 2026 1-20 exports to Taiwan percent semiconductor customs service",
+   "by": "main",
+   "status": "done",
+   "finding": "Chips 38.5bn; to Taiwan +149.7%"
+  },
+  {
+   "category": "resolution_source",
+   "query": "財政部 2026年11月 進口 768.4億美元 電子零組件 半導體設備 資通與視聽產品 進口 蔡美娜",
+   "by": "main",
+   "status": "done",
+   "finding": "Import total confirmed; no category detail in results"
+  },
+  {
+   "category": "news",
+   "query": "Taiwan export orders November 2026 MOEA December forecast",
+   "by": "main",
+   "status": "done",
+   "finding": "Nov record 130.98bn; Dec forecast 123.1-127.0bn"
+  },
+  {
+   "category": "news",
+   "query": "2026年11月 進口年增59.9% 財政部 進口激增 GPU 記憶體 韓國 進口 出超縮小 原因",
+   "by": "main",
+   "status": "done",
+   "finding": "Components +1.1x, chip equipment +39.5%, SSDs +5.1x; imports +11.5% m/m"
+  },
+  {
+   "category": "consensus",
+   "query": "ING Taiwan trade November 2026 imports surge surplus narrows December",
+   "by": "main",
+   "status": "done",
+   "finding": "No ING note on November"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan imports December 2024 December 2023 December 2022 December 2021 trade surplus month-on-month imports US$ billion MOF",
+   "by": "main",
+   "status": "done",
+   "finding": "Dec 2024 surplus 6.08 vs Nov 7.92"
+  },
+  {
+   "category": "other",
+   "query": "Taiwan advanced chips Nvidia GPU imports servers December 2026 Quanta Wistron Foxconn December revenue outlook",
+   "by": "main",
+   "status": "done",
+   "finding": "Wistron expects December growth"
+  },
+  {
+   "category": "schedule",
+   "query": "Taiwan Ministry of Finance December trade statistics release January 8 2027",
+   "by": "main",
+   "status": "done",
+   "finding": "Not in results; MOF release itself states 8 Jan 2027 16:00"
+  },
+  {
+   "category": "consensus",
+   "query": "財政部 12月 進口 出超 預估 12月 2026 出口 876億 912億 進口 高基期 拉貨 設備",
+   "by": "main",
+   "status": "done",
+   "finding": "Dec exports 87.6-91.2bn; no import forecast"
+  },
+  {
+   "category": "other",
+   "query": "Japan November 2026 semiconductor equipment exports Taiwan; Taiwan imports components rise December 2026 supply chain inventory build",
+   "by": "main",
+   "status": "done",
+   "finding": "Japan exports to Taiwan +33.3% in Nov"
+  },
+  {
+   "category": "consensus",
+   "query": "主計總處 2026年11月 預測 第4季 商品進口 商品出口 億美元 全年 進口 出超 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "DGBAS 2026: exports 938.6bn, imports +44.66%"
+  },
+  {
+   "category": "news",
+   "query": "12月1日至20日 韓國 對台灣出口 年增 2026 億美元 半導體 記憶體",
+   "by": "main",
+   "status": "done",
+   "finding": "No dollar value for Taiwan"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "DRAM HBM NAND contract prices December 2026 TrendForce",
+   "by": "main",
+   "status": "done",
+   "finding": "Q4 contracts still rising, spot easing: import values stay high",
+   "tests": "that December imports fall back from the November 2026 record of 76.84bn"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "Korea December 1-20 2025 exports to Taiwan percent; Korea exports to Taiwan November 2026 full month billion dollars MOTIE",
+   "by": "main",
+   "status": "done",
+   "finding": "No full-month Taiwan figure; no evidence of a fall",
+   "tests": "that December imports fall back from the November 2026 record of 76.84bn"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan December 2022 imports trade surplus US$4.79 billion November 2022 imports; December 2020 imports trade surplus 5.8 billion",
+   "by": "main",
+   "status": "done",
+   "finding": "Dec 2022: M 30.96, surplus 4.79; Nov 2022: M 32.7, surplus 3.43"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan exports imports trade surplus 2026 Ministry of Finance monthly January February March 2026 preliminary",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "base_rate",
+   "query": "Focus Taiwan August 2026 exports trade surplus Ministry of Finance forecast September",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan December 2024 exports imports trade surplus; November 2024 trade figures Ministry of Finance",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan December 2023 and November 2023 exports imports trade surplus US$ billion",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan December 2022, November 2022 exports imports trade surplus finance ministry",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan December 2021 November 2021 December 2020 exports imports trade surplus record",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan November 2020, November 2019, December 2019 exports imports trade surplus Taipei Times",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "base_rate",
+   "query": "Taiwan November 2025 exports US$64.05 billion imports surplus December forecast; April 2026 trade surplus May forecast",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "Fed the 2026 monthly table and the partial Nov/Dec 2019-2025 table"
+  },
+  {
+   "category": "news",
+   "query": "Taiwan November 2026 trade imports record finance ministry Beatrice Tsai December imports forecast surplus",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural"
+  },
+  {
+   "category": "resolution_source",
+   "query": "財政部 蔡美娜 11月進出口 進口創新高 12月出口預估 出超 2026",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural"
+  },
+  {
+   "category": "news",
+   "query": "memory contract prices December 2026 DRAM NAND TrendForce",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural"
+  },
+  {
+   "category": "news",
+   "query": "AI server makers December 2026 shipments outlook Foxconn Quanta Wistron Q4 record",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "蔡美娜 12月9日 進口 半導體設備 記憶體 顯示卡 12月出超 預期 進口增加原因 11月",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural",
+   "tests": "that December imports fall back from the November 2026 record of 76.84bn"
+  },
+  {
+   "category": "news",
+   "query": "US export license AI servers Southeast Asia November 2026 Taiwan shipments affected December",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "蔡美娜 12月進口 出超 記者會 進口768億 顯示卡 晶圓 設備 財政部官員指出",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural",
+   "tests": "that December imports fall back from the November 2026 record of 76.84bn"
+  },
+  {
+   "category": "resolution_source",
+   "query": "Taiwan November imports by category semiconductor equipment integrated circuits crude oil Taipei Times December 10 2026 trade surplus shrank",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "No one-off cause named and no December import forecast; drivers described as structural"
+  }
+ ],
+ "adjustments": [
+  {
+   "event": "November 2026 import level jump to 76.84bn, with structural AI-supply-chain drivers",
+   "date": "2026-12-09",
+   "effect": "-15 pp versus a return to the average 2026 import/export ratio",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "event": "Korean chip shipments stayed at record levels in December 1-20",
+   "date": "2026-12-21",
+   "effect": "-3 pp",
+   "sources": [
+    7,
+    8
+   ]
+  }
+ ]
+}

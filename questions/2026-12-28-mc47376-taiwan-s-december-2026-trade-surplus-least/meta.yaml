@@ -1,0 +1,46 @@
+slug: 2026-12-28-mc47376-taiwan-s-december-2026-trade-surplus-least
+title: Will Taiwan's December 2026 trade surplus be at least US$16 billion?
+source: metaculus
+url: https://www.metaculus.com/questions/47376/
+post_id: 47376
+question_id: 47621
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T17:57:31Z'
+  closes: '2026-12-28T20:57:31Z'
+  submitted: '2026-12-28T18:17:24+00:00'
+  submitted_forecast:
+    probability_yes: 0.7
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.7
+  iqr:
+  - 0.61
+  - 0.78
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
