@@ -1,0 +1,33 @@
+{"searches": [
+  {"category": "consensus", "query": "Germany retail sales November 2026 forecast consensus month-on-month release 7 January 2027", "by": "main", "status": "done", "finding": "No consensus published yet; Oct consensus was +1.6 vs +0.5 actual"},
+  {"category": "resolution_source", "query": "Destatis Einzelhandelsumsatz Oktober 2026 real Vormonat Pressemitteilung", "by": "main", "status": "done", "finding": "Oct +0.5 real m/m, Sep revised to -1.8 (30 Nov 2026)"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Germany retail sales November 2026", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "other", "query": "Verbraucherpreise November 2026 Deutschland Waren Nahrungsmittel Kraftstoffe Destatis Vormonat", "by": "main", "status": "done", "finding": "Nov CPI -0.5% m/m; fuels -6.0, food +0.4, clothing -1.3"},
+  {"category": "consensus", "query": "HDE Konsumbarometer Dezember 2026", "by": "main", "status": "done", "finding": "Sentiment slipped in December, below prior year"},
+  {"category": "news", "query": "Handel Weihnachtsgeschäft 2026 Zwischenbilanz HDE Adventswochenende Umsatz Umfrage Dezember 2026", "by": "main", "status": "done", "finding": "Retailers mostly dissatisfied from late November to mid-December"},
+  {"category": "news", "query": "Bundesbank Monatsbericht Dezember 2026 privater Konsum Einzelhandel viertes Quartal", "by": "main", "status": "done", "finding": "Report itself not found; economics ministry sees no broad consumption recovery"},
+  {"category": "schedule", "query": "Woche voraus Konjunkturdaten Januar 2027 Einzelhandelsumsatz Deutschland November Prognose Commerzbank OR Deka OR Helaba", "by": "main", "status": "done", "finding": "Release confirmed for 7 Jan 2027 08:00; no forecast given"},
+  {"category": "news", "query": "HDE Umfrage Ende November 2026 15 Prozent zufrieden Weihnachtsgeschäft startet schwach Vergleich Vorjahr", "by": "main", "status": "done", "finding": "15% satisfied since early November, over 60% dissatisfied; sales just above prior year"},
+  {"category": "disconfirmation", "query": "Germany retail sales November rise Black Friday spending 2026 card data consumers strong online sales", "by": "main", "status": "done", "finding": "Black Friday online about +2 to +4% y/y, below HDE's ~6%; one tracker claims >8% with no method", "tests": "that November falls back after the October rise"},
+  {"category": "news", "query": "ifo Institut Einzelhandel Geschäftsklima November Dezember 2026 Lage Händler", "by": "main", "status": "done", "finding": "Trade balance Oct -17.2, Nov -16.3, Dec -18.5"},
+  {"category": "consensus", "query": "Einzelhandel Januar 2027 Destatis November Umsatz Erwartung Ökonomen \"Einzelhandelsumsätze\" Wochenausblick Dezember 2026", "by": "main", "status": "done", "finding": "nothing relevant"},
+  {"category": "news", "query": "HDE Konjunkturumfrage November 2026 Einzelhandel Online-Umsatz Cyber Monday Bilanz bevh Dezember 2026", "by": "main", "status": "done", "finding": "bevh: online Oct+Nov combined +2.6% nominal y/y"},
+  {"category": "news", "query": "HDE Weihnachtsgeschäft 2026 November Einzelhandel Black Friday Bilanz", "by": "scout-1", "status": "done", "finding": "Weak start to Christmas trade"},
+  {"category": "news", "query": "Textilwirtschaft November 2026 Modehandel Umsatz Black Week", "by": "scout-1", "status": "done", "finding": "No Black Week boost for fashion stores"},
+  {"category": "other", "query": "Pkw-Neuzulassungen November 2026 Kraftfahrt-Bundesamt private Neuzulassungen", "by": "scout-1", "status": "done", "finding": "+4.4% y/y; outside the retail aggregate"},
+  {"category": "news", "query": "bevh E-Commerce November 2026 Onlinehandel Umsatz Cyber Week Bilanz", "by": "scout-1", "status": "done", "finding": "Full-year online forecast cut from 3.8% to 3.4%"},
+  {"category": "news", "query": "S&P Global Germany PMI November 2026 retail OR card spending consumers Black Friday Germany November 2026 data Mastercard SpendingPulse Barclays Sparkassen", "by": "scout-1", "status": "done", "finding": "No German card-spending or retail PMI figure found"},
+  {"category": "base_rate", "query": "German retail sales November 2024 real month-on-month Destatis consensus forecast Reuters", "by": "scout-2", "status": "done", "finding": "Nov 2024 first print -0.6 vs consensus +0.5"},
+  {"category": "base_rate", "query": "Destatis Umsatz im Einzelhandel November 2021 real gegenüber Oktober 2021 kalender- und saisonbereinigt Pressemitteilung", "by": "scout-2", "status": "done", "finding": "Nov 2021 first print +0.6"},
+  {"category": "base_rate", "query": "German retail sales November 2019 2018 2020 month-on-month forecast Reuters January release October figure", "by": "scout-2", "status": "done", "finding": "+2.1, +1.4, +1.9"},
+  {"category": "base_rate", "query": "German retail sales November 2013 2014 2015 2016 2017 month-on-month Reuters forecast Destatis", "by": "scout-2", "status": "done", "finding": "2014 +1.0, 2015 +0.2, 2016 -1.8; 2013 and 2017 not found"},
+  {"category": "disconfirmation", "query": "Einzelhandel November 2026 Bilanz Black Week Umsätze HDE Händler Weihnachtsgeschäft erste Adventswochen enttäuschend OR stark Dezember 2026", "by": "scout-3", "status": "done", "finding": "Weak surveys; sales just above a weak prior year", "tests": "that November falls back after the October rise"},
+  {"category": "consensus", "query": "week ahead January 2027 German retail sales November preview forecast economists", "by": "scout-3", "status": "done", "finding": "none found"},
+  {"category": "news", "query": "GfK NIM consumer climate Germany December 2026 willingness to buy", "by": "scout-3", "status": "done", "finding": "Propensity to buy -13.6 from -11.5"},
+  {"category": "disconfirmation", "query": "Germany November 2026 card spending OR car sales OR Bundesbank monthly report December 2026 private consumption retail fourth quarter", "by": "scout-3", "status": "done", "finding": "ifo: no sign of a strong consumption boost at year end", "tests": "that November falls back after the October rise"}
+],
+ "adjustments": [
+  {"event": "Mid-December database update lifts October 2026 from +0.5 to +0.8, raising the comparison base", "date": "2026-12-23", "effect": "-3 pp", "sources": [3, 4]},
+  {"event": "Late-November HDE survey: weak trade since early November, sales only just above prior year", "date": "2026-11-30", "effect": "-4 pp", "sources": [5, 6]},
+  {"event": "November price falls (fuels -6.0% m/m, clothing -1.3%) support real volumes", "date": "2026-12-10", "effect": "+2 pp", "sources": [7]}
+]}
