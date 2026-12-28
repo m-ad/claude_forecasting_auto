@@ -1,0 +1,7 @@
+{"probabilities": {
+ "Net short by more than 15,000 contracts (net below -15,000)": 0.05,
+ "Net short by 15,000 contracts or less (net from -15,000 to under 0)": 0.21,
+ "Zero or net long by under 15,000 contracts (net from 0 to under +15,000)": 0.43,
+ "Net long by 15,000 to under 30,000 contracts (net from +15,000 to under +30,000)": 0.23,
+ "Net long by 30,000 contracts or more (net at or above +30,000)": 0.08
+}}
