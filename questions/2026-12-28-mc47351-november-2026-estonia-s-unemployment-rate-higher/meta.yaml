@@ -1,0 +1,46 @@
+slug: 2026-12-28-mc47351-november-2026-estonia-s-unemployment-rate-higher
+title: In November 2026, will Estonia's unemployment rate be higher than France's?
+source: metaculus
+url: https://www.metaculus.com/questions/47351/
+post_id: 47351
+question_id: 47596
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-07'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T05:33:37Z'
+  closes: '2026-12-28T08:33:37Z'
+  submitted: '2026-12-28T06:14:30+00:00'
+  submitted_forecast:
+    probability_yes: 0.15
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.15
+  iqr:
+  - 0.09
+  - 0.23
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
