@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-28T06:33:18Z -> 2026-12-28T09:33:18Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-28 / 2026-12-28 / 2027-01-08 |
-| **Status** | open |
+| **Status** | closed |
 | **Current forecast** | Median 71.0%, IQR [60.0%, 80.0%] (v1, 2026-12-28) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
