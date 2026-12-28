@@ -1,0 +1,59 @@
+slug: 2026-12-28-mc47375-how-many-separate-saudi-led-coalition-interception
+title: How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish
+  dated 7 or 8 January 2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47375/
+post_id: 47375
+question_id: 47620
+type: discrete
+unit: statements
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-09'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T17:48:35Z'
+  closes: '2026-12-28T20:48:35Z'
+  submitted: '2026-12-28T18:16:52+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.1
+    - 0.24000000000000002
+    - 0.45
+    - 0.64
+    - 0.78
+    - 0.865
+    - 0.915
+    - 0.9480000000000001
+    - 0.9670000000000001
+    - 0.9770000000000001
+    - 0.986
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 3.0
+  iqr:
+  - 2.0
+  - 4.0
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
