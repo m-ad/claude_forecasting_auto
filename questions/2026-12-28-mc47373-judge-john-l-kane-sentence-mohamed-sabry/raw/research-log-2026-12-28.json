@@ -1,0 +1,13 @@
+{"searches": [
+  {"category": "resolution_source", "query": "Mohamed Soliman federal sentencing Judge Kane January 7 2027 life plus 50 years Boulder", "by": "main", "status": "done", "finding": "Sentencing set 2027-01-07; life + 50 years recommended; Kane uncommitted"},
+  {"category": "news", "query": "Soliman Boulder firebombing sentencing December 2026 news sentencing memorandum hearing postponed", "by": "main", "status": "done", "finding": "No December news, no postponement found"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Mohamed Soliman Boulder attack sentence", "by": "main", "status": "done", "finding": "none found"},
+  {"category": "base_rate", "query": "federal hate crime murder sentenced life plus consecutive years joint recommendation plea agreement judge imposed Bowers Earnest Crusius 90 consecutive life", "by": "main", "status": "done", "finding": "Crusius, Club Q and Poway: life terms imposed after pleas; Club Q life + 190 years, Poway life + 30, Crusius 90 life terms matching the plea"},
+  {"category": "disconfirmation", "query": "Senior Judge John L. Kane sentenced life in prison OR rejected plea agreement recommended sentence Colorado below recommendation murder", "by": "main", "status": "done", "finding": "nothing relevant on Kane", "tests": "that Kane's lenient record will not produce a term of years instead of life in a hate-crime murder"},
+  {"category": "news", "query": "Judge Kane \"Soliman\" \"made up my mind\" sentence guidelines plea hearing consecutive state sentence Colorado Politics", "by": "main", "status": "done", "finding": "2026-10-29: Kane 'I have not made up my mind about the sentence'; guidelines not binding"},
+  {"category": "disconfirmation", "query": "Judge John Kane Colorado federal sentencing \"Kane\" rejects joint sentencing recommendation \"George Orwell\" guidelines variance life sentence consecutive mandatory", "by": "main", "status": "done", "finding": "Kane gave time served to Jumaev (terrorism support, 2018), but imposed a 10-year mandatory minimum he disliked in Cheever", "tests": "that Kane's lenient record will not produce a term of years instead of life in a hate-crime murder"},
+  {"category": "other", "query": "18 U.S.C. 844(h) multiple counts single act fire \"second or subsequent\" 20 years consecutive same proceeding mandatory unit of prosecution Tenth Circuit", "by": "main", "status": "done", "finding": "No Tenth Circuit ruling found on multiple 844(h) counts from one fire; Rentz (924(c)) is an analogy only"}
+],
+ "adjustments": [
+  {"event": "Kane said at the plea hearing he had not made up his mind and treats guidelines as advice", "date": "2026-10-29", "effect": "-3 pp", "sources": [1, 4]}
+]}
