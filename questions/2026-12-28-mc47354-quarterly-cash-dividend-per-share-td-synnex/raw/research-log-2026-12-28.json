@@ -1,0 +1,216 @@
+{
+ "searches": [
+  {
+   "category": "resolution_source",
+   "query": "TD SYNNEX quarterly cash dividend 0.48 per share declared fiscal 2026 third quarter results",
+   "by": "main",
+   "status": "done",
+   "finding": "0.48 declared 2026-09-24, up 9% y/y; opened 8-K exhibit"
+  },
+  {
+   "category": "base_rate",
+   "query": "TD SYNNEX SNX dividend history by quarter 2014-2026 increases",
+   "by": "main",
+   "status": "done",
+   "finding": "0.30/0.35/0.40/0.44/0.48 for 2022-2026"
+  },
+  {
+   "category": "news",
+   "query": "TD SYNNEX news December 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "EC approved BlueStar deal ~Dec 15; stock 240.72 on Dec 17; no dividend news"
+  },
+  {
+   "category": "news",
+   "query": "TD SYNNEX Q3 fiscal 2026 earnings call transcript capital allocation dividend free cash flow Hyve",
+   "by": "main",
+   "status": "done",
+   "finding": "transcript PDF read: net leverage 1.9x, Q4 expected cash generative, no dividend guidance"
+  },
+  {
+   "category": "consensus",
+   "query": "TD SYNNEX January 7 2027 earnings preview dividend increase expected",
+   "by": "main",
+   "status": "done",
+   "finding": "no preview gives a dividend amount"
+  },
+  {
+   "category": "markets",
+   "query": "TD SYNNEX SNX Polymarket OR Kalshi earnings January 2027",
+   "by": "main",
+   "status": "done",
+   "finding": "no market found"
+  },
+  {
+   "category": "schedule",
+   "query": "TD SYNNEX to announce fiscal 2026 full year and fourth quarter results January 7 2027",
+   "by": "main",
+   "status": "done",
+   "finding": "release confirmed for Jan 7 before NYSE open"
+  },
+  {
+   "category": "other",
+   "query": "TD SYNNEX board quarterly dividend policy growth in line with earnings per share investor day medium-term capital allocation",
+   "by": "main",
+   "status": "done",
+   "finding": "no company dividend-growth rule found"
+  },
+  {
+   "category": "consensus",
+   "query": "TD SYNNEX analyst price target December 2026 fiscal 2027 estimates Hyve free cash flow",
+   "by": "main",
+   "status": "done",
+   "finding": "mostly Buy ratings; nothing on dividend"
+  },
+  {
+   "category": "other",
+   "query": "TD SYNNEX CFO David Jordan dividend free cash flow return to shareholders fiscal 2027 conference remarks",
+   "by": "main",
+   "status": "done",
+   "finding": "Jan 2026 framework: 50-75% of FCF returned; no FY27 dividend remarks"
+  },
+  {
+   "category": "consensus",
+   "query": "SNX dividend forecast 2027 dividend per share estimate TD SYNNEX next dividend",
+   "by": "main",
+   "status": "done",
+   "finding": "Chartmill 2027 DPS 2.03 from 7 analysts (snippet only, page 403), ~0.51 per quarter"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "companies hold small dividend increase despite record earnings negative free cash flow TD SYNNEX working capital share repurchase authorization 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "buybacks continued; 1.0bn authorization left at May 31; no hold signal",
+   "tests": "that negative free cash flow and debt do not cause a hold at 0.48 or a slowdown to 0.50"
+  },
+  {
+   "category": "upcoming_events",
+   "query": "TD SYNNEX BlueStar acquisition senior notes term loan financing 2026 rating Fitch Moody S&P leverage",
+   "by": "main",
+   "status": "done",
+   "finding": "deal announced Oct 2026; no rating action found"
+  },
+  {
+   "category": "base_rate",
+   "query": "Arrow Avnet Ingram Micro CDW Jabil quarterly dividend increase 2026 percent raise distributor",
+   "by": "main",
+   "status": "done",
+   "finding": "Avnet 0.35 to 0.37 (+5.7%) Aug 2026"
+  },
+  {
+   "category": "news",
+   "query": "TD SYNNEX stock December 2026 Hyve cash flow analyst downgrade OR upgrade ahead of earnings",
+   "by": "main",
+   "status": "done",
+   "finding": "stock fell after Q3 on cash flow; no December rating change found"
+  },
+  {
+   "category": "news",
+   "query": "TD SYNNEX fiscal 2026 third quarter results dividend $0.48 free cash flow capital return share repurchase Hyve inventory",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "9M FCF -2,237M; buybacks 292M over 9M"
+  },
+  {
+   "category": "other",
+   "query": "TD SYNNEX capital allocation policy free cash flow return to shareholders dividend growth investor day 2026 medium-term framework",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "50-75% of FCF returned; no dividend growth policy"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "TD SYNNEX 2026 senior notes offering Moody's OR Fitch OR S&P rating TD SYNNEX Hyve working capital debt",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "no 2026 rating action found; Oct 2025 notes BBB-",
+   "tests": "that negative free cash flow and debt do not cause a hold at 0.48 or a slowdown to 0.50"
+  },
+  {
+   "category": "base_rate",
+   "query": "TD SYNNEX January 2026 dividend increase 9% $0.48 January 2025 $0.44 earnings call dividend growth commentary CFO Marshall Witt OR David Jordan",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "no rationale given for the size of past raises"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "TD SYNNEX earnings call dividend grow our dividend OR dividend growth in line with earnings 2026 capital allocation Jordan CFO investment grade",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "no 2026 company statement tying dividend to EPS",
+   "tests": "that the usual 0.04 step repeats (0.52) despite ~55% EPS growth"
+  },
+  {
+   "category": "other",
+   "query": "TD SYNNEX Q4 fiscal 2025 earnings call transcript January 8 2026 Jordan dividend increase confidence per common share capital return 50% to 75%",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "0.48 approved; 61% of three-year FCF returned"
+  },
+  {
+   "category": "base_rate",
+   "query": "TD SYNNEX quarterly cash dividend increase history January declared $0.35 $0.40 $0.44 per share",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "January raises 17/14/10/9% for 2023-2026"
+  },
+  {
+   "category": "base_rate",
+   "query": "SYNNEX dividend history 2014 2015 2018 quarterly cash dividend $0.125 $0.20 $0.25 $0.35 $0.375 suspended 2020 reinstated 2021",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "suspended Mar 2020, reinstated 0.20 Jan 2021"
+  },
+  {
+   "category": "base_rate",
+   "query": "2026 quarterly dividend increase announcement Avnet CDW Jabil Insight Concentrix HPE Dell percent raise",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "CDW +7.9%, Dell +20%, HPE +19.3%, Concentrix +2.8%, Jabil 0%"
+  },
+  {
+   "category": "consensus",
+   "query": "TD SYNNEX SNX dividend forecast 2027 estimated dividend per share next increase January 2027",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "2027 DPS consensus 2.03 (snippet)"
+  },
+  {
+   "category": "base_rate",
+   "query": "SYNNEX fiscal fourth quarter results January declares quarterly cash dividend 2015 2016 2017 2018 per common share increase",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "Jan 2018 0.35, Jan 2019 0.375, Jan 2020 0.40"
+  },
+  {
+   "category": "base_rate",
+   "query": "CDW OR Jabil OR Insight OR Concentrix OR HPE OR Dell increases quarterly dividend 2026",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "peer raises range 0-20%"
+  }
+ ],
+ "adjustments": [
+  {
+   "event": "FY2026 non-GAAP EPS growth of roughly 55-60% (Q3 +58.7%)",
+   "date": "2026-09-24",
+   "effect": "+0.06 probability on 0.55 or more",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "event": "Nine-month FY2026 free cash flow of -2.24bn from Hyve working capital",
+   "date": "2026-08-31",
+   "effect": "about 0.12 on 0.50 and 0.04 on a hold at 0.48",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ]
+}

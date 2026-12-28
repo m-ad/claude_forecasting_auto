@@ -1,0 +1,61 @@
+slug: 2026-12-28-mc47354-quarterly-cash-dividend-per-share-td-synnex
+title: What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results
+  announcement?
+source: metaculus
+url: https://www.metaculus.com/questions/47354/
+post_id: 47354
+question_id: 47599
+type: discrete
+unit: $/share
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T06:10:53Z'
+  closes: '2026-12-28T09:10:53Z'
+  submitted: '2026-12-28T07:13:23+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.005
+    - 0.006
+    - 0.007
+    - 0.047
+    - 0.052
+    - 0.172
+    - 0.207
+    - 0.662
+    - 0.8220000000000001
+    - 0.8570000000000001
+    - 0.9470000000000001
+    - 0.9670000000000001
+    - 0.9720000000000001
+    - 0.98
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.52
+  iqr:
+  - 0.52
+  - 0.53
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
