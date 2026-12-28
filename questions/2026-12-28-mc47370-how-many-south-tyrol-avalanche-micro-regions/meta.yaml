@@ -1,0 +1,78 @@
+slug: 2026-12-28-mc47370-how-many-south-tyrol-avalanche-micro-regions
+title: How many South Tyrol avalanche micro-regions will be rated danger level 3 or higher for 9 January
+  2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47370/
+post_id: 47370
+question_id: 47615
+type: discrete
+unit: regions
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T12:31:55Z'
+  closes: '2026-12-28T15:31:55Z'
+  submitted: '2026-12-28T13:21:48+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.3196515797780419
+    - 0.32704352256040914
+    - 0.33628345103836815
+    - 0.34737136521191897
+    - 0.3612362524847915
+    - 0.37971610944070955
+    - 0.4000439520922194
+    - 0.43238869632101
+    - 0.4582604960592953
+    - 0.48413229579758055
+    - 0.5072371115484121
+    - 0.5303419272992437
+    - 0.5580717018449888
+    - 0.5858014763907339
+    - 0.6181462206195245
+    - 0.6412510363703561
+    - 0.6643558521211876
+    - 0.6920856266669327
+    - 0.7124134693184426
+    - 0.7327413119699525
+    - 0.7604710865156976
+    - 0.7835759022665292
+    - 0.8020557592224472
+    - 0.8251605749732788
+    - 0.8436404319291968
+    - 0.8667452476800284
+    - 0.9499245822053957
+    - 0.9610124963789465
+    - 0.9684044391613137
+    - 0.998901197694513
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 10.0
+  iqr:
+  - 0.0
+  - 20.0
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
