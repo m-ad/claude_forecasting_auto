@@ -1,0 +1,31 @@
+{"searches": [
+ {"category": "resolution_source", "query": "Arianespace flight VA272 launch update new launch date January 2027", "by": "main", "status": "done", "finding": "Newsroom and updates page fetched 2026-12-28: latest VA272 item is 22 Dec, 'early January 2027', new date 'announced soon'"},
+ {"category": "news", "query": "Ariane 6 Metop-SGB1 report lancement nouvelle date janvier 2027 moyens sol", "by": "main", "status": "done", "finding": "No specific date"},
+ {"category": "resolution_source", "query": "\"VA272\" Ariane 6 launch \"January 2027\"", "by": "main", "status": "done", "finding": "ESA, ArianeGroup and Arianespace all say early January 2027, no day"},
+ {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Ariane 6 launch Metop-SGB1 January 2027", "by": "main", "status": "done", "finding": "none found"},
+ {"category": "news", "query": "EUMETSAT Metop-SGB1 launch new date announced early January", "by": "main", "status": "done", "finding": "EUMETSAT awaiting new launch date (launch page itself returned 403)"},
+ {"category": "news", "query": "spaceflightnow Arianespace launch of Metop-SGB1 delayed to January", "by": "main", "status": "done", "finding": "23 Dec: Arianespace 'standing down from the launch campaign until early January'"},
+ {"category": "schedule", "query": "Ariane 6 Kourou janvier 2027 fermeture route de l'espace lancement VA272 CNES CSG", "by": "main", "status": "done", "finding": "no January closure notice found"},
+ {"category": "news", "query": "Ariane 6 lancement Metop \"janvier\" nouvelle date tir Arianespace 27 décembre 2026 OR 28 décembre 2026", "by": "main", "status": "done", "finding": "nothing newer than 22-24 Dec notices"},
+ {"category": "disconfirmation", "query": "Ariane 6 mobile gantry ground support fault VA272 repair new launch date Cavaillolès", "by": "main", "status": "done", "finding": "equipment not identified, no repair duration published", "tests": "that the 'early January' guidance is credible and a date will be in force by 8 January"},
+ {"category": "upcoming_events", "query": "Vega C launch January 2027 Kourou schedule Ariane 6 Galileo L15 February 2027 launch campaign", "by": "main", "status": "done", "finding": "no competing January Kourou launch found; Galileo L15 listed for February 2027 (TBD) on Wikipedia"},
+ {"category": "news", "query": "Ariane 6 Metop-SGB1 lancement \"7 janvier\" OR \"8 janvier\" OR \"9 janvier\" OR \"6 janvier\" OR \"12 janvier\" 2027", "by": "main", "status": "done", "finding": "no specific January date reported"},
+ {"category": "news", "query": "Vega-C VV31 IRIDE lancement réussi 28 décembre Ariane 6 prochain lancement janvier Cavaillolès OR CNES", "by": "main", "status": "done", "finding": "VV31 moved from 23 to 28 Dec because of VA272 and flew 28 Dec"},
+ {"category": "base_rate", "query": "Arianespace \"launch update\" postponed \"new launch date\" ground Ariane 6 VA263 CSO-3 3 March 2025 rescheduled 6 March announced", "by": "main", "status": "done", "finding": "VA263 ground-means delays: new dates within days, slips of 5 and 3 days"},
+ {"category": "base_rate", "query": "Ariane 6 2026 launch postponed new date \"will be announced\" LE-02 OR LE-03 OR MTG-I2 Arianespace rescheduled", "by": "main", "status": "done", "finding": "nothing on 2026 missions; VA263 only"},
+ {"category": "resolution_source", "query": "Arianespace X post VA272 Ariane 6 Metop-SGB1 \"new launch date\" targeting January", "by": "main", "status": "done", "finding": "no post with a date found"},
+ {"category": "base_rate", "query": "Kourou vents en altitude saison des pluies janvier lancement Ariane reporté vents défavorables janvier historique", "by": "main", "status": "done", "finding": "upper-wind delays common in Q1 rainy season; no rate found"},
+ {"category": "news", "query": "Ariane 6 VA272 Metop-SGB1 new launch date January 2027 postponement ground segment", "by": "scout-1", "status": "done", "finding": "no new date"},
+ {"category": "news", "query": "Ariane 6 VA272 scrub ground support equipment fault europeanspaceflight nasaspaceflight forum new date Metop December 23 2026", "by": "scout-1", "status": "done", "finding": "equipment not identified, no repair timeline"},
+ {"category": "news", "query": "Ariane 6 Start Metop-SGB1 verschoben Januar 2027 neuer Termin Bodenanlagen EUMETSAT", "by": "scout-1", "status": "done", "finding": "no new date"},
+ {"category": "schedule", "query": "Arianespace announces new date Ariane 6 Metop-SGB1 \"January 2027\" liftoff targeted update December 28, 2026", "by": "scout-1", "status": "done", "finding": "no new date"},
+ {"category": "base_rate", "query": "Vega C launch postponed 2026 SMILE VV29 ... VV23 VV26 VV27", "by": "scout-2", "status": "done", "finding": "SMILE: 18 days until a new date was published, 40-day slip"},
+ {"category": "base_rate", "query": "Ariane 5 VA260 JUICE ... VA261 ... Soyuz postponed Kourou", "by": "scout-2", "status": "done", "finding": "VA261: 11 days until a new date was published, 18-day slip"},
+ {"category": "base_rate", "query": "Ariane 6 Amazon Leo VA271 liftoff after ground system postponement", "by": "scout-2", "status": "done", "finding": "VA271: 1-day slip after ground-support event, Nov 2026"},
+ {"category": "disconfirmation", "query": "Ariane 6 Metop launch December 24-28 2026 update ground equipment damage repair weeks Arianespace spokesperson", "by": "scout-3", "status": "done", "finding": "nothing published on damage or a long repair", "tests": "that the 'early January' guidance is credible and a date will be in force by 8 January"},
+ {"category": "disconfirmation", "query": "Ariane 6 December 2026 ground incident cause umbilical OR cryogenic arm OR gantry damaged source says repairs", "by": "scout-3", "status": "done", "finding": "nothing relevant", "tests": "that the ground fault is minor"}
+],
+ "adjustments": [
+  {"event": "Arianespace 22 December notice: ground fault, relaunch in 'early January 2027', date to be announced", "date": "2026-12-22", "effect": "target dates concentrated on about 5-15 January; long-slip options cut to about 15% together", "sources": [1, 2, 3, 4]},
+  {"event": "Still no date on Arianespace's pages six days after the notice", "date": "2026-12-28", "effect": "lift-off by 8 January down to 22%, no-date option kept at 25%", "sources": [5]}
+ ]}

@@ -1,0 +1,7 @@
+{"probabilities": {
+ "VA272 has lifted off": 0.22,
+ "No lift-off, and the target launch date in force is on or before 15 January 2027": 0.38,
+ "No lift-off, and the target launch date in force is between 16 and 31 January 2027 (inclusive)": 0.13,
+ "No lift-off, and the target launch date in force is on or after 1 February 2027": 0.02,
+ "No lift-off, and no specific target launch date announced": 0.25
+}}
