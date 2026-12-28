@@ -1,0 +1,30 @@
+{"searches": [
+ {"category": "resolution_source", "query": "毎月勤労統計 令和8年10月分 速報 実質賃金 前年同月比", "by": "main", "status": "done", "finding": "Oct 2026 prelim real +0.9%, nominal +3.6%, deflator +2.8%"},
+ {"category": "news", "query": "Japan real wages October 2026 labour ministry December 2026", "by": "main", "status": "done", "finding": "Oct real +0.9%, slowest since January; September +2.0%"},
+ {"category": "other", "query": "2026年11月 消費者物価指数 持家の帰属家賃を除く総合 前年同月比 総務省 12月18日", "by": "main", "status": "done", "finding": "CPI bulletin PDF: ex imputed rent +2.9% in Nov vs +2.7% in Oct (2025 base)"},
+ {"category": "resolution_source", "query": "毎月勤労統計 2026年10月分 結果確報 特別に支払われた給与 所定内給与 パートタイム労働者比率 実質賃金 0.7%", "by": "main", "status": "done", "finding": "Oct final: real +0.7%, nominal +3.5%, regular +3.4%, special +3.8%"},
+ {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold Japan real wages November 2026", "by": "main", "status": "done", "finding": "none found"},
+ {"category": "disconfirmation", "query": "毎月勤労統計 11月 速報 特別給与 冬のボーナス 回答 速報段階 低めに出る 確報 上方改定", "by": "main", "status": "done", "finding": "no document explains the mechanism; the MHLW releases themselves show the pattern", "tests": "that the November preliminary understates special earnings and so prints about 1 pp below the final-based trend"},
+ {"category": "consensus", "query": "2026年11月 実質賃金 予想 現金給与総額 1月7日発表 マイナス転化 冬の賞与 エコノミスト", "by": "main", "status": "done", "finding": "no Nov 2026 forecast; Nov 2025 consensus was +2.3% nominal vs +0.5% actual"},
+ {"category": "schedule", "query": "毎月勤労統計調査 令和8年11月分結果速報 公表予定 2027年1月7日", "by": "main", "status": "done", "finding": "e-Stat: 2027-01-07 08:30 confirmed"},
+ {"category": "consensus", "query": "Japan November 2026 wages forecast labour cash earnings real wages preview January 7 2027 BOJ winter bonuses", "by": "main", "status": "done", "finding": "no preview or consensus found"},
+ {"category": "base_rate", "query": "毎月勤労統計 2024年11月分 確報 実質賃金 特別に支払われた給与 速報から上方修正", "by": "scout-1", "status": "done", "finding": "Nov 2024 real -0.3 to +0.5, special +7.9 to +24.9"},
+ {"category": "base_rate", "query": "Japan November real wages revised final 2023 2022 preliminary bonuses labour ministry", "by": "scout-1", "status": "done", "finding": "real 2023 -3.0 to -2.5; 2022 -3.8 to -2.5"},
+ {"category": "base_rate", "query": "11月の実質賃金 確報値 下方修正 OR 上方修正 毎勤 速報 冬のボーナス 2023年11月分 確報 現金給与総額 0.7%増 2022年11月 確報", "by": "scout-1", "status": "done", "finding": "Nov real revised up every year 2019-2025; 2018 revised down 0.3"},
+ {"category": "disconfirmation", "query": "Japan November wages revised data February special payments revised up from preliminary (2022 OR 2023 OR 2021) real wages revised", "by": "scout-1", "status": "done", "finding": "upward November revision holds 2021-25, mean +0.9 pp; 2018 is the counterexample", "tests": "that the November preliminary is revised up"},
+ {"category": "other", "query": "11月の毎月勤労統計 速報 特別に支払われた給与 円 2024年11月 2023年11月 2022年11月 特別給与 現金給与総額 30万円", "by": "scout-1", "status": "done", "finding": "yen levels not found by the scout; taken from MHLW PDFs by main"},
+ {"category": "consensus", "query": "毎月勤労統計 2026年11月 実質賃金 予測 現金給与総額 経済指標予想 第一生命経済研究所", "by": "scout-2", "status": "done", "finding": "none for November"},
+ {"category": "consensus", "query": "2026年冬のボーナス予測 民間企業 前年比 第一生命 大和総研 三菱UFJリサーチ みずほ", "by": "scout-2", "status": "done", "finding": "winter bonus forecasts about +3% to +5% per person (search summaries)"},
+ {"category": "news", "query": "10月の毎月勤労統計 2026年12月 実質賃金 0.9% 先行き 11月以降 ボーナス エコノミスト 新家 OR 河田 OR 小林真一郎", "by": "scout-2", "status": "done", "finding": "no November-specific number"},
+ {"category": "other", "query": "2026年11月 パート・アルバイト募集時平均時給 前年同月比 2026年12月発表", "by": "scout-2", "status": "done", "finding": "Mynavi posted part-time wage about +2.1%"},
+ {"category": "other", "query": "経団連 2026年冬季賞与 大手企業 第1回集計 / 日経 冬のボーナス調査 2026年 増加率", "by": "scout-2", "status": "done", "finding": "large-firm winter bonus about 1.05m yen, about +4.5%"},
+ {"category": "news", "query": "Japan October 2026 real wages total cash earnings released December 2026, November outlook economist winter bonuses", "by": "scout-2", "status": "done", "finding": "Oct nominal 3.6 vs 3.8 expected"},
+ {"category": "disconfirmation", "query": "毎月勤労統計 2026年 速報と確報の改定 縮小 厚生労働省 集計方法 変更 2026年", "by": "scout-3", "status": "done", "finding": "no announced processing change found; not ruled out", "tests": "that 2026 prelim-to-final revisions behave as in earlier years"},
+ {"category": "disconfirmation", "query": "毎月勤労統計 2026年9月分確報 特別に支払われた給与 速報から改定 8月分確報 名目賃金 上方修正", "by": "scout-3", "status": "done", "finding": "Sept 2026 special +32.6 to +23.0: other months can be revised down", "tests": "that preliminaries understate special pay"},
+ {"category": "base_rate", "query": "Japan 2026 nominal wages revised from preliminary special payments May August September October 2026 Reuters real wages", "by": "scout-3", "status": "done", "finding": "2026 real revisions: Jun +0.6, Aug +0.1, Sep -0.2, Oct -0.2"}
+],
+ "adjustments": [
+ {"event": "November preliminary omits late winter-bonus reports while the year-earlier base is a final figure", "date": "2025-11 base; pattern 2019-2025", "effect": "about -1.0 pp on the median versus October", "sources": [2, 3, 5, 6, 7, 8, 9]},
+ {"event": "CPI ex imputed rent accelerated in November after energy subsidies ended", "date": "2026-12-18", "effect": "-0.15 pp", "sources": [4]},
+ {"event": "November 2026 has one more working day than November 2025, whose regular pay growth was soft", "date": "2026-11", "effect": "+0.4 pp", "sources": [1, 2]}
+]}
