@@ -1,0 +1,46 @@
+slug: 2026-12-28-mc47357-total-uk-retail-footfall-december-2026-fall
+title: Will total UK retail footfall in December 2026 fall by at least 4.0% year-on-year?
+source: metaculus
+url: https://www.metaculus.com/questions/47357/
+post_id: 47357
+question_id: 47602
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T06:33:18Z'
+  closes: '2026-12-28T09:33:18Z'
+  submitted: '2026-12-28T07:16:58+00:00'
+  submitted_forecast:
+    probability_yes: 0.71
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 0.71
+  iqr:
+  - 0.6
+  - 0.8
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
