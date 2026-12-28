@@ -1,0 +1,89 @@
+slug: 2026-12-28-mc47344-eurostat-s-first-estimate-euro-area-annual
+title: What will Eurostat's first estimate of euro area annual industrial producer price inflation (domestic
+  market, total industry) for November 2026 be?
+source: metaculus
+url: https://www.metaculus.com/questions/47344/
+post_id: 47344
+question_id: 47589
+type: discrete
+unit: '%'
+tags: []
+dates:
+  created: '2026-12-28'
+  opened: '2026-12-28'
+  closes: '2026-12-28'
+  resolves: '2027-01-07'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-28'
+  opened: '2026-12-28T02:03:09Z'
+  closes: '2026-12-28T05:03:09Z'
+  submitted: '2026-12-28T02:14:21+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.001
+    - 0.0022170731828463396
+    - 0.0034341463958622678
+    - 0.004651219714180407
+    - 0.005868293400039378
+    - 0.007085368368741902
+    - 0.008302447815008388
+    - 0.009519542889508712
+    - 0.010736692511904958
+    - 0.01195403252516557
+    - 0.013172037067838784
+    - 0.014392361046067316
+    - 0.015620780649851628
+    - 0.016877456763280795
+    - 0.018232757786151358
+    - 0.01993229356712098
+    - 0.022833326711735297
+    - 0.029927997717955714
+    - 0.05165990310057829
+    - 0.10478237242973397
+    - 0.214472101847885
+    - 0.4251585444180415
+    - 0.6802216516340363
+    - 0.8307365384214118
+    - 0.9049995761759795
+    - 0.9477503109419338
+    - 0.9690539768951978
+    - 0.9776604945938057
+    - 0.9815959924880198
+    - 0.9838131182268928
+    - 0.9853980901775344
+    - 0.986750505745827
+    - 0.9880173686021402
+    - 0.9892527583745798
+    - 0.9904765698465118
+    - 0.9916961218997237
+    - 0.9929141070003569
+    - 0.994131515651351
+    - 0.9953487122383745
+    - 0.9965658308114225
+    - 0.997782920684733
+    - 0.999
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-28'
+  median: 13.08
+  iqr:
+  - 12.98
+  - 13.18
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-28'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
