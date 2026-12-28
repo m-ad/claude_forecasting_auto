@@ -1,0 +1,30 @@
+{"searches": [
+ {"category":"resolution_source","query":"flu hospitalizations week ending December 19 2026 CDC preliminary NHSN Texas California rising","by":"main","status":"done","finding":"Week 50 FluView due 2026-12-29; numbers taken from the CDC NHSN datasets by fetch: Region 6 8.30, Region 3 7.41 for week ending Dec 19 (preliminary)"},
+ {"category":"schedule","query":"FluView holiday publication schedule week 52 January 8 2027","by":"main","status":"done","finding":"No 2027 schedule found; last season week 52 came out Mon Jan 5 and week 53 on Fri Jan 9"},
+ {"category":"news","query":"Texas flu hospitalizations rising Christmas week December 2026","by":"main","status":"done","finding":"Only 2025-26 articles; nothing for Christmas week 2026"},
+ {"category":"news","query":"California flu hospitalizations surge late December 2026 H1N1","by":"main","status":"done","finding":"California 17,936 hospitalizations and 485 deaths through Dec 12; indicators reported rising"},
+ {"category":"news","query":"flu surges after Christmas December 27 2026 hospitals Pennsylvania OR Texas OR \"New Mexico\" flu admissions","by":"main","status":"done","finding":"Secondary site: FluSight 70% chance of national rise; no regional figures"},
+ {"category":"disconfirmation","query":"Region 6 Texas flu decline school holidays earlier peak than Northeast FluView early H1N1 season Christmas dip regional admission rate","by":"main","status":"done","finding":"No direct test found; NHSN history shows Region 3 outgrew Region 6 over the holiday fortnight in 4 of 4 seasons","tests":"that Region 6's preliminary week 50 lead (8.30 vs 7.41) persists to week 52"},
+ {"category":"news","query":"New York State flu surveillance report hospitalizations week ending December 19, 2026","by":"scout-1","status":"done","finding":"NY cases 22,345, up about 6%"},
+ {"category":"news","query":"Massachusetts flu activity December 2026 hospitalizations DPH","by":"scout-1","status":"done","finding":"4,419 cases Dec 13-19, from 4,197"},
+ {"category":"news","query":"New Jersey respiratory illness surveillance influenza week ending December 19 2026","by":"scout-1","status":"done","finding":"Newest report found is week 48"},
+ {"category":"news","query":"CIDRAP FluView December 2026 influenza rising New York New England week 50","by":"scout-1","status":"done","finding":"No week 50 regional figures"},
+ {"category":"news","query":"NYC flu cases rising December 2026 health department respiratory illness data","by":"scout-1","status":"done","finding":"NYC cases down about 3% in week ending Dec 19"},
+ {"category":"news","query":"Puerto Rico influenza December 2026 hospitalizations Departamento de Salud","by":"scout-1","status":"done","finding":"Crossed alert threshold, 3,912 weekly cases (search summary only)"},
+ {"category":"news","query":"Virginia Department of Health weekly influenza hospitalizations respiratory illness December 2026","by":"scout-2","status":"done","finding":"ED share rose in week ending Dec 12 after two declines"},
+ {"category":"news","query":"Texas Louisiana Oklahoma Arkansas flu activity week ending December 19, 2026","by":"scout-2","status":"done","finding":"Arkansas cases 1,061 vs 698 (search summary only)"},
+ {"category":"base_rate","query":"FluView 2023-2024 week 52 \"HHS regions\" weekly hospital admission rate ranged from Region highest NHSN","by":"scout-3","status":"done","finding":"From archived reports: same leader three weeks later in 2 of 10 overlapping pairs"},
+ {"category":"base_rate","query":"FluView week 52 ending December 31 2022 HHS Protect laboratory-confirmed influenza hospital admissions by HHS region","by":"scout-3","status":"done","finding":"Report unreadable; 2022-23 regional counts fetched from the NHSN dataset instead"},
+ {"category":"consensus","query":"CDC FluSight forecast influenza hospital admissions December 2026 weeks ending January 2 2027","by":"scout-4","status":"done","finding":"Dec 19 ensemble, approx. by region for Jan 2: R3 7.6, R5 6.6, R2 6.5, R6 6.5"},
+ {"category":"markets","query":"Polymarket OR Kalshi OR Manifold flu hospitalization rate 2026-27 market","by":"scout-4","status":"done","finding":"None found"},
+ {"category":"markets","query":"Manifold Kalshi flu hospitalizations January 2027 market influenza prediction","by":"scout-4","status":"done","finding":"None found"},
+ {"category":"disconfirmation","query":"flu surging this week December 27 2026 hospitals Northeast New York New Jersey record flu admissions","by":"scout-4","status":"done","finding":"Nothing showing a Northeast surge past the South","tests":"that the Northeast is not surging past the South"},
+ {"category":"disconfirmation","query":"California Arizona Nevada OR Oregon Washington flu activity December 24 2026 hospitalizations","by":"scout-5","status":"done","finding":"Region 9 had the largest rise, 5.34 to 6.79","tests":"that Regions 9 and 10 cannot lead"},
+ {"category":"disconfirmation","query":"Utah OR Montana OR South Dakota OR North Dakota flu hospitalizations December 2026","by":"scout-5","status":"done","finding":"Region 8 up 5.52 to 6.48; Colorado admissions up 30%","tests":"that a Mountain or Plains region cannot lead"}
+],
+ "adjustments": [
+  {"event":"NHSN preliminary data for week ending Dec 19 put Region 6 at 8.30 and Region 3 at 7.41","date":"2026-12-23","effect":"Region 6 becomes the leading option; Region 9 raised to 11.5% on its rise to 6.79","sources":[2]},
+  {"event":"Region 3 outgrew Region 6 over the late-December fortnight in all four seasons 2022-23 to 2025-26","date":"2026-01-03","effect":"Region 6 cut from roughly 50% to 37%, Region 3 raised to 32%","sources":[3]},
+  {"event":"FluSight ensemble of Dec 19 has Texas falling and Region 3 about flat to Jan 2","date":"2026-12-19","effect":"supports near parity between Regions 3 and 6","sources":[4]},
+  {"event":"ED flu visit share rose faster in Texas and California than in Pennsylvania in week ending Dec 19","date":"2026-12-19","effect":"keeps Region 6 slightly ahead of Region 3; supports the Region 9 tail","sources":[5]}
+ ]}
