@@ -1,0 +1,12 @@
+{"searches": [
+ {"category": "resolution_source", "query": "CDC FluView Week 50 December 19 2026 influenza-associated pediatric deaths 2026-2027 season total", "by": "main", "status": "done", "finding": "Week 50 not yet published (due 2026-12-29); latest is Week 49: +10, total 25"},
+ {"category": "news", "query": "children flu deaths December 2026 H1N1 pediatric deaths season CIDRAP", "by": "main", "status": "done", "finding": "Only restates the total of 25; no newer figure"},
+ {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold flu pediatric deaths hospitalizations 2026-27 season", "by": "main", "status": "done", "finding": "None found"},
+ {"category": "base_rate", "query": "FluView 2022-2023 season week 49 week 50 week 51 week 52 pediatric deaths so far this season 30 47 61", "by": "main", "status": "done", "finding": "2022-23: 30 (wk49), 47 (wk50), 74 (wk52, +13): +44 over three reports; from search extracts, PDFs could not be fetched"},
+ {"category": "base_rate", "query": "FluView week 52 2019 week 1 2020 influenza-associated pediatric deaths total 2019-2020 season 27 32 reported", "by": "main", "status": "done", "finding": "2019-20: +5 in week 1, total 32"},
+ {"category": "news", "query": "flu hospital admissions week ending December 19 2026 OR December 26 2026 trend declining rising children states report pediatric flu death", "by": "main", "status": "done", "finding": "Week 49 admissions 20,340, down from 22,607; FluSight reported >=70% chance of increase for week ending Dec 26; Utah and South Carolina reported first pediatric deaths"},
+ {"category": "disconfirmation", "query": "FluView pediatric deaths reported this week holiday reporting delays week 51 week 52 week 1 fewer deaths then increase January", "by": "main", "status": "done", "finding": "No clear dip: 2025-26 added +8 in the New Year report then +15; 2024-25 added +5", "tests": "that weekly additions stay near the latest +10 through the holiday weeks"}
+], "adjustments": [
+ {"event": "Prior holiday-period additions exceeded three times the last weekly addition in all three comparable seasons", "date": "2026-01-09", "effect": "+4 on the median, upper tail to 75", "sources": [3, 4, 5, 6, 7]},
+ {"event": "National flu admissions slipped to 20,340 in Week 49 from 22,607 in Week 48", "date": "2026-12-18", "effect": "-2 on the median", "sources": [1, 2]}
+]}
