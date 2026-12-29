@@ -1,0 +1,29 @@
+{"searches": [
+ {"category": "resolution_source", "query": "University of Michigan consumer sentiment final December 2026 56.4 Joanne Hsu interviews", "by": "main", "status": "done", "finding": "Dec final 56.4 (prelim 55.7, Nov 51.5); called tentative; next release 8 Jan; confirmed on sca.isr.umich.edu"},
+ {"category": "consensus", "query": "Michigan consumer sentiment January 2027 preliminary consensus forecast", "by": "main", "status": "done", "finding": "no economist consensus posted yet"},
+ {"category": "markets", "query": "Kalshi OR Polymarket Michigan consumer sentiment January 2027", "by": "main", "status": "done", "finding": "no preliminary-January contract found"},
+ {"category": "markets", "query": "Polymarket University of Michigan consumer sentiment January 2027 odds 55.0-57.9", "by": "main", "status": "done", "finding": "Lines.com paper-trade page on the FINAL January index: 52.0-54.9 33%, 55.0-57.9 33%, 58.0-60.9 21% (snippet; page returned 403)"},
+ {"category": "news", "query": "AAA national average gas price December 28 2026", "by": "main", "status": "done", "finding": "$3.329 on 29 Dec vs $3.517 a month ago (AAA page fetched)"},
+ {"category": "news", "query": "stock market S&P 500 close December 28 2026", "by": "main", "status": "done", "finding": "7,430.93 on 24 Dec"},
+ {"category": "news", "query": "Morning Consult index of consumer sentiment December 2026", "by": "main", "status": "done", "finding": "no headline value; Conference Board 92.2"},
+ {"category": "news", "query": "stocks close Monday December 28 2026 Dow S&P Nasdaq oil", "by": "main", "status": "done", "finding": "nothing relevant"},
+ {"category": "schedule", "query": "US economic calendar January 8 2027 Michigan consumer sentiment prelim forecast week ahead", "by": "main", "status": "done", "finding": "8 Jan 10:00 ET confirmed; no consensus"},
+ {"category": "news", "query": "Conference Board consumer confidence December 2026 cutoff date falls 92.2 post-election Republicans Democrats independents", "by": "main", "status": "done", "finding": "-10.2 to 92.2, survey 1-16 Dec; post-election bounce faded, equity losses cited"},
+ {"category": "upcoming_events", "query": "Fed rate hike January 2027 economy jobs consumers late December 2026", "by": "main", "status": "done", "finding": "January hike about 73-87% priced; meeting is after the release"},
+ {"category": "news", "query": "S&P 500 December 2026 selloff low rebound week ending December 24", "by": "main", "status": "done", "finding": "low 6,893 on 15 Dec, 7,301 by 18 Dec"},
+ {"category": "news", "query": "AP Wall Street stocks December 28 2026 oil gas prices Iran", "by": "main", "status": "done", "finding": "oil at one-week low on Iran talks hopes, Brent about $90"},
+ {"category": "news", "query": "CivicScience OR \"Morning Consult\" consumer sentiment holiday week late December 2026 economic sentiment index latest", "by": "main", "status": "done", "finding": "no gauge covering 23-29 Dec"},
+ {"category": "news", "query": "US strikes Cuba December 28 2026", "by": "main", "status": "done", "finding": "only planning reports through 24 Dec; strike report rests on one secondary source"},
+ {"category": "upcoming_events", "query": "government shutdown deadline January 2027 continuing resolution", "by": "main", "status": "done", "finding": "no January deadline confirmed"},
+ {"category": "base_rate", "query": "\"preliminary\" Michigan consumer sentiment January 2025 OR January 2024 OR January 2023 economists polled by Reuters had forecast", "by": "scout-1", "status": "done", "finding": "Jan 2025 prelim 73.2 vs 74.0; Jan 2026 54.0 vs 52.9"},
+ {"category": "base_rate", "query": "investinglive UMich prelim consumer sentiment 2026 vs expected February March April May June July August September October November", "by": "scout-1", "status": "done", "finding": "eight 2026 prelim-minus-prior-final changes, mean absolute 3.0"},
+ {"category": "base_rate", "query": "January 2019 2018 2017 2016 2015 preliminary Michigan consumer sentiment economists expected bondbuyer", "by": "scout-1", "status": "done", "finding": "+4.6, +0.7, -0.1, -1.5, -7.6"},
+ {"category": "news", "query": "Gallup Economic Confidence Index December 2026", "by": "scout-2", "status": "done", "finding": "-31, up 10, polled 1-14 Dec"},
+ {"category": "news", "query": "Morning Consult consumer sentiment December 2026", "by": "scout-2", "status": "done", "finding": "ICS 89.0, up 1.1, article 22 Dec"},
+ {"category": "news", "query": "Penta-CivicScience Economic Sentiment Index December 2026", "by": "scout-2", "status": "done", "finding": "32.5, unchanged, 16 Dec"},
+ {"category": "disconfirmation", "query": "December 2026 economists consumer confidence rebound temporary; layoffs, Fed rate hike December 2026, ACA premiums January 2027, government shutdown deadline", "by": "scout-3", "status": "done", "finding": "Raymond James: post-midterm sugar-high faded (about the Conference Board index); no January Michigan forecast found", "tests": "that December's 4.9-point jump persists, so the January preliminary is centred near 56.4"}
+], "adjustments": [
+ {"event": "Pump prices kept falling through late December", "date": "2026-12-29", "effect": "+0.4 on the median", "sources": [4]},
+ {"event": "S&P 500 rebound from the 15 December low", "date": "2026-12-24", "effect": "+0.4 on the median", "sources": [9, 10]},
+ {"event": "Post-midterm bounce among Democrats likely to fade", "date": "2026-12-22", "effect": "-0.7 on the median", "sources": [3, 5]}
+]}
