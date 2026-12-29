@@ -1,0 +1,27 @@
+{"searches": [
+ {"category":"news","query":"桜島 噴火 2026年12月29日","by":"main","status":"done","finding":"Search index stops at October; the JMA listing itself (fetched) shows an explosion on 29 Dec 2026"},
+ {"category":"resolution_source","query":"桜島 火山の状況に関する解説情報 2026年12月28日","by":"main","status":"done","finding":"Bulletins 107-113 found; No. 114 (28 Dec) fetched directly: night glow, 2-7 quakes/day, 0 explosions"},
+ {"category":"markets","query":"Sakurajima eruption January 2027 Polymarket Kalshi Manifold","by":"main","status":"done","finding":"none found"},
+ {"category":"base_rate","query":"桜島 か月ぶり 噴火 静穏 再開 南岳山頂火口","by":"main","status":"done","finding":"11 Apr 2026 explosion was the first in 4 months and was followed by repeated eruptions"},
+ {"category":"resolution_source","query":"桜島 爆発 12月29日 18時44分 噴煙 火口縁上","by":"main","status":"done","finding":"only same-date reports of earlier years; 2026 report fetched directly from JMA"},
+ {"category":"base_rate","query":"桜島 月別噴火回数 2021 2022 2023 2024 2025 年間 噴火 爆発 回数","by":"main","status":"done","finding":"annual counted eruptions 145, 235, 215, 99, 361 in 2021-2025"},
+ {"category":"other","query":"桜島 二酸化硫黄 放出量 2026年12月 GNSS 姶良カルデラ 膨張 停滞","by":"main","status":"done","finding":"SO2 2400 t/day on 1 Dec; island inflation stalled since about September"},
+ {"category":"other","query":"Smithsonian GVP weekly volcanic activity report Aira Sakurajima December 2026","by":"main","status":"done","finding":"no late-December report; activity decreasing 14-18 Dec per VolcanoDiscovery"},
+ {"category":"consensus","query":"火山噴火予知連絡会 火山調査委員会 桜島 2026年 評価 見通し 噴火活動","by":"main","status":"done","finding":"JMA expects eruptive activity to continue; no committee document found"},
+ {"category":"other","query":"Sakurajima volcanic ash advisory Tokyo VAAC December 29 2026","by":"main","status":"done","finding":"no 29 Dec advisory indexed; latest found is 1 Dec"},
+ {"category":"news","query":"桜島 爆発 28日ぶり 12月29日 鹿児島 噴煙1200メートル 7合目 噴石","by":"main","status":"done","finding":"nothing relevant for 2026"},
+ {"category":"disconfirmation","query":"桜島 噴火 静穏期 単発 爆発 その後 噴火なし 活動低下 2026年2月 3月 火山活動解説資料","by":"main","status":"done","finding":"the 25 Feb 2026 eruption was isolated; March had zero counted eruptions","tests":"that the 29 December explosion marks a restart rather than an isolated event"},
+ {"category":"base_rate","query":"Sakurajima repose interval explosions clustering statistics Minamidake inter-event time distribution","by":"main","status":"done","finding":"repose intervals are heavy-tailed (log-logistic / lognormal), not Poisson over long records"},
+ {"category":"markets","query":"manifold markets volcano Sakurajima erupt","by":"main","status":"done","finding":"no Sakurajima market found"},
+ {"category":"news","query":"桜島 噴火 12月 2026","by":"scout-1","status":"done","finding":"29 Dec explosion at Minamidake found via tenki.jp listing"},
+ {"category":"base_rate","query":"桜島 爆発 か月ぶり 噴火 ぶり 南岳","by":"scout-1","status":"done","finding":"11 Apr 2026: first explosion in about 4 months"},
+ {"category":"disconfirmation","query":"桜島 約1か月ぶり 爆発 噴煙 鹿児島","by":"scout-1","status":"done","finding":"no systematic record of lull endings found","tests":"that the December lull persists into 7-9 January"},
+ {"category":"news","query":"Sakurajima eruption December 2026","by":"scout-1","status":"done","finding":"no eruption report between 1 and 29 Dec"},
+ {"category":"disconfirmation","query":"桜島 爆発 12月29日 噴煙 18時39分 28日ぶり","by":"scout-1","status":"done","finding":"lull broken 29 Dec 18:39 JST: explosion, plume 1200 m, amount 中量","tests":"that the December lull persists into 7-9 January"},
+ {"category":"base_rate","query":"桜島 噴火 約1か月ぶり 静穏 再開 爆発 2023年 OR 2024年 OR 2025年 桜島で○日ぶり爆発","by":"scout-1","status":"done","finding":"nothing systematic; main agent computed it from JMA yearly tables"},
+ {"category":"news","query":"桜島 爆発 2026年12月29日","by":"scout-1","status":"done","finding":"confirmed by tenki.jp copies of the JMA reports"},
+ {"category":"schedule","query":"桜島 週間火山概況 令和8年12月","by":"main","status":"skipped","finding":""}
+], "adjustments": [
+ {"event":"Restarts since December 2024 were followed by an eruption in the matching window more often (6 of 9) than in 2021-2024","date":"2026-07-12","effect":"+4 pp","sources":[3,4,5]},
+ {"event":"Low seismicity, lower SO2 and stalled island inflation in the 25 and 28 December bulletins","date":"2026-12-28","effect":"-1 pp","sources":[6,7]}
+]}
