@@ -2,7 +2,7 @@
 """Record what a Claude Code run spent, and report rolling spend.
 
 The sweep runs ``claude -p ... --output-format stream-json --verbose``; every turn
-of the session ends in a ``type: result`` event carrying ``total_cost_usd``,
+of the session has a ``type: result`` event carrying ``total_cost_usd``,
 ``usage`` (input, output, cache read/write tokens), ``num_turns``, ``duration_ms``,
 a per-model ``modelUsage`` breakdown, the turn's ``permission_denials`` and the
 session's cumulative ``subagent_stats``. ``record`` merges those events into one
@@ -23,7 +23,11 @@ dump.
 Why the stream and not ``--output-format json``: a subagent runs in the background,
 so the main agent's turn ends while it works and a second turn starts when it
 reports. ``json`` prints only the last turn's result and silently drops the
-earlier turns' cost and denials (checked with CLI 2.1.303 on 2026-10-19).
+earlier turns' tokens, turns and denials (checked with CLI 2.1.303 on 2026-10-19).
+``total_cost_usd`` and ``modelUsage`` are running totals, so the last one stands for
+the session and they are never summed (``merge_results``). Four lines written before
+that was understood are corrected when read: read usage through ``usage_records``,
+not ``ledger_records``.
 
 Two honest limitations:
 
@@ -63,6 +67,34 @@ from _common import REPO, ledger_records
 from search_budget import read_state
 
 USAGE = REPO / "ledger" / "usage.jsonl"
+
+# Lines written while merge_results summed the running totals. The ledger is append-only,
+# so usage_records corrects them on the way out. (run_id, slug) -> how many times the
+# session was counted. Each factor is the recorded Opus cost over the main agent's own
+# tokens (`tokens`, which were right) at list price: 1.000 for every other Opus session,
+# exactly 2, 3 and 4 here. On the December lines the search hook's count agrees.
+OVERCOUNTED: dict[tuple[str, str], int] = {
+    ("41404427016", "2026-11-02-mc46389-rhinovirus-account-more-than-53-5-srag"): 2,
+    ("52436747905", "2026-12-29-mc47382-which-nation-win-women-s-world-cup"): 3,
+    (
+        "52504412792",
+        "2026-12-29-mc47395-which-danger-level-euregio-avalanche-bulletin-assign",
+    ): 4,
+}
+# Here one of the three results held a smaller, intermediate total, so no whole factor
+# fits. Opus is exact (repriced from `tokens`) and so are the searches (the hook's count);
+# Sonnet and Haiku are a third of the recorded sum, the least they can have been.
+# `tokens_all` cannot be split by model, hence None rather than a guess.
+ESTIMATED: dict[tuple[str, str], dict[str, Any]] = {
+    ("52549692461", "2026-12-29-mc47400-taiz-city-under-houthi-control-00-00"): {
+        "cost_usd_equiv": 1.4755,
+        "by_model": {
+            "claude-opus-5-6": 0.8609, "claude-sonnet-5-6": 0.2643, "claude-haiku-5-5": 0.3503,
+        },
+        "web_searches": 21,
+        "tokens_all": None,
+    },
+}
 
 
 def _num(value: Any) -> float:
@@ -349,19 +381,29 @@ def _sum_numbers(dicts: list[dict[str, Any]]) -> dict[str, Any]:
 def merge_results(results: list[dict[str, Any]]) -> dict[str, Any]:
     """One result for the whole session from its per-turn ``result`` events.
 
-    Cost, tokens, turns, duration and per-model usage are per turn, so they are
+    The main agent's tokens (``usage``), turns and duration are per turn, so they are
     summed; ``permission_denials`` are per turn, so they are concatenated;
     ``subagent_stats`` and ``subtype`` are the session's state, so the last turn's
     value stands (verified 2026-10-19: a denial appears only in the turn that hit
     it, while ``subagent_stats.spawned`` repeats in every turn).
+
+    ``total_cost_usd`` and ``modelUsage`` are running totals for the whole call
+    (https://code.claude.com/docs/en/agent-sdk/cost-tracking), so the last nonzero one
+    stands: a crash can end the stream with an error result whose totals are zero. When
+    the main agent's turn ends before its scouts do, ``claude -p`` prints one result per
+    wake-up, all at exit and all with the final total (reproduced with CLI 2.1.358 on
+    2026-12-29), so summing them counted a session once per result.
     """
     if len(results) == 1:
         return results[0]
     merged = dict(results[-1])
-    for key in ("total_cost_usd", "duration_ms", "num_turns"):
+    for key in ("duration_ms", "num_turns"):
         merged[key] = sum(_num(r.get(key)) for r in results)
     merged["usage"] = _sum_numbers([r.get("usage") or {} for r in results])
-    merged["modelUsage"] = _sum_numbers([r.get("modelUsage") or {} for r in results])
+    # Both from the same result, so the per-model costs add up to the total.
+    totals = next((r for r in reversed(results) if _num(r.get("total_cost_usd"))), results[-1])
+    merged["total_cost_usd"] = totals.get("total_cost_usd")
+    merged["modelUsage"] = totals.get("modelUsage") or {}
     merged["permission_denials"] = [
         d for r in results for d in (r.get("permission_denials") or [])
     ]
@@ -560,10 +602,38 @@ def append(rec: dict[str, Any], path: Path = USAGE) -> None:
         fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
 
+def _corrected(rec: dict[str, Any]) -> dict[str, Any]:
+    """``rec`` with a known overcount undone (``OVERCOUNTED``, ``ESTIMATED``), else as is."""
+    key = (str(rec.get("run_id")), str(rec.get("slug")))
+    if key in ESTIMATED:
+        return {**rec, **ESTIMATED[key]}
+    if key not in OVERCOUNTED:
+        return rec
+    factor = OVERCOUNTED[key]
+    out = {
+        **rec,
+        "cost_usd_equiv": round(_num(rec.get("cost_usd_equiv")) / factor, 4),
+        "by_model": {m: round(_num(c) / factor, 4) for m, c in (rec.get("by_model") or {}).items()},
+        "web_searches": round(_num(rec.get("web_searches")) / factor),
+    }
+    if rec.get("tokens_all"):  # absent before 2026-11-08
+        out["tokens_all"] = {k: round(_num(v) / factor) for k, v in rec["tokens_all"].items()}
+    return out
+
+
+def usage_records(path: Path = USAGE) -> list[dict[str, Any]]:
+    """Every usage record in file order, with the known overcounts corrected.
+
+    The one way to read ``ledger/usage.jsonl``: the gate, the budget guard and the
+    results page must all see the same spend.
+    """
+    return [_corrected(rec) for rec in ledger_records(path)]
+
+
 def spend_since(since: dt.datetime, path: Path = USAGE) -> tuple[float, int, int]:
     """``(cost, runs, slugs)`` over usage records at or after ``since``."""
     cost, runs, slugs = 0.0, 0, set()
-    for rec in ledger_records(path):
+    for rec in usage_records(path):
         try:
             ts = dt.datetime.fromisoformat(str(rec.get("ts")))
         except ValueError:

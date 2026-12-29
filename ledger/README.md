@@ -34,7 +34,10 @@ different questions; `.gitattributes` merges the file with git's `union` driver)
 tokens (`tokens`: the main agent; `tokens_all`: every agent), API-equivalent
 `cost_usd_equiv`, web searches, permission denials. Written by `scripts/record_usage.py`;
 the gate's weekly budget guard and its allowance estimate (`scripts/allowance.py`) read
-it, and the results page charts it. Since 2026-11-08 (issue #20), each line also carries,
+it, and the results page charts it. Read it with `record_usage.usage_records()`, never
+raw: four lines (2026-11-02 mc46389; 2026-12-29 mc47382, mc47395, mc47400) carry a cost,
+`by_model`, `tokens_all` and `web_searches` two to four times too high, because the CLI's
+running totals were summed. The lines stay as written; the reader corrects them. Since 2026-11-08 (issue #20), each line also carries,
 where the CLI reported it:
 
 ```jsonc

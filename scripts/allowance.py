@@ -73,8 +73,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ledger_records
-from record_usage import USAGE, parse_instant, refuses, utilization_pct
+from record_usage import USAGE, parse_instant, refuses, usage_records, utilization_pct
 
 FIVE_HOUR = "five_hour"
 SEVEN_DAY = "seven_day"
@@ -220,7 +219,7 @@ def parse_sessions(records: list[dict[str, Any]]) -> list[Session]:
 
 
 def load_sessions(path: Path = USAGE) -> list[Session]:
-    return parse_sessions(ledger_records(path))
+    return parse_sessions(usage_records(path))
 
 
 def _spend(sessions: list[Session], start: dt.datetime, end: dt.datetime) -> float:
@@ -559,7 +558,7 @@ def main() -> None:
     cfg = Config.from_env()
     if args.cmd == "replay":
         since = _when(args.since) if args.since else None
-        print(_replay_table(replay(ledger_records(USAGE), cfg, args.max, since)))
+        print(_replay_table(replay(usage_records(USAGE), cfg, args.max, since)))
         return
     max_cap = getattr(args, "max", 6)
     override = getattr(args, "mode", os.environ.get("FORECAST_MODE", "auto"))
