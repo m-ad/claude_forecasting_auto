@@ -14,9 +14,8 @@ import sys
 import allowance as al
 import pytest
 import tournament_poll as tp
-from _common import ledger_records
 from conftest import REPO
-from record_usage import USAGE
+from record_usage import USAGE, usage_records
 
 NOW = dt.datetime(2026, 11, 2, 12, 0, tzinfo=dt.UTC)
 # 10 allowance points per dollar: every edge below is an exact float.
@@ -336,7 +335,7 @@ def test_round_two_replayed_leans_before_each_refusal_and_never_bursts():
     """
     since = dt.datetime(2026, 11, 2, tzinfo=dt.UTC)
     until = dt.datetime(2026, 11, 3, tzinfo=dt.UTC)
-    rows = [r for r in al.replay(ledger_records(USAGE), ROUND_2, 11, since) if r["gate"] < until]
+    rows = [r for r in al.replay(usage_records(USAGE), ROUND_2, 11, since) if r["gate"] < until]
     by_time = {al._iso(r["gate"]): r for r in rows}
     assert by_time["2026-11-02T04:07Z"]["mode"] == "lean", "lean before the 05:07 refusals"
     assert by_time["2026-11-02T07:08Z"]["started"] == 11

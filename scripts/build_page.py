@@ -68,7 +68,7 @@ from _common import (
     ledger_records,
 )
 from calibration import brier, mc_brier, mc_label
-from record_usage import USAGE
+from record_usage import USAGE, usage_records
 from tournament_registry import load_registry
 
 METACULUS = "https://www.metaculus.com"
@@ -236,7 +236,7 @@ def score_brier(
 def costs_by_slug(path: Path = USAGE) -> dict[str, tuple[float, int]]:
     """``slug -> (API-equivalent cost, runs)`` summed over ``ledger/usage.jsonl``."""
     out: dict[str, tuple[float, int]] = {}
-    for rec in ledger_records(path):
+    for rec in usage_records(path):
         slug = rec.get("slug")
         if not slug:
             continue
@@ -315,7 +315,7 @@ def build_rows(
             forecasts[slug] = rec  # file order is time order per slug: the last wins
     costs = costs_by_slug(usage_path)
     if per_slug is None:
-        records = ledger_records(usage_path)
+        records = usage_records(usage_path)
         per_slug = page_usage.slug_usage(
             page_usage.parse_usage(records),
             page_usage.rates(records, page_usage.al.Config.from_env()),
@@ -925,7 +925,7 @@ def main() -> None:
     )
     args = ap.parse_args()
 
-    usage = page_usage.build(ledger_records(USAGE), list(all_questions()))
+    usage = page_usage.build(usage_records(USAGE), list(all_questions()))
     resolved, closed, dropped = build_rows(per_slug=usage.per_slug)
     if args.no_leaderboards:
         boards, note, bot = [], "not fetched for this build", {}

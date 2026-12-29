@@ -217,8 +217,8 @@ jobs:
           # is broader; this session must run on settings.ci.json alone. Never mark the
           # runner's checkout trusted (hasTrustDialogAccepted) to silence it.
           # stream-json, not json: research-scouts run in the background, which splits
-          # the session into several turns, and json reports only the last one's cost
-          # and denials. record_usage.py merges the per-turn result events.
+          # the session into several turns, and json reports only the last one's
+          # tokens and denials. record_usage.py merges the per-turn result events.
           set +e
           claude -p "$prompt" \
             --model "$MODEL" \

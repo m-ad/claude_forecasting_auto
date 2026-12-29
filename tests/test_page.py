@@ -19,6 +19,7 @@ import page_calib as pc
 import page_hist as ph
 import page_usage as pu
 import pytest
+import record_usage
 from calibration import mc_brier
 from conftest import REPO, SCRIPTS
 
@@ -138,6 +139,16 @@ def test_costs_sum_every_run_of_a_slug(tmp_path):
         encoding="utf-8",
     )
     assert bp.costs_by_slug(usage) == {"a": (0.75, 2), "b": (0.0, 1)}
+
+
+def test_the_page_and_the_gate_read_corrected_usage():
+    # Session mc47395 was logged at four times its cost and searches (record_usage.OVERCOUNTED).
+    slug = "2026-12-29-mc47395-which-danger-level-euregio-avalanche-bulletin-assign"
+    assert bp.costs_by_slug()[slug][0] == pytest.approx(2.0512, abs=1e-3)
+    records = record_usage.usage_records()
+    session = next(s for s in pu.parse_usage(records) if s.slug == slug)
+    assert session.cost == pytest.approx(2.0512, abs=1e-3) and session.searches == 31
+    assert max(s.cost for s in al.load_sessions() if s.ts == session.ts) == session.cost
 
 
 # ============================================================== leaderboards
@@ -530,10 +541,10 @@ def test_rounds_shown_follows_page_usage_rounds(monkeypatch, raw, n):
 
 
 def test_the_real_ledger_builds_a_usage_section_with_its_rounds():
-    from _common import all_questions, ledger_records
-    from record_usage import USAGE
+    from _common import all_questions
+    from record_usage import USAGE, usage_records
 
-    sec = pu.build(ledger_records(USAGE), list(all_questions()), al.Config(), shown=3)
+    sec = pu.build(usage_records(USAGE), list(all_questions()), al.Config(), shown=3)
     assert sec.rounds, "MiniBench rounds 1 and 2 are in the repository"
     for r in sec.rounds:
         assert 0 <= r["submitted"] <= r["questions"]

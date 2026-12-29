@@ -272,8 +272,8 @@ def test_usage_counts_searches_per_model_and_names_denied_tools():
 
 
 def test_usage_merges_the_turns_a_background_subagent_splits_a_session_into():
-    # Shapes as CLI 2.1.303 emits them (2026-10-19): cost, turns and denials are per
-    # turn; subagent_stats is the session's running total, repeated every turn.
+    # total_cost_usd, modelUsage and subagent_stats are the session's running totals;
+    # usage, num_turns and permission_denials cover one turn only.
     stats = {"spawned": 3, "by_type": {"research-scout": 3}}
     turn1 = {
         **RESULT,
@@ -286,10 +286,10 @@ def test_usage_merges_the_turns_a_background_subagent_splits_a_session_into():
     turn2 = {
         **RESULT,
         "num_turns": 8,
-        "total_cost_usd": 0.5,
+        "total_cost_usd": 1.5,
         "permission_denials": [],
         "modelUsage": {
-            "claude-opus-x": {"costUSD": 0.3, "webSearchRequests": 2},
+            "claude-opus-x": {"costUSD": 1.3, "webSearchRequests": 7},
             "claude-sonnet-x": {"costUSD": 0.2, "webSearchRequests": 9},
         },
         "subagent_stats": stats,
@@ -304,6 +304,71 @@ def test_usage_merges_the_turns_a_background_subagent_splits_a_session_into():
     assert rec["denied"] == ["Bash:cd"]
     assert rec["subagents"] == 3 and rec["subagent_types"] == {"research-scout": 3}
     assert rec["tokens"]["input"] == 200
+
+
+def test_results_flushed_at_exit_with_the_same_total_are_counted_once():
+    # CLI 2.1.358 (reproduced 2026-12-29): `claude -p` holds the results back until every
+    # scout is done, then prints one per turn, each stamped with the final totals. Summing
+    # them recorded a $2 session as $8.
+    turns = [
+        {**RESULT, "num_turns": n, "total_cost_usd": 2.05,
+         "modelUsage": {"claude-opus-x": {
+             "costUSD": 2.05, "webSearchRequests": 31, "outputTokens": 900}}}
+        for n in (49, 1, 1, 1)
+    ]
+    rec = record_usage.usage_record(
+        record_usage.parse_result("\n".join(map(json.dumps, turns))),
+        job="j", run_id="1", slug="s", model="opus",
+    )
+    assert rec["cost_usd_equiv"] == 2.05 and rec["by_model"] == {"claude-opus-x": 2.05}
+    assert rec["web_searches"] == 31 and rec["tokens_all"]["output"] == 900
+    assert rec["num_turns"] == 52 and rec["tokens"]["output"] == 200
+
+
+def test_a_final_result_with_zeroed_totals_keeps_the_last_real_ones():
+    # A crash can end the stream with an error result whose totals are zero.
+    crash = {**RESULT, "subtype": "error_during_execution", "is_error": True,
+             "total_cost_usd": 0, "usage": {}, "modelUsage": {}, "num_turns": 1}
+    rec = record_usage.usage_record(
+        record_usage.parse_result("\n".join(map(json.dumps, (RESULT, crash)))),
+        job="j", run_id="1", slug="s", model="opus",
+    )
+    assert rec["cost_usd_equiv"] == 1.2345 and len(rec["by_model"]) == 2
+    assert rec["conclusion"] == "error"
+
+
+def test_known_overcounts_are_corrected_when_the_usage_ledger_is_read(tmp_path):
+    (run_id, slug), factor = next(iter(record_usage.OVERCOUNTED.items()))
+    line = {"run_id": run_id, "slug": slug, "cost_usd_equiv": 2.0 * factor,
+            "by_model": {"claude-opus-x": 2.0 * factor}, "web_searches": 30 * factor,
+            "tokens_all": {"output": 500 * factor}, "tokens": {"output": 100}, "num_turns": 40}
+    other = {**line, "run_id": "another run"}
+    path = tmp_path / "usage.jsonl"
+    before = json.dumps(line) + "\n" + json.dumps(other) + "\n"
+    path.write_text(before, encoding="utf-8")
+    fixed, untouched = record_usage.usage_records(path)
+    assert fixed["cost_usd_equiv"] == 2.0 and fixed["by_model"] == {"claude-opus-x": 2.0}
+    assert fixed["web_searches"] == 30 and fixed["tokens_all"] == {"output": 500}
+    assert fixed["tokens"] == {"output": 100} and fixed["num_turns"] == 40, "per turn: right"
+    assert untouched == other
+    assert path.read_text(encoding="utf-8") == before, "the ledger itself is append-only"
+
+
+def test_every_usage_correction_matches_one_ledger_line_and_its_independent_counts():
+    raw = _common.ledger_records(record_usage.USAGE)
+    keys = [(r.get("run_id"), r.get("slug")) for r in raw]
+    corrections = {**record_usage.OVERCOUNTED, **record_usage.ESTIMATED}
+    assert len(corrections) == len(record_usage.OVERCOUNTED) + len(record_usage.ESTIMATED)
+    fixed = record_usage.usage_records()
+    assert len(fixed) == len(raw)
+    for key in corrections:
+        assert keys.count(key) == 1, key
+        old, new = raw[keys.index(key)], fixed[keys.index(key)]
+        assert 0 < new["cost_usd_equiv"] < old["cost_usd_equiv"]
+        assert sum(new["by_model"].values()) == pytest.approx(new["cost_usd_equiv"], abs=1e-3)
+        # The search hook counted the tool calls itself (absent on the November line).
+        if new.get("search_tool_calls"):
+            assert new["web_searches"] == new["search_tool_calls"]
 
 
 def test_usage_marks_subagents_unknown_when_the_cli_does_not_report_them():
