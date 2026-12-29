@@ -1,0 +1,20 @@
+{"searches": [
+ {"category": "resolution_source", "query": "SOFR rate December 28 2026 New York Fed", "by": "main", "status": "done", "finding": "No 28 Dec print yet; NY Fed API fetched directly: latest is 24 Dec at 4.22"},
+ {"category": "news", "query": "repo rates year-end December 2026 SOFR funding pressure", "by": "main", "status": "done", "finding": "Year-end turn quoted about 4.34; strategists call stress modest and seasonal"},
+ {"category": "news", "query": "Fed standing repo facility usage year-end December 2026", "by": "main", "status": "done", "finding": "Only prior year-ends: $75bn usage on 31 Dec 2025"},
+ {"category": "markets", "query": "SOFR futures January 2027 SR1 implied rate", "by": "main", "status": "done", "finding": "Undated SR1F27 snapshots near 96.9, stale; not used"},
+ {"category": "markets", "query": "Kalshi OR Polymarket SOFR January 2027", "by": "main", "status": "done", "finding": "Kalshi runs a daily SOFR series; no price for the 7 January fixing found"},
+ {"category": "base_rate", "query": "SOFR early January 2026 after year-end decline IORB repo", "by": "main", "status": "done", "finding": "Monthly averages only; daily prints taken from the NY Fed API (7 Jan 2026 = 3.65)"},
+ {"category": "base_rate", "query": "SOFR first week of January spread to IORB history after year-end", "by": "main", "status": "done", "finding": "NY Fed: conditions normalised quickly after year-end 2024"},
+ {"category": "disconfirmation", "query": "SOFR to stay elevated above IORB January 2027 reserves scarce", "by": "main", "status": "done", "finding": "Newsletter opinion only: month-end spikes of 10-20bp expected, 0-5bp over IORB in its hold scenario", "tests": "SOFR eases after the year-end turn to only about 2 bp above IORB by 7 January, below the last print of 4.22"},
+ {"category": "consensus", "query": "Wrightson ICAP repo rates outlook January 2027", "by": "main", "status": "done", "finding": "Nothing relevant (South African repo rate results)"},
+ {"category": "upcoming_events", "query": "Treasury bill auction settlement January 7 2027 13-week 26-week 6-week offering amount new cash paydown", "by": "main", "status": "done", "finding": "6-, 13- and 26-week bills listed as settling 7 January; sizes not announced"},
+ {"category": "upcoming_events", "query": "Treasury General Account projection January 2027 debt ceiling reserves money market strategists", "by": "main", "status": "done", "finding": "Barclays: about $500bn Q1 net issuance and a cash-balance rebuild; JPMorgan: about $110bn bill paydowns first"},
+ {"category": "news", "query": "New York Fed reserve management purchases schedule December 2026 January 2027", "by": "main", "status": "done", "finding": "$10bn of bill purchases from 14 Dec to 14 Jan"},
+ {"category": "consensus", "query": "FOMC December 9 2026 implementation note interest on reserve balances 4.15 standing repo reserve management purchases", "by": "main", "status": "done", "finding": "IORB 4.15 effective 10 December confirmed"},
+ {"category": "other", "query": "reserve balances H.4.1 December 24 2026 Treasury General Account week", "by": "main", "status": "done", "finding": "Week to 16 Dec: reserves $2,995.7bn, TGA $849.7bn"},
+ {"category": "news", "query": "general collateral repo rate December 28 2026 overnight GC turn", "by": "main", "status": "done", "finding": "31 Dec-4 Jan general collateral quoted 4.35/4.30, last 4.32 (report dated 22 Dec)"},
+ {"category": "consensus", "query": "repo market early January 2027 SOFR forecast ease after year-end strategist Barclays JPMorgan \"January\"", "by": "main", "status": "done", "finding": "No numeric January SOFR call; Curvature calls the pressure mostly seasonal"},
+ {"category": "upcoming_events", "query": "Treasury bills net paydown January 2027 bill issuance increase early January coupon settlement repo", "by": "main", "status": "done", "finding": "Treasury plans larger bill auctions in January; TGA peak about $1.025tn in late January"},
+ {"category": "schedule", "query": "New York Fed SOFR publication holiday schedule January 2027", "by": "main", "status": "skipped", "finding": ""}
+], "adjustments": []}
