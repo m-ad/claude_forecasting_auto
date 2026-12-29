@@ -5,10 +5,14 @@ Everything runs offline; the HTTP cases talk to a server on localhost.
 
 from __future__ import annotations
 
+import contextlib
+import gzip
 import json
+import re
 import subprocess
 import sys
 import threading
+import time
 from collections.abc import Iterator
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
@@ -40,7 +44,7 @@ JS_PAGE = """<!doctype html><html><head><title>Dashboard</title></head><body>
 
 
 def _html(body: str, links: bool = False) -> str:
-    return fetch_text.to_text(body.encode(), "text/html", "utf-8", URL, links)[1]
+    return fetch_text.to_text(body.encode(), "text/html", "utf-8", URL, links).text
 
 
 def _rows(text: str) -> list[list[str]]:
@@ -62,7 +66,7 @@ def test_a_table_keeps_every_figure_in_its_own_column():
 
 
 def test_scripts_styles_and_navigation_are_dropped_and_the_title_kept():
-    title, text = fetch_text.to_text(TABLE_PAGE.encode(), "text/html", None, URL)
+    title, text, _ = fetch_text.to_text(TABLE_PAGE.encode(), "text/html", None, URL)
     assert title == "Consumer prices"
     assert "# Consumer prices" in text and "Released 2026-12-18" in text
     for noise in ("tracking", "color", "Home", "next.html"):
@@ -92,13 +96,67 @@ def test_links_are_kept_on_request_and_made_absolute():
             [["a", "1"], ["b", "2"]],
         ),
         ("<tr><td rowspan=x colspan=''>a</td><td>1</td></tr>", [["a", "1"]]),
+        # a colspan across a cell still open from above uses that row of it up
+        (
+            "<tr><td>1<td rowspan=2>2<td>3<tr><td colspan=3>4<tr><td>5<td>6<td>7",
+            [["1", "2", "3"], ["4", "4", "4"], ["5", "6", "7"]],
+        ),
+        (
+            "<tr><td>1<td rowspan=3>2<td>3<tr><td colspan=3>4<tr><td>5<td>7",
+            [["1", "2", "3"], ["4", "4", "4"], ["5", "2", "7"]],
+        ),
+        # cells inside a stray form are still this row's cells
+        ("<tr><form><td>1</td><td>2</td></form></tr>", [["1", "2"]]),
+        # totals come last and stay under the columns, wherever the source puts them
+        (
+            "<tfoot><tr><td>all<td>3</tfoot><tbody><tr><td>a<td>1<tr><td>b<td>2",
+            [["a", "1"], ["b", "2"], ["all", "3"]],
+        ),
+        ("<tr><td><img alt=down src=x>0.3<td>1", [["down 0.3", "1"]]),
     ],
-    ids=["zero", "short-row", "sections", "malformed"],
+    ids=["zero", "short-row", "sections", "malformed", "overlap", "long-overlap", "form", "tfoot", "alt"],
 )
 def test_span_edge_cases(rows, expected):
     # Closing tags left out, as older statistics pages do.
     # The bare table has no header, so markdownify puts an empty one on top.
     assert _rows(_html(f"<html><body><table>{rows}</table></body></html>"))[2:] == expected
+
+
+def test_a_colspan_typo_does_not_explode_the_table():
+    text = _html("<html><body><table><tr><td colspan=100000>a<td>1</table></body></html>")
+    assert len(_rows(text)[-1]) == fetch_text.MAX_COLSPAN + 1
+
+
+@pytest.mark.parametrize(
+    ("html", "expected"),
+    [
+        ("<span>3.2</span><span>4.1</span>", "3.2 4.1"),
+        ("<span>3.2%</span><!-- --><span>-4.1%</span>", "3.2% -4.1%"),
+        ("58.9<b>7</b>", "58.9**7**"),
+        ("319,900<a href='#n1'>1</a>", "319,900^1^"),
+        ("319,900<span style='vertical-align: super'>1</span>", "319,900^1^"),
+        ("319,900 <a href='#'>12</a>", "319,900 12"),
+        ("3<span hidden>66</span>", "3"),
+        ("3<b style='display:none'>66</b>", "3"),
+        ("3<span style='visibility: hidden'>66</span>", "3"),
+        ("CO<sub>2</sub> 10<sup>6</sup>", "CO~2~ 10^6^"),
+        ("net_sales_mt * 2", "net_sales_mt * 2"),
+    ],
+)
+def test_figures_are_not_glued_to_their_neighbours(html, expected):
+    assert _html(f"<html><body><p>{html}</p></body></html>") == expected
+
+
+def test_block_spans_and_role_tables_keep_their_columns():
+    row = "<tr><td><span style='display:block'>3.2</span><span style='display:block'>4.1</span>"
+    assert _rows(_html(f"<html><body><table>{row}</table></body></html>"))[-1] == ["3.2  4.1"]
+    text = _html(
+        "<html><body><div role=table><div role=rowgroup><div role=row>"
+        "<span role=columnheader>Land</span><span role=columnheader>Rate</span></div></div>"
+        "<div role=rowgroup><div role=row><span role=cell>US</span><span role=cell>3.1</span>"
+        "</div></div></div></body></html>"
+    )
+    assert _rows(text) == [["Land", "Rate"], ["---", "---"], ["US", "3.1"]]
 
 
 def test_a_layout_table_does_not_garble_the_data_table_inside_it():
@@ -119,6 +177,43 @@ def test_a_javascript_only_page_says_so_and_what_to_do():
         _html(JS_PAGE)
 
 
+def test_a_script_page_with_only_a_stub_of_text_is_a_javascript_page():
+    with pytest.raises(RuntimeError, match="All it says: 'Loading data'"):
+        _html("<html><body><p>Loading data</p><script>go()</script></body></html>")
+
+
+def test_a_script_page_without_table_figures_warns_that_they_may_be_missing():
+    # JMA's earthquake list and the NY Fed's SOFR page: plenty of text, no figures.
+    page = "<html><body><p>{}</p>{}<script>go()</script></body></html>"
+    notes = [
+        fetch_text.to_text(page.format("menu " * 100, table).encode(), "text/html", None, URL).notes
+        for table in ("<table><tr><th>Rate</table>", "<table><tr><td>4.31</table>")
+    ]
+    assert "JavaScript" in notes[0][0] and notes[1] == []
+
+
+@pytest.mark.parametrize(
+    ("text", "encoding", "header", "meta"),
+    [
+        ("桜島の噴火", "euc_jp", "EUC-JP", ""),
+        ("①総合指数 103.6", "cp932", "Shift_JIS", ""),
+        ("①総合指数 103.6", "cp932", None, "<meta charset=shift_jis>"),
+        ("Уровень −5", "utf-8", "no-such-charset", ""),
+        ("Ceny źródło", "iso8859_2", "iso-8859-2", "<meta charset=utf-8>"),
+    ],
+    ids=["header", "vendor-character", "meta", "unknown-name", "header-beats-meta"],
+)
+def test_a_page_is_read_in_the_charset_it_declares(text, encoding, header, meta):
+    body = f"<html><head>{meta}</head><body>{text}</body></html>".encode(encoding)
+    assert fetch_text.to_text(body, "text/html", header, URL).text == text
+
+
+def test_a_stray_byte_garbles_itself_and_nothing_else():
+    body = "<html><body>été −5 \udcff</body></html>".encode("utf-8", "surrogateescape")
+    page = fetch_text.to_text(body, "text/html", "utf-8", URL)
+    assert page.text == "été −5 \ufffd" and page.notes == [fetch_text.GARBLED]
+
+
 def test_a_short_page_without_scripts_is_a_page():
     assert _html("<html><body>Level: 3</body></html>") == "Level: 3"
 
@@ -126,7 +221,7 @@ def test_a_short_page_without_scripts_is_a_page():
 # ------------------------------------------------------------------ other bodies
 def test_json_is_reindented_with_its_digits_untouched():
     body = b'{"value":1.10,"n":12345678901234567890,"name":"\xe6\xa1\x9c","x":[0.30]}'
-    _, text = fetch_text.to_text(body, "application/json", None, URL)
+    text = fetch_text.to_text(body, "application/json", None, URL).text
     assert text.splitlines()[1:4] == [
         ' "value": 1.10,', ' "n": 12345678901234567890,', ' "name": "桜",'
     ]
@@ -135,8 +230,21 @@ def test_json_is_reindented_with_its_digits_untouched():
 
 def test_csv_and_declared_charsets_are_read_as_they_are():
     body = "date,値\n2026-12-01,3.10\n".encode("shift_jis")
-    _, text = fetch_text.to_text(body, "text/csv", "shift_jis", URL)
+    text = fetch_text.to_text(body, "text/csv", "shift_jis", URL).text
     assert text == "date,値\n2026-12-01,3.10"
+
+
+def test_empty_columns_of_a_data_file_stay():
+    body = b"\n\tJan\tFeb\t\nUS\t1\t2\t\n"
+    text = fetch_text.to_text(body, "text/tab-separated-values", None, URL).text
+    assert text == "\tJan\tFeb\t\nUS\t1\t2\t"
+
+
+def test_an_undeclared_shift_jis_file_is_guessed_for_japanese_hosts_only():
+    jp = fetch_text.to_text("年,値\n".encode("cp932"), "text/csv", None, "https://www.stat.go.jp/a")
+    assert jp.text == "年,値"
+    fr = fetch_text.to_text("été,1\n".encode("cp1252"), "text/csv", None, URL)
+    assert fr.text == "été,1"
 
 
 @pytest.mark.parametrize(
@@ -186,6 +294,26 @@ def server(monkeypatch) -> Iterator[str]:
                 self.send_response(302)
                 self.send_header("Location", "https://www.metaculus.com/questions/1/")
                 self.end_headers()
+            elif self.path in ("/short", "/gzip", "/half-gzip", "/br"):
+                raw = gzip.compress(TABLE_PAGE.encode())
+                body = {"/gzip": raw, "/half-gzip": raw[:-40]}.get(self.path, b"2026-01,3.41")
+                self.send_response(200)
+                self.send_header("Content-Type", "text/plain")
+                if "gzip" in self.path:
+                    self.send_header("Content-Encoding", "gzip")
+                if self.path == "/br":
+                    self.send_header("Content-Encoding", "br")
+                length = 5000 if self.path == "/short" else len(body)
+                self.send_header("Content-Length", str(length))
+                self.end_headers()
+                self.wfile.write(body)
+            elif self.path == "/drip":
+                self.send_response(200)
+                self.end_headers()
+                with contextlib.suppress(OSError):
+                    for _ in range(100):
+                        self.wfile.write(b"x")
+                        time.sleep(0.02)
             elif self.path in ("/table?a=1&b=2", "/%E6%A1%9C"):
                 self.send_response(200)
                 self.send_header("Content-Type", "text/html; charset=utf-8")
@@ -215,6 +343,42 @@ def test_an_http_error_points_to_the_fallback(server):
         fetch_text.fetch(f"{server}/blocked")
 
 
+@pytest.mark.parametrize(
+    ("path", "match"),
+    [("short", "cut off after 12 of 5,000"), ("half-gzip", "cut off"), ("br", "br-compressed")],
+)
+def test_an_incomplete_or_unreadable_body_is_refused(server, path, match):
+    # "2026-01,3.41" could be the first half of "3.4152".
+    with pytest.raises(RuntimeError, match=match):
+        fetch_text.fetch(f"{server}/{path}")
+
+
+def test_an_unrequested_gzip_body_is_unpacked(server):
+    assert fetch_text.fetch(f"{server}/gzip")[0] == TABLE_PAGE.encode()
+
+
+def test_a_dripping_server_and_a_huge_body_are_given_up(server, monkeypatch):
+    monkeypatch.setattr(fetch_text, "DEADLINE", 0.1)
+    with pytest.raises(RuntimeError, match=r"took over 0\.1 s"):
+        fetch_text.fetch(f"{server}/drip")
+    monkeypatch.setattr(fetch_text, "MAX_BYTES", 100)
+    with pytest.raises(RuntimeError, match="larger than"):
+        fetch_text.fetch(f"{server}/table?a=1&b=2")
+
+
+def test_a_non_ascii_host_is_encoded(monkeypatch):
+    seen = []
+
+    def refuse(self, req, *args, **kwargs):
+        seen.append(req.full_url)
+        raise OSError("offline")
+
+    monkeypatch.setattr(fetch_text.urllib.request.OpenerDirector, "open", refuse)
+    with pytest.raises(RuntimeError, match="offline"):
+        fetch_text.fetch("https://例え.jp/a")
+    assert seen == ["https://xn--r8jz45g.jp/a"]
+
+
 def test_a_non_ascii_path_is_fetched_and_is_not_a_redirect(server):
     body, ctype, charset, final = fetch_text.fetch(f"{server}/桜")
     assert body and (ctype, charset) == ("text/html", "utf-8")
@@ -236,6 +400,13 @@ def test_the_cli_writes_a_dated_file_into_raw_local(server, tmp_path, monkeypatc
     assert "| Energy | 0.7 | -4.6 | 13.9 |" in text
     printed = capsys.readouterr().out
     assert out.name in printed and "not committed" in printed
+    line = int(re.search(r"table rows with figures, the first on line (\d+)", printed)[1])
+    assert text.split("\n")[line - 1].startswith("| Item |")  # "12 months" has a digit
+
+    monkeypatch.setattr(fetch_text, "MAX_CHARS", 100)
+    fetch_text.main()
+    assert "characters cut from the middle" in out.read_text(encoding="utf-8")
+    assert "the middle was cut" in capsys.readouterr().out
 
 
 def test_pages_that_differ_only_in_their_query_get_different_files():
