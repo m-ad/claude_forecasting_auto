@@ -1,0 +1,25 @@
+{"searches": [
+ {"category":"resolution_source","query":"geoservices.buergernetz.bz.it timeseries 50360SF HS, several windows Nov-Dec 2026 (fetch)","by":"main","status":"done","finding":"107.1 cm at 11:30 CET on 29 Dec; 108.9 at 07:00; peak 131.4 on 26 Dec"},
+ {"category":"consensus","query":"Open-Meteo ECMWF/GFS/ICON/UKMO/GEM/AIFS daily precipitation (fetch)","by":"main","status":"done","finding":"31 Dec-7 Jan about 41 mm ECMWF, 49 mm GFS, 57 mm AIFS, 34 mm GEM"},
+ {"category":"consensus","query":"Open-Meteo ECMWF and GFS ensemble snowfall members (fetch)","by":"main","status":"done","finding":"median about 30 cm ECMWF, 26 cm GFS for 31 Dec-7 Jan"},
+ {"category":"news","query":"Ahrntal Schneefall Neujahr Wetter Südtirol 29. Dezember 2026","by":"main","status":"done","finding":"no usable New Year amount"},
+ {"category":"news","query":"Alto Adige previsioni neve Valle Aurina 31 dicembre 2026 gennaio 2027","by":"main","status":"done","finding":"meteo.it search summary: 5-15 cm on border ridges; year-end front confirmed"},
+ {"category":"news","query":"Lawinenreport Südtirol Zillertaler Alpen Schneedecke Setzung 29. Dezember 2026","by":"main","status":"done","finding":"no bulletin text found"},
+ {"category":"markets","query":"Polymarket OR Kalshi OR Manifold Alps snow depth January 2027","by":"main","status":"done","finding":"none found"},
+ {"category":"base_rate","query":"Prettau Merbalm Schneehöhe Station 2002 m","by":"main","status":"done","finding":"35 cm on 7 Jan 2026; 19 cm on 23 Nov 2026"},
+ {"category":"base_rate","query":"seasonal snow settlement rate snow depth decrease after heavy snowfall cm per day Alps study new snow densification","by":"main","status":"done","finding":"no cm/day rate; settling and wind change new-snow density fast"},
+ {"category":"consensus","query":"Kasern Prettau Schneevorhersage Neuschnee 9 Tage bergfex Januar 2027","by":"main","status":"done","finding":"nothing usable"},
+ {"category":"consensus","query":"Speikboden Klausberg snow forecast January 2027","by":"main","status":"done","finding":"only old snapshots"},
+ {"category":"upcoming_events","query":"Alpen Wetter Trend Anfang Januar 2027 Nordstau Schneefall Dreikönig","by":"main","status":"done","finding":"cold to 6 Jan; ECMWF milder 6-10 Jan"},
+ {"category":"other","query":"ECMWF precipitation forecast bias Alps main ridge snowfall underestimate overestimate verification mountain stations","by":"main","status":"done","finding":"older studies: overestimates above 10 mm/day, underestimates below"},
+ {"category":"other","query":"automatic snow depth sensor wind erosion fresh snow density alpine station settlement percent per day","by":"main","status":"done","finding":"mean hourly new snow density 68 kg/m3, wind matters"},
+ {"category":"news","query":"neve Alpi confine Alto Adige inizio gennaio 2027 previsioni stau foehn Epifania","by":"main","status":"done","finding":"snow 31 Dec, further fronts 2-4 Jan, no local totals"},
+ {"category":"news","query":"Wetter Südtirol Jänner 2027 Nordstau Alpenhauptkamm Schneefall Prognose Dreikönig","by":"scout-1","status":"done","finding":"province: snow from 30-31 Dec, light ridge snow 2 Jan, some 3 Jan"},
+ {"category":"news","query":"Wetterprognose Tauern Neuschnee Silvester 2026 Anfang Jänner 2027 Nordwestströmung Föhn","by":"scout-1","status":"done","finding":"southern massifs favoured on 31 Dec"},
+ {"category":"news","query":"Alto Adige previsioni neve 31 dicembre - 8 gennaio 2027 cresta di confine stau da nord Epifania favonio","by":"scout-1","status":"done","finding":"possible northerly intrusion around Epiphany, low confidence"},
+ {"category":"upcoming_events","query":"PowderGuide weather blog December 29 2026 New Year northwest stau early January 2027 Alps outlook high pressure Epiphany","by":"scout-1","status":"done","finding":"Snowplaza 28 Dec: 20-30 cm typical on 2 Jan, about 36 cm at Obertauern"},
+ {"category":"disconfirmation","query":"GeoSphere Austria Trend 2. bis 8. Jänner 2027 Alpennordseite Nordstau Hohe Tauern Neuschnee Sturm Lawinenwarndienst","by":"scout-1","status":"done","finding":"official text says only light snow on 2 Jan; no thaw at 2000 m forecast","tests":"new snow of about 42 mm water adds more depth than settlement removes"}
+], "adjustments": [
+ {"event":"Old pack from the 24-26 December storm keeps settling","date":"2026-12-29","effect":"-13 cm","sources":[1]},
+ {"event":"Fronts forecast for 31 December to 7 January","date":"2026-12-31","effect":"+30 cm net on the median","sources":[2,3,4]}
+]}
