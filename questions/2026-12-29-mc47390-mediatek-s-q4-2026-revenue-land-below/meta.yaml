@@ -1,0 +1,49 @@
+slug: 2026-12-29-mc47390-mediatek-s-q4-2026-revenue-land-below
+title: Will MediaTek's Q4 2026 revenue land below, within, or above its NT$210.1–221.8bn guidance range?
+source: metaculus
+url: https://www.metaculus.com/questions/47390/
+post_id: 47390
+question_id: 47635
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T06:07:44Z'
+  closes: '2026-12-29T09:07:44Z'
+  submitted: '2026-12-29T06:20:32+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Below NT$210.1bn: 0.23
+      Within NT$210.1–221.8bn (inclusive): 0.44
+      Above NT$221.8bn: 0.33
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.44
+  iqr:
+  - 0.38
+  - 0.5
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

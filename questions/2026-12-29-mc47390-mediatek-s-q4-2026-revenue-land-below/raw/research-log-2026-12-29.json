@@ -1,0 +1,31 @@
+{"searches": [
+  {"category": "resolution_source", "query": "聯發科 11月營收 715億 創新高 12月 財測 達標 法人", "by": "main", "status": "done", "finding": "Nov NT$71.505bn, +29.95% MoM; December needs NT$83.6bn for the low end. MediaTek's own table fetched and confirms Oct 55,026 / Nov 71,505"},
+  {"category": "news", "query": "MediaTek December 2026 revenue TPU v8t shipments guidance Q4 Bernstein", "by": "main", "status": "done", "finding": "Guidance 210.1-221.8bn; accelerator guide raised from ~US$2.0bn to US$2.5bn on 30 Oct; no December figure"},
+  {"category": "consensus", "query": "聯發科 12月營收 預估 第四季 TPU 出貨 外資 2026年12月", "by": "main", "status": "done", "finding": "Local estimates: December ~NT$85bn, Q4 NT$218.3bn and NT$220bn"},
+  {"category": "consensus", "query": "Third Moment Research MediaTek Q4 guidance December revenue probability", "by": "main", "status": "done", "finding": "Piece not found; its 70% is known only from the question text"},
+  {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold MediaTek revenue December 2026", "by": "main", "status": "done", "finding": "None found"},
+  {"category": "upcoming_events", "query": "新台幣 兌美元 匯率 收盤 2026年12月28日", "by": "main", "status": "done", "finding": "33.043 on 24 Dec, 33.032 on 21 Dec, versus 31.7 in guidance"},
+  {"category": "other", "query": "MediaTek Q3 2026 earnings call transcript fourth quarter smartphone revenue decline sequential accelerator back-end loaded December", "by": "main", "status": "done", "finding": "Transcript read from MediaTek PDF: confident of US$2.5bn, seasonal softness in consumer electronics, nothing on monthly phasing"},
+  {"category": "upcoming_events", "query": "新台幣 11月 平均匯率 兌美元 2026年11月底 收盤 貶值 月線", "by": "main", "status": "done", "finding": "End-Nov 32.946, down 0.468 in the month, so end-Oct ~32.48"},
+  {"category": "consensus", "query": "Bernstein MediaTek November revenue \"December\" US$3bn consensus v8t volume shipments begun", "by": "main", "status": "done", "finding": "Bernstein note not found; known only from the question text"},
+  {"category": "other", "query": "Alchip OR GUC OR Broadcom TPU December 2026 shipments hyperscaler ASIC monthly revenue November 2026 KYEC 京元電 TPU 測試 12月", "by": "main", "status": "done", "finding": "No December supply-chain read-through; Kuo (20 Nov) reports more MediaTek 8t volume planned for 2027"},
+  {"category": "consensus", "query": "聯發科 12月營收 850億 投顧 第4季營收 2200億 達成率 匯率", "by": "main", "status": "done", "finding": "Returned Q4 2025 only: actual 150.188bn vs guidance 142.1-150.1bn"},
+  {"category": "consensus", "query": "聯發科 TPU v8t 12月出貨 加速 第四季營收 2183億 法人 手機備貨高峰已過", "by": "main", "status": "done", "finding": "FTNN 13 Dec: analysts keep Q4 at NT$218.3bn, December TPU shipments to accelerate; Oct+Nov slightly below their expectation"},
+  {"category": "news", "query": "聯發科 股價 12月28日 2026 外資 TPU", "by": "main", "status": "done", "finding": "No late-December shipment warning"},
+  {"category": "consensus", "query": "MediaTek 2454 Q4 2026 revenue consensus estimate January 28 2027 earnings forecast TWD", "by": "main", "status": "done", "finding": "Investing.com Q4 forecast NT$222.44bn, just above the guidance ceiling"},
+  {"category": "upcoming_events", "query": "新台幣 10月 平均匯率 11月 平均匯率 2026 央行 美元 月平均 32", "by": "main", "status": "done", "finding": "No Oct/Nov monthly averages found"},
+  {"category": "news", "query": "MediaTek third quarter 2026 revenue guidance NT$ billion outlook July 2026 earnings call", "by": "scout-1", "status": "done", "finding": "Q3 2026 guide 152.2-159.8bn at NT$32; actual 168.06bn"},
+  {"category": "base_rate", "query": "聯發科 法說 財測區間 營收 超越財測高標 低標 2022 第三季 第四季 下修 未達財測", "by": "scout-1", "status": "done", "finding": "Q3 2022 within near low; Q4 2022 within, barely"},
+  {"category": "base_rate", "query": "聯發科 2023年 各季營收 財測 超標 達陣 第一季957億 第二季981億 第三季1100億 第四季1295億", "by": "scout-1", "status": "done", "finding": "Q3 2023 and Q4 2023 above range"},
+  {"category": "base_rate", "query": "聯發科 2026年第一季營收 第二季營收 財測區間 超標 3月營收 6月營收 2026", "by": "scout-1", "status": "done", "finding": "Q1 2026 within near high; Q2 2026 above"},
+  {"category": "base_rate", "query": "聯發科 2025年第四季營收1501億 超越財測 2025第三季 1420億 第二季1503億 2024第四季1380億 財測高標", "by": "scout-1", "status": "done", "finding": "Q4 2025 above by NT$0.09bn. Checked quarters: 5 above, 3 within, 0 below; partial coverage"},
+  {"category": "disconfirmation", "query": "MediaTek TPU shipment delay 2027 Zebrafish December 2026", "by": "scout-2", "status": "done", "finding": "No report of a Q4 slip; delays reported concern the later TPU v9", "tests": "that management's US$2.5bn Q4 accelerator guidance implies December is back-loaded enough to reach NT$83.6bn"},
+  {"category": "disconfirmation", "query": "聯發科 TPU 12月 遞延 載板 缺料 出貨 明年首季 2026年12月", "by": "scout-2", "status": "done", "finding": "Substrate supply named as main shipment constraint (14 Dec); no Q4 slip reported", "tests": "that no substrate shortage pushes Q4 accelerator shipments into 2027"},
+  {"category": "news", "query": "聯發科 第四季營收 超標 上修 12月營收上看 TPU 京元電 出貨放量", "by": "scout-2", "status": "done", "finding": "No estimate of December above NT$95bn found"},
+  {"category": "consensus", "query": "聯發科 12月營收 835億 財測 第4季 2026年12月", "by": "scout-3", "status": "done", "finding": "Press repeats threshold arithmetic, not a December forecast"},
+  {"category": "disconfirmation", "query": "聯發科 12月下旬 2026 TPU 出貨 遞延 CoWoS 下修 第4季營收 法人預期 股價重挫", "by": "scout-3", "status": "done", "finding": "Nomura target cut (21 Dec) concerns 2027-28; no Q4 estimate cut found", "tests": "that there was no late-December TPU slip or Q4 cut"}
+],
+ "adjustments": [
+  {"event": "October and November revenue leaves December needing a 17% rise on a record month", "date": "2026-12-10", "effect": "+20 pp on Below, +11 pp on Within, -31 pp on Above", "sources": [1, 5]},
+  {"event": "NT dollar near 33.0 versus the 31.7 guidance rate", "date": "2026-12-24", "effect": "+5 pp on Above, taken from Below", "sources": [3]}
+]}
