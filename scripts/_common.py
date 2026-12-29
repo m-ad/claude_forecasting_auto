@@ -78,6 +78,9 @@ REPO = Path(__file__).resolve().parent.parent
 QUESTIONS = REPO / "questions"
 LEDGER = REPO / "ledger" / "forecasts.jsonl"
 TEMPLATES = REPO / "templates"
+# Under a question's raw/: text extracted from other people's pages and PDFs. The
+# repository is public, so .gitignore and the sweep's dry-run artifact leave it out.
+LOCAL_DIR = "local"
 
 SRC_ABBREV = {
     "metaculus": "mc",

@@ -25,7 +25,7 @@ questions/<YYYY-MM-DD>-<src><id>-<slug>/
 ├── forecast.md     # THE DELIVERABLE — newest version on top, full history below
 ├── research.md     # working log (individual questions only; not for one-shot questions)
 └── raw/            # dated snapshots: the Metaculus question text, distributions, prices
-    └── local/      # web pages fetched by scripts/fetch_text.py; gitignored, never committed
+    └── local/      # text of fetched web pages and PDFs; gitignored, never committed
 ```
 
 Tournament questions carry a `tournament` block in `meta.yaml` (which tournament, the

@@ -45,7 +45,7 @@ from pathlib import Path
 from typing import TYPE_CHECKING
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import QUESTIONS, find_slug, make_stdio_lenient, today
+from _common import LOCAL_DIR, QUESTIONS, find_slug, make_stdio_lenient, today
 
 if TYPE_CHECKING:
     from bs4 import BeautifulSoup, Tag
@@ -53,7 +53,6 @@ if TYPE_CHECKING:
 # Names the tool, not the repository or its owner; not "Mozilla/..." for the reason
 # given in pdf_text.py.
 USER_AGENT = "fetch-text/1.0"
-LOCAL_DIR = "local"  # under raw/; .gitignore and the sweep's artifact step name it too
 TIMEOUT = 30
 MAX_BYTES = 20 * 1024 * 1024
 MAX_CHARS = 500_000

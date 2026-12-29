@@ -291,7 +291,7 @@ jobs:
         with:
           name: dry-run-${{ matrix.q.post_id }}
           # The budget file too: the hook's counts are otherwise only in the Step Summary.
-          # Not raw/local: fetched web pages, other people's text, and the artifacts of a
+          # Not raw/local: fetched pages and PDFs, other people's text, and the artifacts of a
           # public repository are public.
           path: |
             questions/${{ steps.prep.outputs.slug }}

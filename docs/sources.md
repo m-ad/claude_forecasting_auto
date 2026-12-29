@@ -40,5 +40,5 @@ per domain. For paywalled pages, retry the URL prefixed with `https://archive.is
 Numbered list at the bottom of `forecast.md`: title, URL, access date.
 Snapshot anything volatile (prices, aggregations, series) into `questions/<slug>/raw/`
 with a dated filename — a URL that changes underneath you is not a citation.
-Whole web pages are the exception: `scripts/fetch_text.py` keeps them in `raw/local/`, which is
-never committed (copyright; the repository is public). Record the figures and their date instead.
+Whole web pages and PDFs are the exception: `scripts/fetch_text.py` and `scripts/pdf_text.py`
+keep their text in `raw/local/`, which is never committed (copyright; the repository is public). Record the figures and their date instead.
