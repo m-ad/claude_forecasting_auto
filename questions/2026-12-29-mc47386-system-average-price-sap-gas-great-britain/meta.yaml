@@ -1,0 +1,46 @@
+slug: 2026-12-29-mc47386-system-average-price-sap-gas-great-britain
+title: Will the System Average Price (SAP) of gas in Great Britain exceed 5.10 p/kWh on 7 January 2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47386/
+post_id: 47386
+question_id: 47631
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T04:28:55Z'
+  closes: '2026-12-29T07:28:55Z'
+  submitted: '2026-12-29T05:16:29+00:00'
+  submitted_forecast:
+    probability_yes: 0.6
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.6
+  iqr:
+  - 0.51
+  - 0.68
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

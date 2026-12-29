@@ -1,0 +1,30 @@
+{"searches": [
+{"category":"resolution_source","query":"system average price SAP gas daily December 2026 p/kWh National Gas","by":"main","status":"done","finding":"no daily values in results; tracker page fetched directly: SAP 5.066 on 27 Dec, 4.847 on 25 Dec"},
+{"category":"news","query":"NBP UK gas price 28 December 2026 p/therm","by":"main","status":"done","finding":"UK gas 158.77 p/therm on 28 Dec (Trading Economics); 164.00 on 29 Dec"},
+{"category":"news","query":"UK day-ahead gas NBP January contract market report 24 December OR 28 December OR 29 December 2026","by":"main","status":"done","finding":"24 Dec report: day-ahead 149.00, January 164.04 p/therm"},
+{"category":"markets","query":"Polymarket OR Kalshi TTF natural gas price January 2027","by":"main","status":"done","finding":"Kalshi has TTF contracts; none on GB SAP or on 7 January"},
+{"category":"news","query":"European gas prices Dutch British wholesale colder weather early January Reuters 28 December 2026","by":"main","status":"done","finding":"nothing relevant for this date"},
+{"category":"base_rate","query":"UK SAP gas price daily history early January 2026 December 2025 day-ahead p/therm rebound after Christmas","by":"main","status":"done","finding":"day-ahead 73.25 p/th on 22 Dec 2025; losses mostly reversed in the final week of December 2025"},
+{"category":"consensus","query":"gas price outlook January 2027 analysts TTF storage Russian LNG ban 1 January 2027","by":"main","status":"done","finding":"EU storage 54.95% on 24 Dec, record low for the date; ING sees easing through 2027"},
+{"category":"other","query":"National Gas Britain demand forecast linepack system price day-ahead gas 29 December 2026","by":"main","status":"done","finding":"nothing relevant"},
+{"category":"base_rate","query":"\"day-ahead\" NBP gas p/therm \"January 2026\" market report 2 January 2026 OR 7 January 2026 OR 8 January 2026 settled","by":"main","status":"done","finding":"day-ahead fell 7.5% to 73.20 p/th in week to 12 Jan 2026"},
+{"category":"base_rate","query":"NBP day-ahead gas price early January 2025 p/therm versus late December 2024 cold snap daily settlement","by":"main","status":"done","finding":"week to 6 Jan 2025 +8.0% to 124.23; week to 13 Jan 2025 -7.4% to 115.05"},
+{"category":"news","query":"Prestige energy market report 29 December 2026 NBP day-ahead January February contract","by":"main","status":"done","finding":"no 29 Dec report; 1 Dec day-ahead 210.00 vs Jan 213.53; 10 Dec 180.50 vs 186.87"},
+{"category":"base_rate","query":"Team Energy UK wholesale gas prices 8 January 2024 day-ahead gas p/th week change; 9 January 2023 day-ahead gas","by":"main","status":"done","finding":"week to 5 Jan 2024 +9.4% to 87.50; week to 12 Jan 2024 -8.6% to 80.00"},
+{"category":"base_rate","query":"Team Energy UK wholesale energy prices 5 January 2026 day-ahead gas rose p/th","by":"main","status":"done","finding":"no figure for 5 Jan 2026; +37.3% to 100.50 in week to 19 Jan 2026"},
+{"category":"news","query":"European gas prices TTF December 29 2026","by":"scout-1","status":"done","finding":"TTF up to about EUR 66 on 28 Dec on colder forecasts"},
+{"category":"news","query":"UK wholesale gas price NBP pence per therm December 2026","by":"scout-1","status":"done","finding":"24 Dec NBP 162.32 p/th, four-month low"},
+{"category":"news","query":"Strait of Hormuz Qatar LNG tanker transit talks December 2026","by":"scout-1","status":"done","finding":"Qatar loading about 2 cargoes a day vs 3 pre-war; attacks continue"},
+{"category":"upcoming_events","query":"Norway gas flows outage Gassco Troll December 2026","by":"scout-1","status":"done","finding":"nominations about 332 mcm/d on 22 Dec; small Troll reduction"},
+{"category":"disconfirmation","query":"QatarEnergy tanker exits Hormuz December 27 2026 Iran permission ceasefire talks","by":"scout-1","status":"done","finding":"no ceasefire or formal talks in the last 10 days","tests":"that supply risk keeps the front month near 160 p/therm"},
+{"category":"upcoming_events","query":"weather forecast early January 2027 Europe cold snap UK wind gas demand","by":"scout-1","status":"done","finding":"colder through 6 Jan but above seasonal average on the continent"},
+{"category":"upcoming_events","query":"Met Office long range forecast January 2027 issued December 2026","by":"scout-2","status":"done","finding":"2-11 Jan: cold at first, then Atlantic lows, stronger winds, temperatures recovering"},
+{"category":"upcoming_events","query":"BBC Weather monthly outlook 1-10 January 2027 cold snap or milder windy","by":"scout-2","status":"done","finding":"28 Dec report: cold snap short-lived, milder in first week of January"},
+{"category":"disconfirmation","query":"sudden stratospheric warming NOT forecast early January 2027 polar vortex stronger ECMWF 28 December 2026 Europe mild wet Atlantic","by":"scout-2","status":"done","finding":"warming forecast mid-January, too late for 7 January","tests":"that no major cold spell is in place on 7 January"},
+{"category":"disconfirmation","query":"gas prices 29 December 2026 cold weather LNG wind Europe jump","by":"scout-3","status":"done","finding":"day-ahead 145.75 sits below the January contract at 156.99: the forward overstates the prompt","tests":"that the NBP front month is a fair centre for the 7 January SAP"},
+{"category":"news","query":"UK wholesale gas 29 December 2026 wind forecast cold January demand Norwegian outage","by":"scout-3","status":"done","finding":"wind above normal 23-29 Dec; nothing specific for 7 January"},
+{"category":"news","query":"Iran US talks Hormuz tanker attack 28 December 2026 LNG","by":"scout-3","status":"done","finding":"four tanker-attack alerts since 27 Dec; Trump: no immediate plan to strike"}
+], "adjustments": [
+{"event":"Front-month NBP trades above the spot price (about 159-164 p/therm against a 148.5 SAP)","date":"2026-12-29","effect":"+16 pp","sources":[2,3,4]},
+{"event":"Forecast turn to windier, less cold Atlantic weather around 7 January","date":"2026-12-29","effect":"-2 pp","sources":[6,7]}
+]}
