@@ -1,0 +1,9 @@
+{"searches": [
+ {"category": "resolution_source", "query": "WTI crude oil February 2027 futures settle December 28 2026", "by": "main", "status": "done", "finding": "Barchart page empty on fetch; Investing.com table gives 79.89 close on 2026-12-28, 80.47 live on 2026-12-29"},
+ {"category": "news", "query": "oil prices Tuesday December 29 2026 Brent WTI", "by": "main", "status": "done", "finding": "WTI about 81 early 2026-12-28; Hormuz attacks vs possible US-Iran talks"},
+ {"category": "markets", "query": "Polymarket Kalshi WTI crude oil price January 2027", "by": "main", "status": "done", "finding": "No 8 January market found; year-end contracts: >75 94%, >80 67%, >85 12% (undated page)"},
+ {"category": "base_rate", "query": "OVX crude oil volatility index December 2026", "by": "main", "status": "done", "finding": "FRED OVX 36.79 on 2026-12-24; December realised daily rms move 2.56% from the price table"},
+ {"category": "upcoming_events", "query": "OPEC+ meeting January 2027 production decision", "by": "main", "status": "done", "finding": "Policy unchanged; next major decision June 2027"},
+ {"category": "news", "query": "oil settles Monday December 28 Iran talks Hormuz crude falls WTI settled", "by": "main", "status": "done", "finding": "WTI about 80 on 2026-12-28; two tankers struck near Oman; Tehran has not responded to talks offer"},
+ {"category": "disconfirmation", "query": "why oil prices could spike or slump early January 2027 Iran strike deal analysts WTI", "by": "main", "status": "done", "finding": "Banks expect lower 2027 averages, Hormuz is the upside risk; no dated catalyst inside the window that implies drift", "tests": "median equals the latest futures price (no drift over eight sessions)"}
+], "adjustments": []}
