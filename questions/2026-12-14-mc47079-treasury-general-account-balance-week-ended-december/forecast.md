@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T06:29:25Z -> 2026-12-14T09:29:25Z |
 | **Type** | numeric |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 835, IQR [800, 868] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -79,3 +79,7 @@ The recent years carry more weight than 2022–23, because 2024–25 came under 
 **Date**: 2026-12-14
 **Forecast**: Median 835 $bn, IQR [800 $bn, 868 $bn]
 **Thesis**: In 2022–2025 the TGA moved −4 to +100bn (median about +24) from the second Wednesday of December to the pre-Christmas Wednesday. The mid-December tax bump mostly unwinds by then. Applied to the Dec 9 level of 823 and anchored by Treasury's 850 end-December guidance, that gives about 835. The forecast is most sensitive to how much of the Dec 15 tax and settlement inflow is still in the account on Dec 23.
+
+## Resolution — 2026-12-29
+
+Resolved **872.5** (synced from the Metaculus API). The bot's forecast was 835 [800, 868]. Official spot peer score: +14.03.

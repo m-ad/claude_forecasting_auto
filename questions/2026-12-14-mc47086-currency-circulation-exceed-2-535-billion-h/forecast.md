@@ -6,7 +6,7 @@
 | **Tournament** | minibench — one shot, window 2026-12-14T12:02:15Z -> 2026-12-14T15:02:15Z |
 | **Type** | binary |
 | **Opened / Closes / Resolves** | 2026-12-14 / 2026-12-14 / 2026-12-24 |
-| **Status** | closed |
+| **Status** | resolved |
 | **Current forecast** | Median 40.0%, IQR [32.0%, 48.0%] (v1, 2026-12-14) |
 | **Community** | hidden — bot tournament |
 | **Next review** | — |
@@ -73,3 +73,7 @@ The Dec 16 figure (released Dec 17): a gain ≥ +4B would push this above 60%; a
 **Date**: 2026-12-14
 **Forecast**: Median 40.0%, IQR [32.0%, 48.0%]
 **Thesis**: The threshold needs +14.1B in two weeks; no year since 2019 managed that over a comparably aligned window (exact analog 2020 Dec 9→23: +10.4B; FRED WCICL). The unusually strong Nov–Dec 2026 momentum (Dec 2→9 +2.0B vs usual declines) lifts it close to a coin flip; the Dec 16 print is the key unknown.
+
+## Resolution — 2026-12-29
+
+Resolved **no** (synced from the Metaculus API). The bot's forecast was 40.0% [32.0%, 48.0%]. Official spot peer score: +7.28.
