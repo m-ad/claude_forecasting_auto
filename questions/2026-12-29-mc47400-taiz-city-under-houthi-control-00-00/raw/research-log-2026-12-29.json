@@ -1,0 +1,26 @@
+{"searches": [
+{"category":"resolution_source","query":"Taiz city Houthis fighting December 29 2026","by":"main","status":"done","finding":"Government still holds the city on 27-28 Dec; Houthi assaults on eastern front reported repelled"},
+{"category":"news","query":"تعز الحوثيون قلعة القاهرة معارك 28 ديسمبر 2026","by":"main","status":"done","finding":"Conflicting claims about Cairo Castle; capture unverified and denied by government"},
+{"category":"news","query":"Critical Threats Iran Update December 28 2026 Taiz Houthi","by":"main","status":"done","finding":"28 Dec update (fetched): Houthis likely hold majority of Jabal Sabr, not yet attempted to descend into city"},
+{"category":"markets","query":"Polymarket Houthis capture Taiz","by":"main","status":"done","finding":"Castle-only market: 31 Dec 18%, 31 Jan 62%, 31 Mar 83%; undated snapshot"},
+{"category":"news","query":"تعز اليوم 29 ديسمبر الجيش الوطني الحوثيين جبل صبر العروس","by":"main","status":"done","finding":"29 Dec: strikes on Jabal Sabr, clashes east of the city"},
+{"category":"upcoming_events","query":"Yemen ceasefire talks Taiz siege UN envoy Saudi Houthi late December 2026","by":"main","status":"done","finding":"No new ceasefire or Taiz deal found"},
+{"category":"markets","query":"Kalshi OR Manifold Houthis control Taiz probability January 2027","by":"main","status":"done","finding":"No Kalshi; Manifold before Jan 2027 22%, before Apr 66%, 8 trades, incoherent"},
+{"category":"other","query":"Saudi-led coalition air strikes Taiz reinforcements break siege December 28","by":"main","status":"done","finding":"Heavy strikes, siege not broken"},
+{"category":"news","query":"Taiz AFP Reuters AP Houthis city centre residents street fighting December 28 29","by":"main","status":"done","finding":"No confirmed fighting in the city centre"},
+{"category":"consensus","query":"Houthis Taiz city analysts expect fall weeks urban warfare defenders number fighters","by":"main","status":"done","finding":"Crisis Group's Nagi (October): not easy to take Taiz; siege may be preferred to storming"},
+{"category":"news","query":"Taiz Houthi offensive December 2026 heights seized neighbourhoods government forces","by":"scout-1","status":"done","finding":"No confirmation of neighbourhoods taken"},
+{"category":"base_rate","query":"El Fasher siege timeline RSF enters city until fall October 2025 how long Aleppo 2016 offensive duration","by":"scout-1","status":"done","finding":"El Fasher ~63 days, Aleppo 37 days"},
+{"category":"base_rate","query":"study duration of urban battles sieges how often besieged cities fall base rate RAND urban warfare dataset","by":"scout-1","status":"done","finding":"No directly usable rate"},
+{"category":"base_rate","query":"Battle of Marib 2021 Balaq mountains Houthis never captured; Aden 2015 Houthis entered city expelled July; Hodeidah 2018 offensive halted Stockholm; Taiz 2015 siege","by":"scout-1","status":"done","finding":"All four Yemeni cases: attacker never fully took the city"},
+{"category":"base_rate","query":"Goma January 2025 M23 entered city captured days; Wad Madani December 2023 RSF capture days; Bakhmut battle duration; Aleppo 2016 offensive November 15 fall December 22","by":"scout-1","status":"done","finding":"Goma ~5 days, Wad Madani 4 days, Bakhmut ~9.5 months"},
+{"category":"news","query":"Taiz city Houthi advance December 2026","by":"scout-2","status":"done","finding":"Al-Arous lost 23-24 Dec, confirmed by four officials"},
+{"category":"news","query":"تعز الحوثيون المقاومة انهيار الجبهات المدينة ديسمبر 2026","by":"scout-2","status":"done","finding":"18 Dec report of command disputes among defenders"},
+{"category":"disconfirmation","query":"Taiz supply road cut al-Dabab Houthis encircle city ammunition shortage evacuation residents flee December 29 2026","by":"scout-2","status":"done","finding":"Encircled since October; no reported ammunition exhaustion","tests":"organised resistance in the city will last at least 11 more days"},
+{"category":"disconfirmation","query":"تعز جبل صبر العروس الحوثي انسحاب قوات خيانة نقص ذخيرة وساطة استسلام 29 ديسمبر","by":"scout-2","status":"done","finding":"No surrender talks found; Houthi amnesty offer only","tests":"organised resistance in the city will last at least 11 more days"},
+{"category":"disconfirmation","query":"Houthis enter Taiz city could fall analysis government defences weakening December 28 2026","by":"scout-2","status":"done","finding":"SouthFront claims neighbourhoods entered and collapse; uncorroborated","tests":"organised resistance in the city will last at least 11 more days"},
+{"category":"news","query":"الحوثيون على مشارف مدينة تعز إعلام المسيرة سقوط وشيك دعوة للاستسلام العفو العام أبناء تعز 28 ديسمبر 2026","by":"scout-2","status":"done","finding":"Saree urged fighters to surrender under amnesty"}
+],"adjustments":[
+{"event":"City centre still government-held and Houthis not reported to have descended from Jabal Sabr","date":"2026-12-28","effect":"-7 pp","sources":[1,2,3]},
+{"event":"Houthi capture of Jabal al-Arous and most of Jabal Sabr","date":"2026-12-24","effect":"+2 pp","sources":[1,4]}
+]}
