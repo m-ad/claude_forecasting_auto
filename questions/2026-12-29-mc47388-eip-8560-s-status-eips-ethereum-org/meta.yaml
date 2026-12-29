@@ -1,0 +1,51 @@
+slug: 2026-12-29-mc47388-eip-8560-s-status-eips-ethereum-org
+title: 'What will EIP-8560''s status be on eips.ethereum.org on 9 January 2027: Final, Last Call, Review,
+  or other?'
+source: metaculus
+url: https://www.metaculus.com/questions/47388/
+post_id: 47388
+question_id: 47633
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-09'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T05:39:01Z'
+  closes: '2026-12-29T08:39:01Z'
+  submitted: '2026-12-29T06:16:44+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Final: 0.022
+      Last Call: 0.967
+      Review: 0.006
+      Any other status, or EIP-8560 no longer listed on eips.ethereum.org: 0.005
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.967
+  iqr:
+  - 0.945
+  - 0.98
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
