@@ -1,0 +1,46 @@
+slug: 2026-12-29-mc47391-december-2026-jobs-report-show-average-hourly
+title: Will the December 2026 jobs report show average hourly earnings up less than 3.2% from a year earlier?
+source: metaculus
+url: https://www.metaculus.com/questions/47391/
+post_id: 47391
+question_id: 47636
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T07:08:35Z'
+  closes: '2026-12-29T10:08:35Z'
+  submitted: '2026-12-29T07:18:10+00:00'
+  submitted_forecast:
+    probability_yes: 0.45
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.45
+  iqr:
+  - 0.39
+  - 0.52
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null

@@ -1,0 +1,195 @@
+{
+ "searches": [
+  {
+   "category": "resolution_source",
+   "query": "November 2026 jobs report average hourly earnings year over year percent",
+   "by": "main",
+   "status": "done",
+   "finding": "AHE 38.10, +8c, 3.0% y/y (2026-12-04)"
+  },
+  {
+   "category": "consensus",
+   "query": "December 2026 nonfarm payrolls preview average hourly earnings consensus forecast January 8 2027",
+   "by": "main",
+   "status": "done",
+   "finding": "no consensus yet; found Continuum preview"
+  },
+  {
+   "category": "consensus",
+   "query": "Continuum Economics December 2026 non-farm payroll preview average hourly earnings 0.3%",
+   "by": "main",
+   "status": "done",
+   "finding": "page fetched: 0.29% m/m unrounded, 3.2% y/y"
+  },
+  {
+   "category": "markets",
+   "query": "Kalshi OR Polymarket average hourly earnings December 2026 jobs report",
+   "by": "main",
+   "status": "done",
+   "finding": "Kalshi KXAHEG only: any month Aug26-Jul27 above 3.7%, bid 16 / ask 19c"
+  },
+  {
+   "category": "base_rate",
+   "query": "average hourly earnings calendar effect survey week 15th of month pay period soft wage growth Goldman",
+   "by": "main",
+   "status": "done",
+   "finding": "BLS documents a pay-period-length effect; no Goldman text"
+  },
+  {
+   "category": "news",
+   "query": "US wage growth December 2026 ADP pay insights Indeed wage tracker",
+   "by": "main",
+   "status": "done",
+   "finding": "no December 2026 data"
+  },
+  {
+   "category": "consensus",
+   "query": "week ahead January 2027 jobs report average hourly earnings expected year over year 3.1% OR 3.2%",
+   "by": "main",
+   "status": "done",
+   "finding": "no consensus published"
+  },
+  {
+   "category": "news",
+   "query": "Atlanta Fed wage growth tracker November 2026",
+   "by": "main",
+   "status": "done",
+   "finding": "3.9% per snippet, unverified"
+  },
+  {
+   "category": "news",
+   "query": "November 2026 jobs report wages 0.2% 3.0% economists expect wage growth December",
+   "by": "main",
+   "status": "done",
+   "finding": "no December wage forecast"
+  },
+  {
+   "category": "consensus",
+   "query": "Trading Economics United States average hourly earnings yoy December 2026 forecast",
+   "by": "main",
+   "status": "done",
+   "finding": "no current December figure"
+  },
+  {
+   "category": "schedule",
+   "query": "Employment Situation establishment survey benchmark revision February 2027 seasonally adjusted earnings revised December 2026 release household only",
+   "by": "main",
+   "status": "done",
+   "finding": "payroll benchmark comes with January report in Feb 2027"
+  },
+  {
+   "category": "base_rate",
+   "query": "September 2026 jobs report average hourly earnings 0.1% calendar quirk survey week wages economists",
+   "by": "main",
+   "status": "done",
+   "finding": "Sept first print +5c to 37.81, later 37.88; no calendar explanation found"
+  },
+  {
+   "category": "markets",
+   "query": "Polymarket December jobs report January 8 2027 payrolls unemployment",
+   "by": "main",
+   "status": "done",
+   "finding": "no wage market found"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "average hourly earnings rebound December 2026 forecast 0.4% wages accelerate minimum wage inflation",
+   "by": "main",
+   "status": "done",
+   "finding": "no 0.4% forecast found",
+   "tests": "that the Dec 6-12 survey week makes December soft (<=8 cents) rather than a 9+ cent gain"
+  },
+  {
+   "category": "base_rate",
+   "query": "jobs report 2026 average hourly earnings versus consensus expected 0.3% month 12-month, November 2026 jobs report December 4",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "first-print/revision table: 12-report prior-month revision mean +0.25c, mean abs 2.25c"
+  },
+  {
+   "category": "base_rate",
+   "query": "January 9, 2026 jobs report December average hourly earnings 0.3% 3.8% vs expected 3.6%; February 11 January report; March 6 February report estimate",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "first-print/revision table: 12-report prior-month revision mean +0.25c, mean abs 2.25c"
+  },
+  {
+   "category": "base_rate",
+   "query": "December 2024 jobs report average hourly earnings 0.3% 3.9% expected 4.0%; December 2023 report earnings 0.4% 4.1% expected 3.9%",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "first-print/revision table: 12-report prior-month revision mean +0.25c, mean abs 2.25c"
+  },
+  {
+   "category": "base_rate",
+   "query": "December 16, 2025 jobs report November average hourly earnings 0.1% 3.5% expected 0.3% 3.6%",
+   "by": "scout-1",
+   "status": "done",
+   "finding": "first-print/revision table: 12-report prior-month revision mean +0.25c, mean abs 2.25c"
+  },
+  {
+   "category": "news",
+   "query": "December 2026 jobs report preview average hourly earnings calendar effect survey week 15th rebound",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no analyst source on calendar effect sign/size; Nov week also excluded the 15th"
+  },
+  {
+   "category": "news",
+   "query": "November 2026 employment situation average hourly earnings 3.0% calendar effect economists say December rebound",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no analyst source on calendar effect sign/size; Nov week also excluded the 15th"
+  },
+  {
+   "category": "consensus",
+   "query": "average hourly earnings November 2026 calendar effect 15th of the month survey week Goldman OR Pantheon wages understated December",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no analyst source on calendar effect sign/size; Nov week also excluded the 15th"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "average hourly earnings calendar bias survey week ends before 15th semi-monthly payroll understate wage growth Goldman rebound next month",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no analyst source on calendar effect sign/size; Nov week also excluded the 15th",
+   "tests": "that the Dec 6-12 survey week makes December soft (<=8 cents) rather than a 9+ cent gain"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "\"calendar effect\" average hourly earnings 2026 jobs report \"15th\" survey week wages soft rebound expected economists",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no analyst source on calendar effect sign/size; Nov week also excluded the 15th",
+   "tests": "that the Dec 6-12 survey week makes December soft (<=8 cents) rather than a 9+ cent gain"
+  },
+  {
+   "category": "disconfirmation",
+   "query": "November 2026 jobs report wages Pantheon OR Wells Fargo OR \"Capital Economics\" average hourly earnings 3.0% lowest since 2021 distortion revisions October",
+   "by": "scout-2",
+   "status": "done",
+   "finding": "no analyst source on calendar effect sign/size; Nov week also excluded the 15th",
+   "tests": "that the Dec 6-12 survey week makes December soft (<=8 cents) rather than a 9+ cent gain"
+  }
+ ],
+ "adjustments": [
+  {
+   "event": "December reference week is Dec 6-12 (12th is a Saturday)",
+   "date": "2026-12-12",
+   "effect": "+8 pp",
+   "sources": [
+    2,
+    6
+   ]
+  },
+  {
+   "event": "Continuum Economics December preview: 0.29% m/m, 3.2% y/y",
+   "date": "2026-12-17",
+   "effect": "-1 pp",
+   "sources": [
+    5
+   ]
+  }
+ ]
+}
