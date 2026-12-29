@@ -499,6 +499,37 @@ def test_question_rows_carry_model_effort_mode_and_estimated_allowance():
     assert page.count("<th>Est. allowance</th>") == 3, "resolved, closed, per round"
 
 
+@pytest.mark.parametrize(
+    ("record", "label"),
+    [
+        ({"model": "opus", "model_resolved": "claude-opus-5-6"}, "Opus 5.6"),
+        ({"model": "opus", "model_resolved": "claude-opus-5-5-20261001"}, "Opus 5.5"),
+        ({"model": "opus", "model_resolved": "claude-opus-5-6[1m]"}, "Opus 5.6"),
+        ({"model": "opus", "model_resolved": "claude-opus-5-20260101"}, "Opus 5"),
+        # Before model_resolved was recorded: the id by_model lists for the alias's family,
+        # not the scouts' (Sonnet) or the search tool's (Haiku).
+        ({"model": "opus", "by_model": {"claude-haiku-5-5": 0.1, "claude-sonnet-5-5": 0.2,
+                                        "claude-opus-5-5": 1.0}}, "Opus 5.5"),
+        # Two versions of the family: which was the main model is unknown, so no guess.
+        ({"model": "opus", "by_model": {"claude-opus-5-5": 1.0, "claude-opus-5-6": 1.0}}, "Opus"),
+        ({"model": "opus", "by_model": {}}, "Opus"),
+        ({}, "other"),
+    ],
+)
+def test_model_label_names_the_version_when_the_record_does(record, label):
+    assert pu.model_label(record) == label
+
+
+def test_model_versions_reach_questions_rounds_and_tooltips():
+    metas = [_meta(1, 0), _meta(2, 5)]
+    records = [_use(metas[0][0], 1, model_resolved="claude-opus-5-5"),
+               _use(metas[1][0], 6, model_resolved="claude-opus-5-6")]
+    sec = pu.build(records, metas, al.Config(), shown=3)
+    assert [sec.per_slug[slug]["models"] for slug, _ in metas] == [["Opus 5.5"], ["Opus 5.6"]]
+    assert sec.rounds[0]["models"] == ["Opus 5.5", "Opus 5.6"]
+    assert "\nOpus 5.5 · success" in sec.html and "\nOpus 5.6 · success" in sec.html
+
+
 def test_titles_reach_tooltips_escaped():
     slug, meta = _meta(1, 0, title='<img src=x onerror="alert(1)">')
     sec = pu.build([_use(slug, 1)], [(slug, meta)], al.Config(), shown=3)

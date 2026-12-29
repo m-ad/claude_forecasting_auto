@@ -8,7 +8,7 @@ the tooltips (hover, or tap on a phone).
 
 1. **Sessions, by index**: API-equivalent cost, turns and web searches of every
    session on a MiniBench question, one panel each (three scales, so three charts, never
-   a second axis), coloured by the main model; refused sessions as grey stubs; a line
+   a second axis), coloured by the main model's family; refused sessions as grey stubs; a line
    where each round starts.
 2. **Question cadence per round**: each question's window as a bar, submitted or
    missed, with the periods of refused sessions shaded; the last ``PAGE_USAGE_ROUNDS``
@@ -34,6 +34,7 @@ import datetime as dt
 import html
 import math
 import os
+import re
 import statistics
 import sys
 from dataclasses import dataclass, field
@@ -129,6 +130,7 @@ class UsageSession:
     start: dt.datetime
     slug: str | None
     family: str
+    model: str  # the main model's label, with its version when the record names it
     cost: float
     turns: int
     searches: int
@@ -168,6 +170,32 @@ def _number(value: Any) -> float:
     return float(value) if ok and not math.isnan(value) else 0.0
 
 
+def model_label(rec: dict[str, Any]) -> str:
+    """The main model of a usage record as shown, e.g. ``Opus 5.6``.
+
+    Parameters
+    ----------
+    rec : dict[str, Any]
+        One line of ``ledger/usage.jsonl``.
+
+    Returns
+    -------
+    str
+        Family and version, or the family alone when the record does not settle the version.
+    """
+    name = rec.get("model_resolved") or rec.get("model")
+    family = al.model_family(name)
+    if not rec.get("model_resolved"):
+        # Records before 2026-11-16 hold only the alias; ``by_model`` still lists the ids
+        # that ran. Two ids of one family would make the main one a guess, so take neither.
+        ids = [m for m in rec.get("by_model") or {} if al.model_family(m) == family]
+        name = ids[0] if len(ids) == 1 else name
+    label = FAMILY_LABEL.get(family, family.capitalize())
+    # At most two digits per part, so a date suffix (-20261001) is not read as a version.
+    found = re.search(rf"{family}-(\d{{1,2}})(?:-(\d{{1,2}}))?(?!\d)", str(name or "").lower())
+    return f"{label} {'.'.join(g for g in found.groups() if g)}" if found else label
+
+
 def parse_usage(records: list[dict[str, Any]]) -> list[UsageSession]:
     """Usage records as sessions, oldest first; a line without a time is skipped."""
     out = []
@@ -183,6 +211,7 @@ def parse_usage(records: list[dict[str, Any]]) -> list[UsageSession]:
                 start=ts - dt.timedelta(seconds=_number(rec.get("duration_s"))),
                 slug=rec.get("slug"),
                 family=al.model_family(rec.get("model_resolved") or rec.get("model")),
+                model=model_label(rec),
                 cost=max(_number(rec.get("cost_usd_equiv")), 0.0),
                 turns=int(_number(rec.get("num_turns"))),
                 searches=int(_number(rec.get("web_searches"))),
@@ -286,8 +315,8 @@ def slug_usage(
             u["served"] += 1
             u["turns"] += s.turns
             u["searches"] += s.searches
-        if not s.refused and FAMILY_LABEL[s.family] not in u["models"]:
-            u["models"].append(FAMILY_LABEL[s.family])
+        if not s.refused and s.model not in u["models"]:
+            u["models"].append(s.model)
         for key, value in (("efforts", s.effort), ("modes", s.mode)):
             if value and value not in u[key]:
                 u[key].append(value)
@@ -399,7 +428,7 @@ def sessions_chart(sessions: list[UsageSession], round_of: dict[str, int]) -> st
     # one hit column per session, all panels, carrying the tooltip
     for i, s in enumerate(sessions):
         tip = (f"${s.cost:.2f} · {s.turns} turns · {s.searches} searches\n"
-               f"{FAMILY_LABEL[s.family]} · {s.conclusion or '—'}"
+               f"{s.model} · {s.conclusion or '—'}"
                f"{' · ' + s.mode if s.mode else ''}\n"
                f"{s.ts:%Y-%m-%d %H:%M} UTC · session {i + 1}\n{s.slug or ''}")
         out.append(f'<rect class="hit" x="{_f(LEFT + i * slot)}" y="{top}" width="{_f(slot)}" '
@@ -500,7 +529,7 @@ def round_rows(rnds: list[Round], rate: Rates) -> list[dict[str, Any]]:
             "cost_usd": round(sum(s.cost for s in r.sessions), 2),
             "allowance_7d_pct": round(sum(rate.points(s, "seven_day") for s in r.sessions), 1),
             "median_searches": statistics.median([s.searches for s in served]) if served else None,
-            "models": sorted({FAMILY_LABEL[s.family] for s in served}),
+            "models": sorted({s.model for s in served}),
             "efforts": sorted({s.effort for s in r.sessions if s.effort}),
             "modes": sorted({s.mode for s in r.sessions if s.mode}),
             "sessions": len(r.sessions),
