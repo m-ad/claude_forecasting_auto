@@ -1,0 +1,53 @@
+slug: 2026-12-29-mc47395-which-danger-level-euregio-avalanche-bulletin-assign
+title: Which danger level will the Euregio avalanche bulletin assign to the Upper Ahr Valley (Hinteres
+  Ahrntal) for 8 January 2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47395/
+post_id: 47395
+question_id: 47640
+type: multiple_choice
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T10:33:38Z'
+  closes: '2026-12-29T13:33:38Z'
+  submitted: '2026-12-29T10:52:42+00:00'
+  submitted_forecast:
+    probability_yes_per_category:
+      Level 1 — Low: 0.005
+      Level 2 — Moderate: 0.21
+      Level 3 — Considerable: 0.74
+      Level 4 — High: 0.035
+      Level 5 — Very High: 0.005
+      No danger rating published for the region for 8 January 2027: 0.005
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.74
+  iqr:
+  - 0.66
+  - 0.81
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
