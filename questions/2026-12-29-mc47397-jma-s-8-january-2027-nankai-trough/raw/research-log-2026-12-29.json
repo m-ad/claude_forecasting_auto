@@ -1,0 +1,25 @@
+{"searches": [
+ {"category": "resolution_source", "query": "南海トラフ地震関連解説情報 令和8年12月7日 第112回 深部低周波地震 四国西部", "by": "main", "status": "done", "finding": "Search gave older reports only; fetched the 7 Dec 2026 release directly: no Tokai item, next meeting 8 Jan 2027"},
+ {"category": "news", "query": "2026年12月 東海 深部低周波微動 愛知県 短期的ゆっくりすべり", "by": "main", "status": "done", "finding": "No news on December; found the 7 Dec packet"},
+ {"category": "resolution_source", "query": "気象庁 週間地震概況 2026年12月 深部低周波地震 東海", "by": "main", "status": "done", "finding": "Found JMA weekly Nankai PDFs; No.52 (18-24 Dec) shows a dense Tokai cluster"},
+ {"category": "base_rate", "query": "Tokai region tremor short-term slow slip event recurrence interval months Aichi Obara", "by": "main", "status": "done", "finding": "Roughly 6 months, from a simulation abstract"},
+ {"category": "news", "query": "Hi-net 深部低周波微動活動状況 2026年12月 東海 紀伊半島北部 活発", "by": "main", "status": "done", "finding": "Nothing for December"},
+ {"category": "markets", "query": "Polymarket Manifold Nankai Trough earthquake January 2027 slow slip", "by": "main", "status": "done", "finding": "No matching market"},
+ {"category": "base_rate", "query": "愛知県 深部低周波微動 東海 短期的スロースリップ 発生間隔 約6か月 2026年 長期的ゆっくりすべり", "by": "main", "status": "done", "finding": "No explicit interval"},
+ {"category": "schedule", "query": "評価検討会 令和9年1月8日 定例 南海トラフ 次回", "by": "main", "status": "done", "finding": "Nothing beyond the 7 Dec release, which gives 8 Jan 2027"},
+ {"category": "consensus", "query": "地震調査委員会 2026年12月 地震活動の評価 東海 深部低周波地震 愛知県東部", "by": "main", "status": "done", "finding": "Nothing on December Tokai tremor"},
+ {"category": "news", "query": "愛知県 深部低周波微動 12月20日 12月24日 2026 スロースリップ 東海 発生中", "by": "main", "status": "done", "finding": "No December text report; review material cites about half-yearly recurrence in Aichi"},
+ {"category": "disconfirmation", "query": "2026年7月 東海 深部低周波地震 微動 短期的ゆっくりすべり 7月14日 気象庁 評価検討会 8月7日", "by": "main", "status": "done", "finding": "The 15-17 July Tokai tremor was in the packet table but not in the 7 Aug list: visible clusters are not always listed", "tests": "that a Tokai cluster visible in the JMA weekly plot will be listed as a notable episode"},
+ {"category": "resolution_source", "query": "気象庁 南海トラフ周辺の週間地震活動概況 2026年12月25日 No.52 深部低周波地震 東海", "by": "main", "status": "done", "finding": "No.52 not indexed by search; fetched directly"},
+ {"category": "base_rate", "query": "南海トラフ地震関連解説情報 深部低周波地震 東海 2024年 ゆっくりすべりに関係する現象 気象庁", "by": "scout-1", "status": "done", "finding": "Index found; 15 of 47 monthly reports 2023-2026 list Tokai"},
+ {"category": "news", "query": "深部低周波微動 東海 2026年12月 愛知県 ひずみ計 地震調査委員会", "by": "scout-1", "status": "done", "finding": "No December Tokai data"},
+ {"category": "upcoming_events", "query": "防災科研 Hi-net 深部低周波微動 2026年12月 東海地方 活動", "by": "scout-1", "status": "done", "finding": "No December data"},
+ {"category": "base_rate", "query": "short-term slow slip tremor recurrence interval Tokai region Nankai about 6 months episodes per year", "by": "scout-1", "status": "done", "finding": "About 6 months for western Shikoku; none specific to Tokai"},
+ {"category": "news", "query": "深部低周波微動 東海 2026年12月 短期的ゆっくりすべり 愛知県 観測", "by": "scout-2", "status": "done", "finding": "Nothing for December"},
+ {"category": "resolution_source", "query": "週間地震概況 2026年12月 深部低周波地震 微動 東海 紀伊半島 ひずみ計", "by": "scout-2", "status": "done", "finding": "Only November episodes in text"},
+ {"category": "disconfirmation", "query": "東海 深部低周波微動 活発 2026年12月 防災科研 Hi-net スロー地震 愛知県 長野県南部", "by": "scout-2", "status": "done", "finding": "No text report; the weekly No.52 figure contradicts the assumption", "tests": "that no notable Tokai tremor episode occurred in December 2026"},
+ {"category": "disconfirmation", "query": "愛知県 低周波地震 相次ぐ 2026年12月22日 微動 ゆっくりすべり 東海で観測", "by": "scout-2", "status": "done", "finding": "No news", "tests": "that no notable Tokai tremor episode occurred in December 2026"},
+ {"category": "news", "query": "Tokai Aichi deep low-frequency tremor slow slip December 2026", "by": "scout-2", "status": "done", "finding": "Nothing beyond the 7 Dec bulletin"}
+], "adjustments": [
+ {"event": "Dense Tokai tremor cluster plotted in JMA weekly report No.52", "date": "2026-12-24", "effect": "+62 pp", "sources": [1, 2]}
+]}

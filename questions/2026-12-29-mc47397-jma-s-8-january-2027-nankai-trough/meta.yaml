@@ -1,0 +1,47 @@
+slug: 2026-12-29-mc47397-jma-s-8-january-2027-nankai-trough
+title: Will the JMA's 8 January 2027 Nankai Trough monthly assessment report list a deep low-frequency
+  tremor / short-term slow slip episode in the Tokai region?
+source: metaculus
+url: https://www.metaculus.com/questions/47397/
+post_id: 47397
+question_id: 47642
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T10:44:36Z'
+  closes: '2026-12-29T13:44:36Z'
+  submitted: '2026-12-29T10:59:04+00:00'
+  submitted_forecast:
+    probability_yes: 0.94
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.94
+  iqr:
+  - 0.9
+  - 0.97
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
