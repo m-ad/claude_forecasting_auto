@@ -103,7 +103,7 @@ def fetch(url: str) -> Path:
     if not body.lstrip()[:5].startswith(b"%PDF"):
         raise RuntimeError(
             f"{url} did not return a PDF (Content-Type {ctype}); "
-            "if it is a web page, read it with WebFetch instead"
+            "if it is a web page, read it with scripts/fetch_text.py or WebFetch instead"
         )
     folder = Path(tempfile.gettempdir()) / "pdf_text"
     folder.mkdir(exist_ok=True)

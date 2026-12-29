@@ -33,6 +33,10 @@ dev = [
 # has a track record. AGPL-3.0, which is fine for running it inside our own CI.
 research = [
     "pymupdf4llm==1.28.2",
+    # HTML -> Markdown for scripts/fetch_text.py.
+    "beautifulsoup4>=4.13",
+    "lxml>=6.0",
+    "markdownify>=1.2",
 ]
 sim = [
     "numpy>=2.0",

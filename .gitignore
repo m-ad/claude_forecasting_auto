@@ -11,5 +11,9 @@ Thumbs.db
 # Keep raw snapshots: they are the evidence trail. If a question's raw/ ever gets
 # genuinely huge, add a targeted ignore for that folder rather than a blanket one.
 
+# Exception: web pages fetched by scripts/fetch_text.py. They are other people's text
+# and this repository is public, so they stay on the machine that fetched them.
+questions/*/raw/local/
+
 # Built by scripts/build_page.py for the publish-page workflow; never committed.
 _site/
