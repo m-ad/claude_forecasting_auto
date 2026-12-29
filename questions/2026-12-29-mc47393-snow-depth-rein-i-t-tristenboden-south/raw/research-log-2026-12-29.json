@@ -1,0 +1,27 @@
+{"searches": [
+{"category":"resolution_source","query":"SnowSure Rein i.T. Tristenboden snow depth station","by":"main","status":"done","finding":"Search found the province's station page; SnowSure JSON fetched directly: 149.9 cm at 2026-12-29 09:10 UTC"},
+{"category":"resolution_source","query":"Tristenboden Rein in Taufers Schneehöhe Messstation 2450 m Jänner","by":"main","status":"done","finding":"Only a January 2026 snapshot (possibly 33 cm); no multi-year series found"},
+{"category":"news","query":"Südtirol Wetter Neuschnee Prognose Silvester Neujahr Jänner 2027","by":"main","status":"done","finding":"Cold front and mountain snow at New Year; nothing station-specific"},
+{"category":"news","query":"Lawinenreport Südtirol 29. Dezember 2026 Schneehöhe Ahrntal Neuschnee","by":"main","status":"done","finding":"No bulletin for 29 December found"},
+{"category":"markets","query":"Polymarket OR Kalshi OR Manifold snow depth Alps January 2027","by":"main","status":"done","finding":"None found on this event"},
+{"category":"consensus","query":"Alps snow forecast early January 2027 high pressure dry","by":"main","status":"done","finding":"No current early-January forecast found"},
+{"category":"news","query":"Dezember 2026 Südtirol Schneefall Rein in Taufers Meter Neuschnee Weihnachten","by":"main","status":"done","finding":"Up to 150 cm of new snow in the Ahrntal around the holidays"},
+{"category":"consensus","query":"OpenSnow Europe Daily Snow December 28 2026 forecast Alps New Year storm","by":"main","status":"done","finding":"25 Dec post: New Year storm aimed mainly at the northern and northwestern Alps"},
+{"category":"consensus","query":"PeakVisor South Tyrol snow report Upper Ahr Valley forecast new snow","by":"main","status":"done","finding":"28 Dec page: Upper Ahr Valley 44 cm middle run, 69 cm 1-in-10, 29 Dec-11 Jan"},
+{"category":"news","query":"Wetter Osttirol Tauern Neuschnee 31. Dezember 2026 GeoSphere Prognose Kaltfront","by":"main","status":"done","finding":"Cold air and snow showers at New Year; no amounts for the Tauern"},
+{"category":"base_rate","query":"settlement rate of new snow cm per day first days after snowfall alpine snowpack measurements cold conditions percent densification HS decrease","by":"scout-2","status":"done","finding":"Weissfluhjoch March 2006, read from a plot: about 210 to 182 cm in 10 days, with small snowfalls"},
+{"category":"base_rate","query":"new snow density Alps mean kg/m3 snow depth increase per mm precipitation high elevation station study","by":"scout-2","status":"done","finding":"Mean hourly new-snow density 68 kg/m3, about 1.5 cm per mm before settling"},
+{"category":"other","query":"ECMWF ensemble precipitation forecast verification Alps medium-range bias complex terrain day 10 skill","by":"scout-2","status":"done","finding":"No usable day-10 Alpine winter figure"},
+{"category":"base_rate","query":"snow depth decrease after snowfall settlement rate \"cm per day\" seasonal snowpack Switzerland SLF avalanche bulletin snowpack settled 30 percent within days","by":"scout-2","status":"done","finding":"No usable rate"},
+{"category":"other","query":"ECMWF IFS precipitation verification Alps winter wet bias high elevation ensemble forecast days 5-10 frequency of drizzle overestimation study","by":"scout-2","status":"done","finding":"Global wet bias mentioned; no Alpine winter figure"},
+{"category":"news","query":"avalanche.report Tirol Südtirol Lawinenvorhersage Blog Wetterausblick Jänner 2027 Schneefall Jahreswechsel","by":"scout-1","status":"done","finding":"Blog content not readable"},
+{"category":"news","query":"Alto Adige previsioni meteo 30 dicembre 2026 - 6 gennaio 2027 neve Epifania Peterlin","by":"scout-1","status":"done","finding":"Snow from 30 Dec evening; Atlantic flow to 2-3 Jan, colder about 6 Jan"},
+{"category":"upcoming_events","query":"Severe Weather Europe Alps snowfall forecast first week January 2027 Arctic outbreak northwesterly flow","by":"scout-1","status":"done","finding":"No amounts for the Ahrntal"},
+{"category":"upcoming_events","query":"GeoSphere Austria Prognose Silvester 2026 Neujahr Nordstau Tauern Neuschnee Sturm Dreikönig 2027","by":"scout-1","status":"done","finding":"Cold front 31 Dec; very windy 1 Jan; some snow 2 Jan"},
+{"category":"news","query":"Wetter Südtirol 29. Dezember 2026 Silvester Neujahr Nordföhn Sturm Alpenhauptkamm Neuschnee Berge Peterlin Jänner 2027 stol.it","by":"scout-1","status":"done","finding":"Province forecast: precipitation 31 Dec, light ridge snow 2 Jan, some snow and north foehn 3 Jan"},
+{"category":"disconfirmation","query":"meteo Alpi 29 dicembre 2026 accumuli neve cresta di confine Alto Adige 2-3 gennaio 2027 favonio nord stau settimana Epifania ECMWF millimetri","by":"scout-1","status":"done","finding":"Meteogiornale: no major precipitation after Epiphany until 10 Jan; foehn very likely. Supports a lower tail below 150","tests":"that about 45-50 mm of precipitation more than offsets settlement, giving a net gain by 8 January"}
+],
+"adjustments": [
+{"event":"Continued settlement of the 24-25 December storm snow","date":"2026-12-25","effect":"-14 cm on the median","sources":[1,6]},
+{"event":"Forecast snowfall 31 December to 8 January","date":"2026-12-31","effect":"+32 cm on the median","sources":[2,3,4,5]}
+]}
