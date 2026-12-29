@@ -1,0 +1,47 @@
+slug: 2026-12-29-mc47380-number-migrants-prevented-french-authorities-exceed-number
+title: Will the number of migrants prevented by French authorities exceed the number of migrants detected
+  arriving by small boat in the week ending 3 January 2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47380/
+post_id: 47380
+question_id: 47625
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-08'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T00:40:51Z'
+  closes: '2026-12-29T03:40:51Z'
+  submitted: '2026-12-29T01:17:05+00:00'
+  submitted_forecast:
+    probability_yes: 0.1
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.1
+  iqr:
+  - 0.06
+  - 0.16
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
