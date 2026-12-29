@@ -1,0 +1,47 @@
+slug: 2026-12-29-mc47383-arsenal-everton-eliminated-from-fa-cup-their
+title: Will Arsenal or Everton be eliminated from the FA Cup in their third-round ties on Friday 8 January
+  2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47383/
+post_id: 47383
+question_id: 47628
+type: binary
+unit: null
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-09'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T02:50:21Z'
+  closes: '2026-12-29T05:50:21Z'
+  submitted: '2026-12-29T02:58:12+00:00'
+  submitted_forecast:
+    probability_yes: 0.51
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 0.51
+  iqr:
+  - 0.47
+  - 0.56
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
