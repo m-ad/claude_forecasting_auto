@@ -1,0 +1,29 @@
+{"searches": [
+ {"category": "resolution_source", "query": "ONS deaths registered weekly England and Wales provisional week ending 4 December 2026", "by": "main", "status": "done", "finding": "Release pages only; dashboard and 2026 workbook then fetched directly: week 49 = 11,938, expected 11,642"},
+ {"category": "base_rate", "query": "ONS \"Deaths registered weekly in England and Wales\" week ending 12 December 2025 number of deaths registered week 50", "by": "main", "status": "done", "finding": "No figure in results; ONS dashboard gives 11,376 (week 49) to 11,654 (week 50)"},
+ {"category": "markets", "query": "Polymarket OR Kalshi OR Manifold England and Wales weekly deaths registered ONS December 2026", "by": "main", "status": "done", "finding": "None found"},
+ {"category": "consensus", "query": "CMI mortality monitor week 49 2026 deaths registered England Wales", "by": "main", "status": "done", "finding": "No week-49 CMI monitor; UKHSA all-cause mortality reports found"},
+ {"category": "disconfirmation", "query": "deaths registered England and Wales week 50 fell decrease compared with previous week 49 ONS December", "by": "main", "status": "done", "finding": "2020 fell by 11; ONS workbooks then showed falls in 2015 (-0.9%) and 2016 (-6.1%)", "tests": "the assumption that registrations rise about 3-4% from week 49 to week 50"},
+ {"category": "base_rate", "query": "weekly deaths England and Wales 2016 week 49 11,223 week 50 10,533 ONS total deaths all ages December 2016 table", "by": "main", "status": "done", "finding": "Nothing in search; the ONS 2016 workbook confirms 11,223 to 10,533"},
+ {"category": "news", "query": "excess deaths England Wales December 2026 flu wave registrations ONS mortality news", "by": "main", "status": "done", "finding": "UKHSA: no high-mortality signal in England or Wales to 29 Nov 2026"},
+ {"category": "news", "query": "register office deaths registration delay backlog medical examiner England December 2026", "by": "main", "status": "done", "finding": "Nothing dated December 2026"},
+ {"category": "news", "query": "Ireland OR Netherlands OR England excess mortality week 50 2026 flu deaths peak early December", "by": "main", "status": "done", "finding": "Nothing beyond the UKHSA reports"},
+ {"category": "base_rate", "query": "ONS weekly deaths week ending 13 December 2024 week 50", "by": "scout-1", "status": "done", "finding": "11,511 to 11,950"},
+ {"category": "base_rate", "query": "ONS deaths registered week ending 15 December 2023 week 50 vs 49", "by": "scout-1", "status": "done", "finding": "11,318 to 11,960"},
+ {"category": "base_rate", "query": "\"week ending 16 December 2022\" Week 50 deaths registered", "by": "scout-1", "status": "done", "finding": "11,694 to 12,389; publication delayed"},
+ {"category": "base_rate", "query": "ONS week ending 14 December 2018 OR 13 December 2019 deaths registered", "by": "scout-1", "status": "done", "finding": "Nothing relevant in search"},
+ {"category": "news", "query": "UKHSA national influenza and COVID-19 surveillance report week 51 2026", "by": "scout-2", "status": "done", "finding": "Flu admissions per 100,000: 12.72 (wk 48), 15.72 (wk 49), 14.37 (wk 50), 12.60 (wk 51)"},
+ {"category": "news", "query": "EuroMOMO bulletin week 51 2026 excess mortality England Wales", "by": "scout-2", "status": "done", "finding": "Pooled European mortality at expected levels in week 50"},
+ {"category": "news", "query": "UKHSA all-cause mortality surveillance 2026 to 2027 weekly excess deaths December 2026 week 49 50", "by": "scout-2", "status": "done", "finding": "Data only to week 48, no signal in England or Wales"},
+ {"category": "upcoming_events", "query": "cold health alert England December 2026 UKHSA Met Office storm", "by": "scout-2", "status": "done", "finding": "Yellow alert only, northern England, from 10 Dec"},
+ {"category": "disconfirmation", "query": "register office strike OR IT outage death registrations December 2026 England Wales delay", "by": "scout-2", "status": "done", "finding": "Nothing dated December 2026", "tests": "that registration offices ran normally in week 50"},
+ {"category": "other", "query": "National Records of Scotland deaths registered weekly week 50 2026", "by": "scout-3", "status": "done", "finding": "NRS: week 49 = 1,351, week 50 = 1,438 (+6.4%), expected 1,243 to 1,314"},
+ {"category": "other", "query": "NISRA weekly deaths Northern Ireland December 2026 week ending", "by": "scout-3", "status": "done", "finding": "Week 49 = 366, week 50 = 417 (+13.9%)"},
+ {"category": "base_rate", "query": "ONS week 50 2017 2018 2019 2022 deaths decreased", "by": "scout-4", "status": "done", "finding": "Only 2020 found falling in bulletins"},
+ {"category": "news", "query": "flu admissions NHS winter sitrep week ending 13 December 2026", "by": "scout-4", "status": "done", "finding": "Flu beds 5,793 a day in week to 6 Dec, up 51% (snippet only)"},
+ {"category": "disconfirmation", "query": "deaths registered week ending 12 December 2025 / 16 December 2022 / 9 December 2022", "by": "scout-4", "status": "done", "finding": "No verified evidence for a fall into week 50 in these years", "tests": "the assumption that registrations rise from week 49 to week 50"},
+ {"category": "schedule", "query": "ONS release calendar deaths registered weekly week ending 11 December 2026 8 January 2027", "by": "main", "status": "skipped", "finding": "Not searched: release page fetched directly; confirms 8 January 2027 9:30am, not yet published"}
+],
+ "adjustments": [
+  {"event": "Scotland and Northern Ireland week-50 2026 registrations rose 6.4% and 13.9%", "date": "2026-12-17", "effect": "+0.4 pp on the median week-on-week change (about +50 deaths)", "sources": [7, 8]}
+ ]}
