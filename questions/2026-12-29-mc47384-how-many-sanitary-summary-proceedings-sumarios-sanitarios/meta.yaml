@@ -1,0 +1,61 @@
+slug: 2026-12-29-mc47384-how-many-sanitary-summary-proceedings-sumarios-sanitarios
+title: How many sanitary summary proceedings (sumarios sanitarios) will SEREMI de Salud Metropolitana
+  have opened over the Mapocho contingency as of January 8, 2027?
+source: metaculus
+url: https://www.metaculus.com/questions/47384/
+post_id: 47384
+question_id: 47629
+type: discrete
+unit: sumarios
+tags: []
+dates:
+  created: '2026-12-29'
+  opened: '2026-12-29'
+  closes: '2026-12-29'
+  resolves: '2027-01-09'
+status: open
+tournament:
+  slug: minibench
+  mode: one_shot
+  registered: '2026-12-29'
+  opened: '2026-12-29T03:22:20Z'
+  closes: '2026-12-29T06:22:20Z'
+  submitted: '2026-12-29T04:17:32+00:00'
+  submitted_forecast:
+    continuous_cdf:
+    - 0.0
+    - 0.77
+    - 0.925
+    - 0.9600000000000001
+    - 0.9720000000000001
+    - 0.9780000000000001
+    - 0.9820000000000001
+    - 0.9850000000000001
+    - 0.9870000000000001
+    - 0.9890000000000001
+    - 0.9910000000000001
+    - 0.9930000000000001
+    - 0.9940000000000001
+    - 0.995
+  comment_posted: true
+  official_score: null
+  missed_window: false
+current:
+  version: 1
+  date: '2026-12-29'
+  median: 3.0
+  iqr:
+  - 2.8
+  - 3.5
+  community:
+    cp: null
+    pro: null
+    gold: null
+    n_forecasters: null
+    as_of: '2026-12-29'
+next_review: null
+tripwires: []
+resolution:
+  outcome: null
+  date: null
+  source: null
