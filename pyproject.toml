@@ -33,6 +33,11 @@ dev = [
 # has a track record. AGPL-3.0, which is fine for running it inside our own CI.
 research = [
     "pymupdf4llm==1.28.2",
+    # HTML -> Markdown for scripts/fetch_text.py. Pinned: uv.lock is not committed, and a
+    # release that changes table output must not arrive in the middle of a tournament.
+    "beautifulsoup4==4.15.0",
+    "lxml==6.2.1",
+    "markdownify==1.2.4",
 ]
 sim = [
     "numpy>=2.0",

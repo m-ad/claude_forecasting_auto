@@ -1424,12 +1424,13 @@ def test_pdf_text_writes_dated_markdown_into_the_question_and_keeps_tables(
     monkeypatch.setattr(pdf_text, "today", lambda: "2026-10-19")
     monkeypatch.setattr(sys, "argv", ["pdf_text.py", str(pdf), "s", "--pages", "2-3"])
     pdf_text.main()
-    out = tmp_path / "q" / "s" / "raw" / "report-2026-10-19.md"
+    out = tmp_path / "q" / "s" / "raw" / "local" / "report-2026-10-19.md"
     text = out.read_text(encoding="utf-8")
     assert text.startswith(f"<!-- source: {pdf} | retrieved: ")
     assert "pages 2-3 of 3" in text
     assert "page 2: 319,900 MT" in text and "page 1:" not in text
-    assert "wrote" in capsys.readouterr().out
+    printed = capsys.readouterr().out
+    assert "wrote" in printed and "not committed" in printed
 
 
 def test_pdf_fetch_refuses_a_web_page_and_points_to_webfetch(monkeypatch):

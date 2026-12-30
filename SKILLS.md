@@ -36,7 +36,8 @@ question.
 | `scripts/tournament_sync.py` | Daily reconcile: missed windows, comment retries, resolutions with official scores, `INDEX.md`. |
 | `scripts/tournament_registry.py` | Read/write `tournaments/registry.yaml` (maintainer only). |
 | `scripts/record_usage.py` | Token/cost record per Claude run (`ledger/usage.jsonl`: cost, turns, searches, subagents spawned, denied tools; the resolved model and CLI version, the allowance telemetry of the CLI's rate-limit events, `usage_limit` for a refused session, and with `--config` the run's settings from an explicit allowlist) and the rolling spend report. Merges the per-turn results of a `stream-json` session. |
-| `scripts/pdf_text.py` | PDF (URL or path) → Markdown in `questions/<slug>/raw/<name>-<date>.md`, tables kept (pymupdf4llm). The forecaster's way to read a PDF resolution source: `uv run python scripts/pdf_text.py <url> <slug> [--pages 1-5]`. |
+| `scripts/pdf_text.py` | PDF (URL or path) → Markdown in `questions/<slug>/raw/local/<name>-<date>.md` (gitignored, like the fetched pages below), tables kept (pymupdf4llm). The forecaster's way to read a PDF resolution source: `uv run python scripts/pdf_text.py <url> <slug> [--pages 1-5]`. |
+| `scripts/fetch_text.py` | Web page (also CSV, JSON, plain text) → its own text, tables kept, in `questions/<slug>/raw/local/<name>-<date>.md`; `WebFetch` returns only a summary. The folder is **gitignored**: the pages are other people's work and this repository is public. `uv run python scripts/fetch_text.py '<url>' <slug> [--links] [--name stem]`. |
 | `scripts/ci_commit.sh` | The workflows' commit step: validate, commit, rebase-push with backoff. |
 | `scripts/ci_guard.py` | After the forecaster session: undo every change outside its question folder and its own ledger lines (stdlib only, run from `HEAD`). |
 | `scripts/status.py` | List questions by urgency; `--index` regenerates `INDEX.md`. |

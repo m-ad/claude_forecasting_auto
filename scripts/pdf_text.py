@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn a PDF (URL or local file) into Markdown inside a question's ``raw/`` folder.
+"""Turn a PDF (URL or local file) into Markdown in a question's ``raw/local/`` folder.
 
 Resolution sources are often PDFs (USDA export sales, state health bulletins,
 central-bank reports). ``WebFetch`` cannot always read them and ``pdftotext`` is not
@@ -9,9 +9,9 @@ the ``uv run python`` permission the session already holds.
 The PDF itself is kept in the system temp directory, never in the repository: the
 repo carries no binary files (the MCP push fallback cannot send them, and the
 guard would delete anything written outside the question folder anyway). Only the
-extracted Markdown lands in ``questions/<slug>/raw/<stem>-<YYYY-MM-DD>.md``, with
-the source URL and page range in its first line, so the evidence trail stays
-text and dated like every other ``raw/`` file.
+extracted Markdown lands in ``questions/<slug>/raw/local/<stem>-<YYYY-MM-DD>.md``,
+with the source URL and page range in its first line. That folder is gitignored, as
+for ``fetch_text.py``: the text is other people's work and the repository is public.
 
 Tables come out as Markdown tables (pymupdf4llm), which is the point of using it
 over plain text extraction: the numbers a forecast rests on usually sit in one.
@@ -36,7 +36,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import QUESTIONS, find_slug, today
+from _common import LOCAL_DIR, QUESTIONS, find_slug, today
 
 # Generic agent, deliberately not "Mozilla/...": bot shields (USDA's, checked
 # 2026-10-19) reset the connection when a browser agent arrives over Python's TLS
@@ -103,7 +103,7 @@ def fetch(url: str) -> Path:
     if not body.lstrip()[:5].startswith(b"%PDF"):
         raise RuntimeError(
             f"{url} did not return a PDF (Content-Type {ctype}); "
-            "if it is a web page, read it with WebFetch instead"
+            "if it is a web page, read it with scripts/fetch_text.py or WebFetch instead"
         )
     folder = Path(tempfile.gettempdir()) / "pdf_text"
     folder.mkdir(exist_ok=True)
@@ -166,7 +166,7 @@ def main() -> None:
     except Exception as exc:  # noqa: BLE001 -- a corrupt PDF must not cost a debug loop
         sys.exit(f"! could not read the PDF: {type(exc).__name__}: {exc}")
 
-    out = QUESTIONS / slug / "raw" / f"{stem_for(args.source, args.name)}-{today()}.md"
+    out = QUESTIONS / slug / "raw" / LOCAL_DIR / f"{stem_for(args.source, args.name)}-{today()}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     retrieved = dt.datetime.now(dt.UTC).isoformat(timespec="seconds")
     header = (
@@ -177,13 +177,14 @@ def main() -> None:
 
     print(f"wrote {out.relative_to(QUESTIONS.parent)}: pages {page_label(pages)} "
           f"of {n_pages}, {len(md):,} characters")
+    print("not committed (gitignored): cite the URL, never this file")
     if len(pages) < n_pages:
         print(f"note: {n_pages - len(pages)} page(s) not converted; pass --pages for them")
     if not md.strip():
         print("note: no text layer (a scanned PDF?); nothing to extract")
         return
     print(f"--- first {min(len(md), PREVIEW_CHARS):,} characters "
-          "(Read or Grep the file for the rest) ---")
+          "(Read or Grep that exact path for the rest) ---")
     print(md[:PREVIEW_CHARS])
 
 
