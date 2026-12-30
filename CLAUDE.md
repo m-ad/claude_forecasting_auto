@@ -90,6 +90,8 @@ Know the limits before relying on it:
 - Binary files cannot be sent as text content. The repo generates none by design
   (AGENTS.md §7: no charts), so this only bites if something new starts writing them.
 - The commit lands with the GitHub App as committer, not the local git identity.
+- Never include `raw/local/` in `push_files`: the tool bypasses `.gitignore`, and those files
+  are other people's text in a public repository.
 - `push_files` commits against the remote tip, so a rebase is not a substitute for
   re-reading files another session may have changed — re-fetch before you build the
   payload if the branch moved.
