@@ -1,6 +1,6 @@
 # Question index
 
-_Regenerated 2026-12-29 by `scripts/status.py --index`._
+_Regenerated 2026-12-30 by `scripts/status.py --index`._
 
 | Question | Type | Current | v | Community (CP) | Resolves | Next review | Status |
 |---|---|---|---|---|---|---|---|
@@ -369,5 +369,5 @@ _Regenerated 2026-12-29 by `scripts/status.py --index`._
 | [Will the JMA's 8 January 2027 Nankai Trough monthly assessment report list a deep low-frequency tremor / short-term slow slip episode in the Tokai region?](questions/2026-12-29-mc47397-jma-s-8-january-2027-nankai-trough/forecast.md) | binary | 94.0% [90.0%, 97.0%] | 1 | — | 2027-01-08 | — | closed |
 | [What will the SOFR rate be for the January 7, 2027 value date?](questions/2026-12-29-mc47398-sofr-rate-january-7-2027-value-date/forecast.md) | discrete | 4.17 [4.156, 4.186] | 1 | — | 2027-01-08 | — | closed |
 | [Sunderland v Middlesbrough, FA Cup third round (9 Jan 2027): will Sunderland advance to the fourth round?](questions/2026-12-29-mc47399-sunderland-v-middlesbrough-fa-cup-third-round/forecast.md) | binary | 60.0% [56.0%, 64.0%] | 1 | — | 2027-01-09 | — | closed |
-| [Will Taiz city be under Houthi control at 00:00 UTC on 9 January 2027?](questions/2026-12-29-mc47400-taiz-city-under-houthi-control-00-00/forecast.md) | binary | 5.0% [3.0%, 8.0%] | 1 | — | 2027-01-09 | — | open |
-| [Will JMA record at least one counted eruption at Sakurajima's Minamidake crater between 7 and 9 January 2027?](questions/2026-12-29-mc47401-jma-record-least-one-counted-eruption-sakurajima/forecast.md) | binary | 45.0% [37.0%, 54.0%] | 1 | — | 2027-01-09 | — | open |
+| [Will Taiz city be under Houthi control at 00:00 UTC on 9 January 2027?](questions/2026-12-29-mc47400-taiz-city-under-houthi-control-00-00/forecast.md) | binary | 5.0% [3.0%, 8.0%] | 1 | — | 2027-01-09 | — | closed |
+| [Will JMA record at least one counted eruption at Sakurajima's Minamidake crater between 7 and 9 January 2027?](questions/2026-12-29-mc47401-jma-record-least-one-counted-eruption-sakurajima/forecast.md) | binary | 45.0% [37.0%, 54.0%] | 1 | — | 2027-01-09 | — | closed |
