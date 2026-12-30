@@ -63,7 +63,7 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import log_forecast
 import search_budget
-from _common import REPO, ledger_records
+from _common import LOCAL_DIR, QUESTIONS, REPO, ledger_records
 from search_budget import read_state
 
 USAGE = REPO / "ledger" / "usage.jsonl"
@@ -280,18 +280,20 @@ def allowance_summary(events: list[dict[str, Any]]) -> dict[str, Any] | None:
 _SECRET_SHAPES = re.compile(
     r"(?i)sk-ant-[\w-]+|bearer\s+\S+|token\s+[\w.-]{16,}|[A-Za-z0-9_\-]{40,}"
 )
+# For URLs: the 40-character rule above would blank out most news article slugs.
+_URL_SECRET_SHAPES = re.compile(r"(?i)sk-ant-[\w-]+")
 _SECRET_ENVS = ("CLAUDE_CODE_OAUTH_TOKEN", "ANTHROPIC_API_KEY", "METACULUS_API_KEY",
                 "METACULUS_TOKEN", "GITHUB_TOKEN", "GH_TOKEN")
 
 
-def scrub(text: str, limit: int = 200) -> str:
+def scrub(text: str, limit: int = 200, shapes: re.Pattern[str] = _SECRET_SHAPES) -> str:
     """``text`` cut to ``limit`` characters with secrets and token shapes removed."""
     out = str(text)
     for name in _SECRET_ENVS:
         secret = os.environ.get(name, "").strip()
         if len(secret) >= 8:
             out = out.replace(secret, "[REDACTED]")
-    out = _SECRET_SHAPES.sub("[REDACTED]", out)
+    out = shapes.sub("[REDACTED]", out)
     return " ".join(out.split())[:limit]
 
 
@@ -732,6 +734,45 @@ def summary_table(rec: dict[str, Any]) -> str:
     )
 
 
+def fetched_sources(slug: str) -> list[tuple[str, str]]:
+    """``(kind, source)`` of every file in the question's ``raw/local/``, by file name.
+
+    Read from the header line ``fetch_text.py`` and ``pdf_text.py`` write; kind is
+    ``page`` or ``PDF``. Any other file there is left out.
+    """
+    found = []
+    for path in sorted((QUESTIONS / slug / "raw" / LOCAL_DIR).glob("*.md")):
+        try:
+            with path.open(encoding="utf-8", errors="replace") as fh:
+                header = fh.readline(5000)
+        except OSError:
+            continue
+        m = re.match(r"<!-- source: (.*?) \| (?:redirected to: .*? \| )?retrieved: ", header)
+        if m:
+            found.append(("page" if " | title: " in header else "PDF", m[1]))
+    return found
+
+
+def fetched_section(slug: str) -> str:
+    """Markdown for the Step Summary: what the session fetched, never what it says.
+
+    The files are not published (other people's text, public repository) and go with the
+    runner, so without this list nothing shows whether the session read its sources.
+    """
+    found = fetched_sources(slug)
+    pages = sum(kind == "page" for kind, _ in found)
+    counts = (
+        f"Web pages: {pages}, PDFs: {len(found) - pages} "
+        "(`fetch_text.py`, `pdf_text.py`; `WebFetch` and failed attempts are not listed)"
+    )
+    lines = ["### Pages and PDFs fetched", "", counts, ""]
+    for kind, source in found:
+        # Free text from the session: it must not be able to close its code span.
+        shown = scrub(source, 500, _URL_SECRET_SHAPES).replace("`", "%60")
+        lines.append(f"- {kind}: `{shown}`")
+    return "\n".join([*lines, ""])
+
+
 def report(now: dt.datetime | None = None) -> str:
     now = now or dt.datetime.now(dt.UTC)
     lines = [f"{'window':<8} {'runs':>5} {'questions':>9} {'cost-equiv':>11} {'per question':>13}"]
@@ -766,7 +807,7 @@ def main() -> None:
         type=Path,
         help="the search-budget hook's file ($SEARCH_BUDGET_FILE), for tool-call counts",
     )
-    r.add_argument("--summary", action="store_true", help="print a Markdown table")
+    r.add_argument("--summary", action="store_true", help="print a Markdown table and the pages fetched")
     sub.add_parser("report", help="rolling 7/30-day spend")
     args = ap.parse_args()
 
@@ -792,6 +833,8 @@ def main() -> None:
     append(rec)
     if args.summary:
         print(summary_table(rec))
+        if args.slug:
+            print(fetched_section(args.slug))
 
 
 if __name__ == "__main__":

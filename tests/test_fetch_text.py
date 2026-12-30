@@ -17,7 +17,9 @@ from collections.abc import Iterator
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 import fetch_text
+import pdf_text
 import pytest
+import record_usage
 import yaml
 from conftest import REPO
 
@@ -413,6 +415,64 @@ def test_pages_that_differ_only_in_their_query_get_different_files():
     a, b = (fetch_text.stem_for(f"https://www.eia.gov/hist?s={s}", None) for s in "AB")
     assert a != b and a.startswith("eia-gov-hist-")
     assert fetch_text.stem_for(URL, "BLS CPI, Nov") == "bls-cpi-nov"
+
+
+def test_the_run_summary_lists_what_was_fetched_and_not_what_it_says(
+    server, tmp_path, monkeypatch, capsys
+):
+    """End to end with both scripts, so a changed header cannot silently empty the list."""
+    pymupdf = pytest.importorskip("pymupdf")
+    monkeypatch.setattr(record_usage, "QUESTIONS", tmp_path / "q")
+    monkeypatch.setattr(record_usage, "USAGE", tmp_path / "usage.jsonl")
+    monkeypatch.setattr(record_usage, "append", lambda rec: None)
+    pdf = tmp_path / "report.pdf"
+    doc = pymupdf.open()
+    doc.new_page().insert_text((72, 72), "Wheat 319,900 MT")
+    doc.save(pdf)
+    url = f"{server}/table?a=1&b=2"
+    for module, source in ((fetch_text, url), (pdf_text, str(pdf))):
+        monkeypatch.setattr(module, "QUESTIONS", tmp_path / "q")
+        monkeypatch.setattr(module, "find_slug", lambda s: s)
+        monkeypatch.setattr(sys, "argv", ["x", source, "s"])
+        module.main()
+    local = tmp_path / "q" / "s" / "raw" / fetch_text.LOCAL_DIR
+    (local / "moved.md").write_text(
+        "<!-- source: https://a.org/x`y | redirected to: https://b.org/ | retrieved: now"
+        " | title: T -->\n\nsecret text"
+    )
+    (local / "other.md").write_text("no header")
+    capsys.readouterr()
+
+    monkeypatch.setattr(
+        sys, "argv",
+        ["record_usage.py", "record", "--result", "none", "--job", "t", "--slug", "s", "--summary"],
+    )
+    record_usage.main()
+    out = capsys.readouterr().out
+    assert "### Claude usage" in out
+    section = out.split("### Pages and PDFs fetched")[1]
+    assert "Web pages: 2, PDFs: 1 " in section
+    assert sorted(x for x in section.splitlines() if x.startswith("- ")) == sorted(
+        [f"- page: `{url}`", "- page: `https://a.org/x%60y`", f"- PDF: `{pdf}`"]
+    )
+    assert "Energy" not in out and "319,900" not in out and "secret text" not in out
+
+
+def test_the_run_summary_keeps_long_article_urls_and_drops_a_leaked_token(tmp_path, monkeypatch):
+    monkeypatch.setattr(record_usage, "QUESTIONS", tmp_path)
+    local = tmp_path / "s" / "raw" / fetch_text.LOCAL_DIR
+    local.mkdir(parents=True)
+    article = "https://a.org/secretary-state-plans-early-2027-leave-door-open-presidential-run/1/"
+    for i, url in enumerate((article, "https://b.org/?t=sk-ant-oat01-abc_DEF")):
+        (local / f"{i}.md").write_text(f"<!-- source: {url} | retrieved: now | title: T -->")
+    section = record_usage.fetched_section("s")
+    assert f"- page: `{article}`" in section
+    assert "`https://b.org/?t=[REDACTED]`" in section
+
+
+def test_a_session_that_fetched_nothing_says_so(tmp_path, monkeypatch):
+    monkeypatch.setattr(record_usage, "QUESTIONS", tmp_path)
+    assert "Web pages: 0, PDFs: 0" in record_usage.fetched_section("no-such-question")
 
 
 # ---------------------------------------------------------------- never published
