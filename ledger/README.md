@@ -37,7 +37,9 @@ the gate's weekly budget guard and its allowance estimate (`scripts/allowance.py
 it, and the results page charts it. Read it with `record_usage.usage_records()`, never
 raw: four lines (2026-11-02 mc46389; 2026-12-29 mc47382, mc47395, mc47400) carry a cost,
 `by_model`, `tokens_all` and `web_searches` two to four times too high, because the CLI's
-running totals were summed. The lines stay as written; the reader corrects them. Since 2026-11-08 (issue #20), each line also carries,
+running totals were summed. The lines stay as written; the reader corrects them. One
+exception: the git history was rewritten on 2026-12-31 (author address only), and `config.sha`
+in the lines before it was changed to the matching new commit. Since 2026-11-08 (issue #20), each line also carries,
 where the CLI reported it:
 
 ```jsonc
